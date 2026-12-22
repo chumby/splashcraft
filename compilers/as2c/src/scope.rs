@@ -205,6 +205,7 @@ struct Facts {
     func_decls: HashSet<String>,
 }
 
+#[derive(Debug)]
 pub struct Analysis {
     rules: CountRules,
     facts: Vec<Facts>,

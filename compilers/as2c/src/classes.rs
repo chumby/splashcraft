@@ -116,6 +116,18 @@ pub struct Classes {
     pub encoding: vfs::SourceEncoding,
 }
 
+impl std::fmt::Debug for Classes {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Classes")
+            .field("map", &self.map.keys())
+            .field("missing", &self.missing)
+            .field("class_paths", &self.class_paths)
+            .field("errors", &self.errors)
+            .field("broken", &self.broken)
+            .finish_non_exhaustive()
+    }
+}
+
 /// The class a short name is, in legacy 5.5's order: one of an `import a.*`, an imported one, one
 /// without a package, and only then one of the package itself.
 fn resolve_type(
@@ -575,6 +587,7 @@ impl Classes {
 }
 
 /// Finds and loads the classes a piece of code refers to, in the order it refers to them.
+#[derive(Debug)]
 pub struct Discover<'c, 's> {
     pub classes: &'c mut Classes,
     pub sm: &'s mut SourceMap,

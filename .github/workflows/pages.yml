@@ -24,7 +24,12 @@ jobs:
       - name: The user guide
         run: |
           { printf -- '---\ntitle: User guide\npermalink: /guide/\n---\n\n'
-            sed '1{/^# /d}' crates/splashcraft/help/splashcraft-help.md; } > site/guide.md
+            # The app's Help window has a Sections menu; the web page gets a contents list.
+            sed -e '1{/^# /d}' \
+                -e 's/^Use \*\*Sections ▼\*\* above to jump to a topic\.$/## Contents\n{:.no_toc}\n\n* Contents\n{:toc}/' \
+                crates/splashcraft/help/splashcraft-help.md
+          } > site/guide.md
+          grep -q '{:toc}' site/guide.md
       - uses: actions/configure-pages@v5
       - uses: actions/jekyll-build-pages@v1
         with: { source: ./site, destination: ./_site }

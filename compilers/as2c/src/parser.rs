@@ -19,6 +19,7 @@ pub enum Mode {
 /// file index and text.
 pub type IncludeLoader<'a> = dyn FnMut(&str, Pos) -> Result<(u32, String), Error> + 'a;
 
+#[derive(Debug)]
 pub struct Parser<'a> {
     toks: Vec<Token>,
     i: usize,

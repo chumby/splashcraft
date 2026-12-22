@@ -7,14 +7,16 @@ on:
 
 env:
   CARGO_TERM_COLOR: always
+  # Rust and clippy are pinned; move up on purpose (new lints come with each release).
+  RUST: "1.100"
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: dtolnay/rust-toolchain@stable
-        with: { targets: wasm32-unknown-unknown, components: "clippy, rustfmt" }
+      - uses: dtolnay/rust-toolchain@master
+        with: { toolchain: "${{ env.RUST }}", targets: wasm32-unknown-unknown, components: "clippy, rustfmt" }
       - uses: Swatinem/rust-cache@v2
       - run: sudo apt-get update && sudo apt-get install -y libxkbcommon-dev libwayland-dev libasound2-dev
       - run: tools/ci.sh

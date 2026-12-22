@@ -319,8 +319,8 @@ impl Abe {
 
     /// `GetClassInfo(name)`.
     pub fn get_class_info(&mut self, cx: &mut Cx, name: &QName) -> i32 {
-        for i in 0..self.class_infos.len() {
-            match qname_equals(&self.class_infos[i], name) {
+        for (i, info) in self.class_infos.iter().enumerate() {
+            match qname_equals(info, name) {
                 Some(true) => return i as i32,
                 Some(false) => {}
                 None => {

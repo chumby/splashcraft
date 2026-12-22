@@ -538,8 +538,8 @@ impl Fmt<'_> {
     /// The index of the token closing the bracket at `open` (`(`, `[` or `{`), or the end.
     fn closing(&self, open: usize) -> usize {
         let mut level = 0i32;
-        for j in open..self.t.len() {
-            match self.t[j].0 {
+        for (j, tok) in self.t.iter().enumerate().skip(open) {
+            match tok.0 {
                 Tok::Punct("(" | "[" | "{") => level += 1,
                 Tok::Punct(")" | "]" | "}") => {
                     level -= 1;

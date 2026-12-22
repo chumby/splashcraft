@@ -19,7 +19,7 @@ SplashCraft keeps its settings, and looks for the legacy files, in one folder:
 | Linux, snap | `~/snap/splashcraft/current/.config/splashcraft` |
 | Linux, Flatpak | `~/.var/app/com.blueocty.SplashCraft/config/splashcraft` |
 
-The path on this computer is shown at the top of this window. The browser version of
+SplashCraft's Help window shows the path on this computer at its top. The browser version of
 SplashCraft has no settings folder: it uses its built-in defaults, and keeps **Edit >
 Preferences** in the browser. A browser gives no fonts: text shows in a substitute until you drop
 the font files (`.ttf`, `.otf`) on the window.

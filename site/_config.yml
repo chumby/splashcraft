@@ -1,3 +1,5 @@
 title: SplashCraft
 description: An authoring tool for SWF animations and ActionScript
 theme: minima
+kramdown:
+  toc_levels: "2"

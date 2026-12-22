@@ -9,6 +9,8 @@ on:
 
 env:
   CARGO_TERM_COLOR: always
+  # Rust and clippy are pinned; move up on purpose (new lints come with each release).
+  RUST: "1.100"
 
 permissions:
   contents: write
@@ -18,8 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: dtolnay/rust-toolchain@stable
-        with: { targets: "aarch64-unknown-linux-gnu, x86_64-pc-windows-gnu" }
+      - uses: dtolnay/rust-toolchain@master
+        with: { toolchain: "${{ env.RUST }}", targets: "aarch64-unknown-linux-gnu, x86_64-pc-windows-gnu" }
       - uses: Swatinem/rust-cache@v2
       - uses: mlugg/setup-zig@v2
       - run: sudo apt-get update && sudo apt-get install -y wixl zip
@@ -54,8 +56,8 @@ jobs:
       MACOS_CERT_P12: ${{ secrets.MACOS_CERT_P12 }}
     steps:
       - uses: actions/checkout@v4
-      - uses: dtolnay/rust-toolchain@stable
-        with: { targets: "aarch64-apple-darwin, x86_64-apple-darwin" }
+      - uses: dtolnay/rust-toolchain@master
+        with: { toolchain: "${{ env.RUST }}", targets: "aarch64-apple-darwin, x86_64-apple-darwin" }
       - uses: Swatinem/rust-cache@v2
       - name: Signing certificate
         if: env.MACOS_CERT_P12 != ''

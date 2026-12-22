@@ -84,6 +84,14 @@ pub struct Layered {
     layers: Vec<Arc<dyn SourceProvider>>,
 }
 
+impl std::fmt::Debug for Layered {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Layered")
+            .field("layers", &self.layers.len())
+            .finish()
+    }
+}
+
 impl Layered {
     pub fn new(layers: Vec<Arc<dyn SourceProvider>>) -> Self {
         Layered { layers }

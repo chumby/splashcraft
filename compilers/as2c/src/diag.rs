@@ -167,6 +167,16 @@ pub struct Reporter<'l> {
     pub unit: Option<String>,
 }
 
+impl std::fmt::Debug for Reporter<'_> {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Reporter")
+            .field("diagnostics", &self.diagnostics)
+            .field("listener", &self.listener.is_some())
+            .field("unit", &self.unit)
+            .finish()
+    }
+}
+
 impl<'l> Reporter<'l> {
     pub fn new(listener: Option<&'l mut dyn Listener>) -> Self {
         Reporter {

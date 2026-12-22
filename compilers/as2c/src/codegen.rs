@@ -56,7 +56,20 @@ pub struct Config<'a> {
     pub legacy8: bool,
 }
 
+impl std::fmt::Debug for Config<'_> {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Config")
+            .field("version", &self.version)
+            .field("as1", &self.as1)
+            .field("unit", &self.unit)
+            .field("scenes", &self.scenes.is_some())
+            .field("debug", &self.debug)
+            .finish_non_exhaustive()
+    }
+}
+
 /// What the code being compiled can see of the classes.
+#[derive(Debug)]
 pub struct Env<'a> {
     pub classes: &'a Classes,
     pub scope: NameScope,
@@ -123,13 +136,14 @@ const KEY_CONSTS: [(&str, i32); 19] = [
     ("UP", 38),
 ];
 
-#[derive(Clone, Copy, PartialEq, Eq)]
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum LoopKind {
     Loop,
     ForIn,
     Switch,
 }
 
+#[derive(Debug)]
 struct LoopCtx {
     kind: LoopKind,
     brk: Label,
@@ -139,7 +153,7 @@ struct LoopCtx {
 }
 
 /// The function being compiled (or the frame-level code).
-#[derive(Default)]
+#[derive(Default, Debug)]
 struct FnCtx {
     info: Option<FuncInfo>,
     loops: Vec<LoopCtx>,
@@ -163,6 +177,7 @@ struct FnCtx {
     exit: Option<(Label, bool)>,
 }
 
+#[derive(Debug)]
 pub struct Gen<'a> {
     pub cfg: Config<'a>,
     next_label: Label,

@@ -73,6 +73,13 @@ license-files = [{ path = "../COPYING", hash = 0x1973988d }]
 [sources]
 unknown-registry = "deny"
 unknown-git = "deny"
-# Ruffle's video decoders (ruffle_video_software: h263-rs MIT/Apache-2.0, the NihAV VP6
-# decoder relicensed MIT for Ruffle).
-allow-git = ["https://github.com/ruffle-rs/h263-rs", "https://github.com/ruffle-rs/nihav-vp6"]
+# Ruffle's git dependencies: its video decoders (ruffle_video_software: h263-rs MIT/Apache-2.0,
+# the NihAV VP6 decoder relicensed MIT for Ruffle), the Nellymoser audio decoder, regras3 (the
+# AVM2 RegExp engine) and rust-flash-lso (shared objects).
+allow-git = [
+    "https://github.com/ruffle-rs/h263-rs",
+    "https://github.com/ruffle-rs/nihav-vp6",
+    "https://github.com/ruffle-rs/nellymoser",
+    "https://github.com/ruffle-rs/regras3",
+    "https://github.com/ruffle-rs/rust-flash-lso",
+]

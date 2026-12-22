@@ -844,8 +844,8 @@ impl<'a> Batch<'a> {
         let find = |plugs: &[Plug], name: &str| plugs.iter().position(|p| p.classname == name);
         let Some(r) = find(&self.plugs, &root) else { return };
         let mut starts = vec![r];
-        for i in 0..self.plugs.len() {
-            if on_stage.iter().any(|n| *n == self.plugs[i].classname) {
+        for (i, plug) in self.plugs.iter().enumerate() {
+            if on_stage.contains(&plug.classname) {
                 starts.push(i);
             }
         }
