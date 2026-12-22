@@ -1,5 +1,6 @@
 # Packages for a release: push a tag `vX.Y.Z` (or run it by hand: it then only keeps the files
 # as the run's artifacts). Signing happens when its secrets are set; see packaging/README.md.
+# The macOS app is built only when the repository variable RELEASE_MACOS is `true`.
 name: Release
 
 on:
@@ -51,6 +52,7 @@ jobs:
             target/packages/*.msi
 
   macos:
+    if: vars.RELEASE_MACOS == 'true'
     runs-on: macos-latest
     env:
       MACOS_CERT_P12: ${{ secrets.MACOS_CERT_P12 }}
@@ -95,7 +97,10 @@ jobs:
           path: target/packages/*.dmg
 
   release:
-    if: startsWith(github.ref, 'refs/tags/v')
+    # A skipped macOS job (RELEASE_MACOS unset) doesn't hold the release back.
+    if: >-
+      always() && startsWith(github.ref, 'refs/tags/v') && needs.linux.result == 'success'
+      && (needs.macos.result == 'success' || needs.macos.result == 'skipped')
     needs: [linux, macos]
     runs-on: ubuntu-latest
     steps:
