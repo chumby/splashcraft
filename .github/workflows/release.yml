@@ -52,8 +52,13 @@ jobs:
             target/packages/*.msi
 
   snap:
-    # amd64 only. Packed on the runner itself (Ubuntu 24.04, as the snap's core24 base).
-    runs-on: ubuntu-24.04
+    # Packed on a runner of each architecture (Ubuntu 24.04, as the snap's core24 base).
+    strategy:
+      matrix:
+        include:
+          - { arch: amd64, runner: ubuntu-24.04 }
+          - { arch: arm64, runner: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.runner }}
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@master
@@ -62,10 +67,10 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y libxkbcommon-dev libwayland-dev libasound2-dev
       - run: sudo snap install snapcraft --classic
       - name: The snap
-        run: packaging/snap/build.sh --destructive-mode
+        run: packaging/snap/build.sh --arch=${{ matrix.arch }} --destructive-mode
       - uses: actions/upload-artifact@v4
         with:
-          name: snap
+          name: snap-${{ matrix.arch }}
           path: packaging/snap/*.snap
 
   flatpak:

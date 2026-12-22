@@ -5,8 +5,9 @@
 #
 #   packaging/snap/build.sh [--arch=amd64|arm64] [--remote=SSH_HOST] [snapcraft options]
 #
-# amd64 (the default) uses `cargo build --release`, so this host must be Ubuntu 24.04 or
-# older (the binary runs on core24's glibc). arm64 uses packaging/linux/build-binaries.sh
+# amd64 (the default), and arm64 on an arm64 machine, use `cargo build --release`, so this host
+# must be Ubuntu 24.04 or older (the binary runs on core24's glibc). arm64 on another machine
+# uses packaging/linux/build-binaries.sh
 # (glibc 2.31), and snapcraft can't cross-build, so it is packed on an arm64 machine:
 # --remote=HOST copies snapcraft.yaml and payload/ to ~/splashcraft-snap on HOST over ssh,
 # runs `snapcraft pack` there (in LXD; HOST's user in the lxd group) and copies the snap
@@ -28,8 +29,10 @@ for a in "$@"; do
   shift
 done
 cd "$root"
+host=$(dpkg --print-architecture 2>/dev/null || uname -m)
 case "$arch" in
-amd64)
+# On a machine of the snap's own architecture (an arm64 CI runner too): a native build.
+amd64 | "$host")
   cargo build --release -p splashcraft
   binary=target/release/splashcraft
   ;;
