@@ -1,0 +1,2 @@
+E	lint_fz333.as	4	80	1184	Incompatible default value of type int where Function is expected.
+E	lint_fz333.as	4	91	1184	Incompatible default value of type String where XML is expected.

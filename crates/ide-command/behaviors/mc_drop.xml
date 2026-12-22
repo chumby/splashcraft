@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="mc_drop-dialog" category="Movieclip" name="Stop Dragging" class="movieclip, button">
+		<properties>
+		</properties>
+		<actionscript>
+<![CDATA[
+	//Stop Dragging Behavior
+	stopDrag();
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

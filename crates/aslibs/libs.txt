@@ -1,0 +1,42 @@
+# The libraries crates/aslibs builds. Each `library NAME` block:
+#   swc FILE                 the SWC written to swc/FILE
+#   target T                 the player whose built-in playerglobal.swc it is compiled against
+#   roots CLASS...           the classes compiled (everything they use follows), as compc's
+#                            include-classes
+#   define NS::NAME=VALUE... CONFIG constants
+#   import REPO REV DIR MODE where `aslibs import NAME CHECKOUT` copies the sources from: the
+#                            repository and revision (documentation), the folder in it, and
+#                            `all` (every file) or `used` (only the files the roots need)
+#   reference PATH           the SWC to compare with, under the reference folder (legacy
+#                            5.5's "ActionScript 3.0" configuration folder)
+#   link all                 every script depends on every other (linked whole when used)
+# The sources are in NAME/ (unchanged copies; see NAME/README.md).
+
+library textLayout
+  swc textLayout.swc
+  target FP10
+  roots flashx.textLayout.CoreClasses flashx.textLayout.EditClasses flashx.textLayout.ConversionClasses
+  define CONFIG::debug=false CONFIG::release=true
+  import https://github.com/apache/flex-tlf 2.0 textLayout/src all
+  reference libs/11.0/textLayout.swc
+
+library flex
+  swc flex.swc
+  target FP10
+  roots mx.core.mx_internal mx.core.IFlexModuleFactory mx.core.FlexModuleFactory mx.core.FlexApplicationBootstrap mx.resources.ResourceManager mx.events.FlexEvent mx.core.Singleton mx.modules.IModuleInfo mx.modules.ModuleManager mx.core.IFlexAsset mx.core.ByteArrayAsset mx.resources.IResourceModule mx.resources.IResourceManager mx.resources.ResourceManagerImpl mx.core.IFlexDisplayObject mx.core.FlexBitmap mx.core.BitmapAsset mx.core.IBorder mx.core.FlexMovieClip mx.core.MovieClipAsset mx.core.FlexSimpleButton mx.events.Request mx.core.FlexTextField mx.core.TextFieldAsset mx.core.ButtonAsset mx.core.EdgeMetrics mx.utils.LoaderUtil mx.core.FlexSprite mx.resources.IResourceBundle mx.core.MovieClipLoaderAsset mx.events.ResourceEvent mx.utils.NameUtil mx.core.IRepeaterClient mx.core.IFlexModule mx.core.RSLItem mx.modules.ModuleManagerGlobals mx.events.ModuleEvent mx.core.FlexLoader mx.resources.Locale mx.managers.SystemManagerGlobals mx.resources.LocaleSorter mx.resources.ResourceBundle mx.core.FontAsset mx.core.SpriteAsset mx.core.SimpleApplication mx.utils.StringUtil mx.core.RSLListLoader mx.events.RSLEvent mx.core.SoundAsset mx.modules.ModuleBase
+  define CONFIG::performanceInstrumentation=false
+  import https://github.com/apache/flex-sdk develop frameworks/projects/framework/src used
+  reference flex_sdk/4.0.0/frameworks/libs/flex.swc
+
+library ik
+  swc ik.swc
+  target FP10
+  roots fl.ik.IKManager fl.ik.IKArmature fl.ik.IKBone fl.ik.IKJoint fl.ik.IKMover fl.ik.IKEvent
+  reference libs/ik.swc
+  link all
+
+library lang
+  swc lang.swc
+  target FP10
+  roots fl.lang.Locale
+  link all

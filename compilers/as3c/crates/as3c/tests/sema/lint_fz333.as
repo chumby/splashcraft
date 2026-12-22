@@ -1,0 +1,5 @@
+package { import flash.display.*; import flash.text.*; import flash.media.*; import flash.events.*; import flash.net.*; class C0 extends Object { public function C0() { super(); with (x) { var o:String; } } } }
+import flash.display.*; import flash.text.*; import flash.media.*; import flash.events.*; import flash.xml.*;
+final class C1 extends Sprite { function C1(q:Sprite) { super(); return; if (arr = fscommand(onLoad--)) ; switch (trace()) { case 's': getTimer; default: try { flash.NaN += c === s.getTime(); } catch (e:Function) { ; } } } }
+dynamic class C2 extends MovieClip { static function g(q:Object, p:Function = -1, p:XML = '') { try { tf = Array(null, trace(1)).split; } catch (e:Object) { var b:Date; } for (var i = 0; i < 3; i++) ; tf._alpha = []; } public static var mc:TextField; internal const onLoad:RegExp = typeof undefined >= ' '; internal function m3(q:Error):* { return new Array(2.5).text.duplicateMovieClip; switch (this) { case {}: s.getBytesLoaded = tf++; default: ' '; } } }
+while (_level0) { ; }

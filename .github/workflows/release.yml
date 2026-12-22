@@ -1,0 +1,105 @@
+# Packages for a release: push a tag `vX.Y.Z` (or run it by hand: it then only keeps the files
+# as the run's artifacts). Signing happens when its secrets are set; see packaging/README.md.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+
+permissions:
+  contents: write
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with: { targets: "aarch64-unknown-linux-gnu, x86_64-pc-windows-gnu" }
+      - uses: Swatinem/rust-cache@v2
+      - uses: mlugg/setup-zig@v2
+      - run: sudo apt-get update && sudo apt-get install -y wixl zip
+      - run: cargo install --locked cargo-zigbuild cargo-deb cargo-generate-rpm
+      - name: Linux binaries, .deb and .rpm (x86_64 and arm64)
+        run: packaging/linux/build-binaries.sh && packaging/linux/build-packages.sh
+      - name: Windows .zip and .msi
+        env:
+          JSIGN_STORETYPE: ${{ secrets.JSIGN_STORETYPE }}
+          JSIGN_KEYSTORE: ${{ secrets.JSIGN_KEYSTORE }}
+          JSIGN_STOREPASS: ${{ secrets.JSIGN_STOREPASS }}
+          JSIGN_ALIAS: ${{ secrets.JSIGN_ALIAS }}
+        run: |
+          if [ -n "$JSIGN_STORETYPE" ]; then
+            curl -sSfL -o "$RUNNER_TEMP/jsign.jar" https://github.com/ebourg/jsign/releases/download/7.1/jsign-7.1.jar
+            JSIGN="$RUNNER_TEMP/jsign.jar" packaging/windows/build.sh --sign
+          else
+            packaging/windows/build.sh
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-windows
+          path: |
+            target/packages/*.deb
+            target/packages/*.rpm
+            target/packages/*.zip
+            target/packages/*.msi
+
+  macos:
+    runs-on: macos-latest
+    env:
+      MACOS_CERT_P12: ${{ secrets.MACOS_CERT_P12 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with: { targets: "aarch64-apple-darwin, x86_64-apple-darwin" }
+      - uses: Swatinem/rust-cache@v2
+      - name: Signing certificate
+        if: env.MACOS_CERT_P12 != ''
+        env:
+          MACOS_CERT_PASSWORD: ${{ secrets.MACOS_CERT_PASSWORD }}
+        run: |
+          kc="$RUNNER_TEMP/build.keychain-db"; pw=$(uuidgen)
+          security create-keychain -p "$pw" "$kc"
+          security set-keychain-settings -lut 21600 "$kc"
+          security unlock-keychain -p "$pw" "$kc"
+          echo "$MACOS_CERT_P12" | base64 --decode > "$RUNNER_TEMP/cert.p12"
+          security import "$RUNNER_TEMP/cert.p12" -k "$kc" -P "$MACOS_CERT_PASSWORD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple: -s -k "$pw" "$kc"
+          security list-keychains -d user -s "$kc" $(security list-keychains -d user | tr -d '"')
+          rm "$RUNNER_TEMP/cert.p12"
+      - name: App and disk image
+        env:
+          MACOS_SIGN_IDENTITY: ${{ secrets.MACOS_SIGN_IDENTITY }}
+          MACOS_NOTARY_KEY_P8: ${{ secrets.MACOS_NOTARY_KEY_P8 }}
+          MACOS_NOTARY_KEY_ID: ${{ secrets.MACOS_NOTARY_KEY_ID }}
+          MACOS_NOTARY_ISSUER: ${{ secrets.MACOS_NOTARY_ISSUER }}
+        run: |
+          if [ -n "$MACOS_SIGN_IDENTITY" ] && [ -n "$MACOS_NOTARY_KEY_P8" ]; then
+            export MACOS_NOTARY_KEY="$RUNNER_TEMP/notary.p8"
+            printf '%s' "$MACOS_NOTARY_KEY_P8" > "$MACOS_NOTARY_KEY"
+            packaging/macos/build-app.sh --universal --notarize --dmg
+          elif [ -n "$MACOS_SIGN_IDENTITY" ]; then
+            packaging/macos/build-app.sh --universal --sign --dmg
+          else
+            packaging/macos/build-app.sh --universal --dmg
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: target/packages/*.dmg
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [linux, macos]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: dist, merge-multiple: true }
+      - uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          files: dist/*

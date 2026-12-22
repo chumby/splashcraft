@@ -1,0 +1,96 @@
+version 17 46
+int 1 -1173909746
+int 2 1639241159
+int 3 1459791735
+int 4 415789675
+uint 1 1103004194
+uint 2 695557526
+decimals 0
+string 1 $\ufffd:$\u0000
+string 2 aa_
+ns 1 26 $\ufffd:$\u0000
+ns 2 5 aa_
+ns 3 25 $\ufffd:$\u0000
+nsset 1 []
+mn 1 7 Q(aa_,aa_)
+mn 2 9 M(aa_,[])
+mn 3 28 L[]
+mn 4 27 L[]
+mn 5 7 Q($\ufffd:$\u0000,$\ufffd:$\u0000)
+mn 6 16 S($\ufffd:$\u0000)
+mn 7 29 X
+mn 8 13 Q(aa_,$\ufffd:$\u0000)
+mn 9 27 L[]
+method 0
+methodInfo(6,[6,5,5],1,240,null,null,[2,0,2])
+method 1
+methodInfo(1,[1],2,116,null,null,null)
+method 2
+methodInfo(7,[6,8,7],2,208,null,null,[1,1,2])
+metadata 0
+metadataInfo(0,2,[0,0],[2,3])
+metadata 1
+metadataInfo(1,2,null,null)
+metadata 2
+metadataInfo(2,1,[2],[1])
+script 0
+startScript(0)
+traitCount(0)
+endScript()
+body 0
+startMethodBody(0,8,9,1,6,0,36)
+startOpcodes(0)
+startExceptions(2)
+exception(27,23,14,9,6)
+exception(36,11,3,1,8)
+OP_setlocal3()
+OP_coerce_u()
+OP_instanceof()
+target(3)
+OP_getglobalscope()
+OP_esc_xattr()
+OP_rshift()
+OP_sxi8()
+OP_coerce_a()
+OP_convert_i()
+OP_coerce_o()
+OP_declocal(22690)
+target(14)
+OP_initproperty(2)
+OP_add()
+OP_callproperty(19311,2)
+OP_modulo_p(-44550252)
+OP_astype(18)
+OP_add_p(-1244382210)
+endOpcodes()
+endExceptions()
+traitCount(1)
+functionTrait(181,6,5,0,null)
+endMethodBody()
+body 1
+startMethodBody(1,0,2,7,2,0,39)
+startOpcodes(1)
+startExceptions(1)
+exception(9,9,16,7,9)
+OP_bitxor()
+OP_sxi1()
+OP_bitxor()
+OP_iftrue(-29,7)
+OP_pushdecimal(9)
+target(9)
+OP_pop()
+OP_declocal_p(40499,81441)
+OP_dxnslate()
+OP_newclass(7)
+OP_convert_d()
+OP_getsuper(-289295491)
+OP_getglobalslot(15)
+OP_newfunction(20)
+OP_construct(7)
+OP_throw()
+OP_nextvalue()
+OP_ifngt(-15,39)
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()

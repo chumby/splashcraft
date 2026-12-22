@@ -1,0 +1,4 @@
+W /tmp/as3c-golden/metadata_ns/q/C.as:5:19: [1114] The super() statement will be executed prior to entering this constructor.  Add a call to super() within the constructor if you want to explicitly control when it is executed.
+ABC q.bi_internal [] false false EAAuAAAAAAUAAXELYmlfaW50ZXJuYWwLaHR0cDovL3gvYmkDFgIIBAACBwEDAQAAAQAAAAEAAQEGAAACCAEAAQEBAgPQMEcAAA==
+ABC q.C [] false false EAAuAAAAABADcTpDAAJyMgNpbnQXX19nb190b19kZWZpbml0aW9uX2hlbHAEZmlsZSMvdG1wL2FzM2MtZ29sZGVuL21ldGFkYXRhX25zL3EvQy5hcwNwb3MCNzIBcQFDBk9iamVjdBxfX2dvX3RvX2N0b3JfZGVmaW5pdGlvbl9oZWxwAjk4AjU0BQUBFgIWChgBAAUHAQMHAgQHAwsHAgwDAAACAAAAAgAAAAIAAwUCBggHCQ0CBggHDgUCBggHDwEDBAkEAAEBAUAAAgABAAAAAQIBA0QBAAIBAgMAAQEDBAPQMEcAAAECAQQFC9Aw0EkA0CQBaAFHAAACAgEBAxPQMGUAXQRmBDBdBGYEWAAdaANHAAA=
+DONE false

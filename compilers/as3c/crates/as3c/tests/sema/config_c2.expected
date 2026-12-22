@@ -1,0 +1,8 @@
+E	config_c2.as	4	1	1209	A configuration variable may only be declared const.
+E	config_c2.as	5	11	1208	The initializer for a configuration value must be a compile time constant.
+E	config_c2.as	6	20	1208	The initializer for a configuration value must be a compile time constant.
+E	config_c2.as	7	11	1151	A conflict exists with definition a in namespace FOO.
+E	config_c2.as	8	11	1211	Namespace FOO conflicts with a configuration namespace.
+E	config_c2.as	10	26	1210	A configuration value must be declared at the top level of a program or package.
+E	config_c2.as	10	50	1210	A configuration value must be declared at the top level of a program or package.
+E	config_c2.as	11	21	1210	A configuration value must be declared at the top level of a program or package.

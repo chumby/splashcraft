@@ -1,0 +1,6 @@
+﻿<?xml version="1.0"?>
+<flash_preset version="1.0">
+	<filter name="Blur" enabled="true" blurX="12" blurY="5" quality="medium"/>
+	<filter name="DropShadow" enabled="true" blurX="5" blurY="5" strength="100" quality="low" angle="200" distance="5" knockout="false" inner="false" color="#00ff0080" hideObject="false"/>
+	<filter name="GradientGlow" enabled="true" blurX="5" blurY="5" strength="100" quality="low" angle="45" distance="5" knockout="false" type="outer" colors="[#ffffff00:0], [#000000ff:255]"/>
+</flash_preset>

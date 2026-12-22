@@ -1,0 +1,17 @@
+<abc>
+<class name='shapes:IThing' slot='1'>
+<info type='shapes:IThing'/>
+<iinit>
+<info name='' paramTypes='' paramNames=''/>
+</iinit>
+<getter name='shapes:IThing:thing' dispID='0' attr='0'>
+<info name='' paramTypes='' returnType='int' paramNames=''/>
+</getter>
+<method name='shapes:IThing:draw' dispID='0' attr='0'>
+<info name='' paramTypes='int ' returnType='String' paramNames=''/>
+</method>
+<cinit>
+<info name='' paramTypes='' paramNames=''/>
+</cinit>
+</class>
+</abc>

@@ -1,0 +1,10 @@
+# The library crates must never print or exit (requirements §2.1). The CLI opts out locally.
+disallowed-macros = [
+    { path = "std::print", reason = "library code must not print; return diagnostics" },
+    { path = "std::println", reason = "library code must not print; return diagnostics" },
+    { path = "std::eprint", reason = "library code must not print; return diagnostics" },
+    { path = "std::eprintln", reason = "library code must not print; return diagnostics" },
+]
+disallowed-methods = [
+    { path = "std::process::exit", reason = "library code must not exit" },
+]

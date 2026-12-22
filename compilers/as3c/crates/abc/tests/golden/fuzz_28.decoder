@@ -1,0 +1,48 @@
+version 16 46
+int 1 1869458760
+int 2 -131662745
+int 3 150263362
+int 4 -814199040
+uint 1 -386697199
+uint 2 1539543797
+uint 3 -1088067283
+uint 4 35686445
+double 1 2.0644823506939184E188
+double 2 NaN
+decimals 0
+string 1 zyba$_
+string 2 :$$$
+string 3 
+string 4 y
+ns 1 22 null
+ns 2 8 zyba$_
+ns 3 23 zyba$_
+ns 4 8 :$$$
+ns 5 8 :$$$
+nsset 1 [zyba$_]
+mn 1 14 M(,[zyba$_])
+mn 2 18 S(CONSTANT_RTQnameLA)
+mn 3 16 null
+mn 4 14 M(null,null)
+mn 5 7 X
+mn 6 13 Q(:$$$,)
+mn 7 7 Q(null,:$$$)
+mn 8 14 M(y,[zyba$_])
+mn 9 9 M(y,[zyba$_])
+method 0
+methodInfo(11,[8],1,206,[10],[24],[2])
+method 1
+methodInfo(6,[6],6,51,null,null,null)
+method 2
+methodInfo(11,[5,6,0],2,177,null,null,[2,3,2])
+metadata 0
+metadataInfo(0,3,null,null)
+metadata 1
+metadataInfo(1,4,[2,3],[0,4])
+metadata 2
+metadataInfo(2,3,[2],[1])
+script 0
+startScript(0)
+traitCount(1)
+methodTrait(210,4,5,2,[2])
+endScript()

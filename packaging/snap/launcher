@@ -1,0 +1,10 @@
+#!/bin/sh
+# Runs before SplashCraft in the snap: sends ALSA's default device to PulseAudio
+# (PipeWire's pulse server on newer desktops), the snap's way to the sound card.
+if [ ! -e "$HOME/.asoundrc" ]; then
+  cat > "$HOME/.asoundrc" <<'ALSA'
+pcm.!default { type pulse fallback "sysdefault" }
+ctl.!default { type pulse fallback "sysdefault" }
+ALSA
+fi
+exec "$@"

@@ -1,0 +1,53 @@
+$TTRuffle - Object markup
+$DS
+The movie in the classic object and embed tags with the SWF player's parameters (play, loop, quality, scale, salign, wmode, menu, bgcolor), which Ruffle (ruffle.rs), loaded from its CDN (unpkg), takes over in any modern browser. Ruffle's other options are in the page's script.
+$DF
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>$TI</title>
+<style>
+html, body { margin: 0; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; background-color: $BG; }
+</style>
+</head>
+<body>
+<object type="application/x-shockwave-flash" data="$MO.swf" width="$WI" height="$HE" id="$TI">
+$PO
+<embed type="application/x-shockwave-flash" width="$WI" height="$HE" name="$TI" $PE/>
+</object>
+$MT
+$MU
+$BL
+<script>
+// Ruffle's options for every movie on the page; the object's parameters and the browser
+// extension's settings are kept where these don't say otherwise. All options:
+// https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#configuration-options
+window.RufflePlayer = window.RufflePlayer || {};
+window.RufflePlayer.config = {
+    ...window.RufflePlayer.config,
+    // "on": play at once (muted until clicked where the browser blocks sound); "off": wait
+    // for a click; "auto": play when the browser allows sound, else wait for a click.
+    autoplay: "$RP",
+    // Over the movie while the browser blocks its sound: "visible" or "hidden".
+    unmuteOverlay: "$RU",
+    // Ruffle replaces the SWF player's object and embed tags.
+    polyfills: true,
+    // Leave the movie to a native SWF player plug-in where one is still installed.
+    favorFlash: true,
+    // Black bars outside the stage: "fullscreen" (only then), "on", "off".
+    letterbox: "fullscreen",
+    // "on", "rightClickOnly", "off".
+    contextMenu: "on",
+    // The Ruffle logo while loading.
+    splashScreen: true,
+    // Links the movie opens: "allow", "confirm", "deny".
+    openUrlMode: "allow",
+    // Console messages: "error", "warn", "info", "debug", "trace".
+    logLevel: "error",
+};
+</script>
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</body>
+</html>

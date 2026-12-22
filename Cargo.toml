@@ -1,0 +1,112 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/ide-xfl",
+    "crates/ide-flabin",
+    "crates/ide-model",
+    "crates/ide-command",
+    "crates/ide-jsfl",
+    "crates/ide-mcp",
+    "crates/ide-render",
+    "crates/ide-tween",
+    "crates/ide-geom",
+    "crates/ide-svg",
+    "crates/ide-deflate",
+    "crates/ide-jpeg",
+    "crates/ide-publish",
+    "crates/ide-player",
+    "crates/ide-cli",
+    "crates/splashcraft",
+    "crates/playerglobal",
+    "crates/aslibs",
+    "crates/ide-cff",
+    "crates/ide-lsp",
+    "crates/ide-asm",
+    # The ActionScript compilers, merged from their own repositories on 2026-11-19 with their
+    # history (PLAN §11, §11a).
+    "compilers/as2c",
+    "compilers/as3c/crates/abc",
+    "compilers/as3c/crates/syntax",
+    "compilers/as3c/crates/as3c",
+    "compilers/as3c/crates/cli",
+]
+# Ruffle's parts, a workspace of their own (third_party/ruffle/SPLASHCRAFT.md).
+exclude = ["third_party/ruffle"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.88"
+version = "0.1.0"
+
+[workspace.dependencies]
+# The clocks, which panic in a browser when they are the standard library's.
+web-time = "1.1"
+ide-xfl = { path = "crates/ide-xfl" }
+ide-flabin = { path = "crates/ide-flabin" }
+ide-model = { path = "crates/ide-model" }
+ide-command = { path = "crates/ide-command" }
+ide-jsfl = { path = "crates/ide-jsfl" }
+ide-mcp = { path = "crates/ide-mcp" }
+ide-render = { path = "crates/ide-render" }
+ide-tween = { path = "crates/ide-tween" }
+ide-geom = { path = "crates/ide-geom" }
+ide-svg = { path = "crates/ide-svg" }
+ide-deflate = { path = "crates/ide-deflate" }
+ide-jpeg = { path = "crates/ide-jpeg" }
+ide-publish = { path = "crates/ide-publish" }
+ide-player = { path = "crates/ide-player" }
+# SplashCraft's own playerglobal.swc files, built from Ruffle's AVM2 globals (crates/playerglobal).
+playerglobal = { path = "crates/playerglobal" }
+# SplashCraft's own textLayout.swc and flex.swc, built from Apache Flex sources (crates/aslibs).
+aslibs = { path = "crates/aslibs" }
+ide-cff = { path = "crates/ide-cff" }
+# Script services: syntax checks, outlines and the language server (crates/ide-lsp).
+ide-lsp = { path = "crates/ide-lsp" }
+# ActionScript bytecode as .avm1/.avm2 assembly text, and back (crates/ide-asm).
+ide-asm = { path = "crates/ide-asm" }
+# The ActionScript 2 compiler (compilers/as2c, PLAN §11): a clean-room compiler, MIT OR
+# Apache-2.0, that replaced the GPL MTASC port in ~/as2c (2026-11-14). Merged from ~/as2c1.
+as2c = { path = "compilers/as2c" }
+# The ActionScript 3 compiler (compilers/as3c, PLAN §11a): MIT OR Apache-2.0, its public API
+# (`as3c::compile`, `TimelineClass`). Merged from ~/as3c.
+as3c = { path = "compilers/as3c/crates/as3c" }
+as3c-abc = { path = "compilers/as3c/crates/abc" }
+as3c-syntax = { path = "compilers/as3c/crates/syntax" }
+flate2 = "1"
+# Video decoders for the stage (as Ruffle's software video backend pins them; pure Rust,
+# MIT / Apache-2.0).
+h263-rs = { git = "https://github.com/ruffle-rs/h263-rs", rev = "27ee833ca97aadd2a14cf0b3b4ec8b53f31ff6bd" }
+h263-rs-deblock = { git = "https://github.com/ruffle-rs/h263-rs", rev = "27ee833ca97aadd2a14cf0b3b4ec8b53f31ff6bd" }
+h263-rs-yuv = { git = "https://github.com/ruffle-rs/h263-rs", rev = "27ee833ca97aadd2a14cf0b3b4ec8b53f31ff6bd" }
+nihav_core = { git = "https://github.com/ruffle-rs/nihav-vp6", rev = "12d0bdf10a85641dc2de3d6900c747894431ed77" }
+nihav_codec_support = { git = "https://github.com/ruffle-rs/nihav-vp6", rev = "12d0bdf10a85641dc2de3d6900c747894431ed77" }
+nellymoser-rs = { git = "https://github.com/ruffle-rs/nellymoser", rev = "073eb48d907201f46dea0c8feb4e8d9a1d92208c" }
+nihav_duck = { git = "https://github.com/ruffle-rs/nihav-vp6", rev = "12d0bdf10a85641dc2de3d6900c747894431ed77" }
+# The stage and image export rasteriser (ide-render::paint); pure Rust, BSD-3-Clause.
+tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
+# Library JPEGs (stage, and publishing one as lossless); pure Rust, MIT / Apache-2.0 / Zlib.
+zune-jpeg = "0.5"
+# Ruffle's SWF reader/writer (third_party/ruffle). No C dependencies.
+swf = { path = "third_party/ruffle/swf" }
+# Pinned to Ruffle's versions so Test Movie can share egui's wgpu device (PLAN §2).
+egui = "0.36.1"
+eframe = { version = "0.36.1", default-features = false }
+miniz_oxide = "0.8"
+serde = { version = "1", features = ["derive"] }
+regex = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+ttf-parser = "0.25"
+log = "0.4"
+clap = { version = "4", features = ["derive"] }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.dev.package."*"]
+opt-level = 2

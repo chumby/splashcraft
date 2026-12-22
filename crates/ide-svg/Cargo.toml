@@ -1,0 +1,24 @@
+[package]
+name = "ide-svg"
+description = "SVG import for SplashCraft: an SVG document (through usvg) as FLA drawing objects. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+ide-model.workspace = true
+ide-geom.workspace = true
+ide-command.workspace = true
+ide-render.workspace = true
+# Checking a fallback font has a character (the same version usvg's fontdb uses).
+ttf-parser.workspace = true
+# The resvg project's SVG parser and simplifier (MIT OR Apache-2.0), with text: fontdb
+# (no file access; fonts come from the caller) and harfrust shaping, all pure Rust.
+usvg = { version = "0.50", default-features = false, features = ["svgz", "text"] }
+# Its renderer (same licence; tiny-skia, pure Rust), for what FLA vectors can't show:
+# soft masks and GIF/WebP images become bitmaps. No text or system fonts.
+resvg = { version = "0.50", default-features = false, features = ["raster-images"] }
+
+[lints]
+workspace = true

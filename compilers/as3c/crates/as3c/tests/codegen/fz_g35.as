@@ -1,0 +1,8 @@
+package pk { public interface I0 { function im():void; } }
+package pk { public dynamic class C0 extends Error { public function C0() { if (!g1) { do {  } while ([[(g1.a++), ("q\n" + g1)], ((g1 !== false) / /x/)]); if (g1[0]) { return; g1 = g2; } var v3t8:Array = (function (p:Number) { return p + g2; }); } else { (g2++); } ; } trace(NaN); } }
+import pk.*;
+function f0(...r):* { return r.length; }
+var g1:* = {a: 1, b: [1, 2], m: function ():* { return 1; }}; var g2:Object = new Object();
+if ((g2.a++)) {  } else { trace((function (p:uint) { return p + g1; })); for (var i1:int = 0; i1 < 3; i1++) { throw trace(g1, (Math.max(g1, 's') % trace(g2, g1, g2)), g1); function fn40(a0:uint, a1:Array) {  } trace(g1); } with (((++g1) <= (--g1))) { trace([(--g2[0]), (g1 ? g2 : g2.m(({}), g1, /x/))]); do { try {  } catch (x3:*) { g2 = g1; g2 = typeof g2.toString(); } finally { continue; var v5t6:Object = delete g1.a; } switch (new XML(0x10, String(g2, g2))) { case undefined: break; case undefined: continue; } } while (g2); } }
+for each (var e0 in g2) { continue; try { function fn86(a0:Object, a1:String):void { for (var i3:int = 0; i3 < 3; i3++) { ; } trace(a0); } continue; } finally {  } function fn66(a0:*, a1:int, a2) { while ([a1, (function (p:uint) { return p + a0; })]) { (++g1); } ; for (var i2:int = 0; i2 < 3; i2++) { lab3: { return; break lab3; } function fn13(a0:Function) {  } try { trace(((a2--) ? (f0(a1) && a0.b) : ([-129, g1] ? (g2 += a2) : -a2))); continue; continue; } catch (x3:Error) { continue; new Object(((a0 ? g2 : g1) ? g1 : g2.m()), ((a0 < a0) && g1.@x)); var v0t1:int = a0; } catch (x3:TypeError) {  } finally { a2 = (typeof a2 ? delete g2.a : a0); return; } } } }
+throw (function (p:Number) { return p + g2; });

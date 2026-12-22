@@ -1,0 +1,10 @@
+package pk { public interface I0 { function im():void; } }
+package pk { public dynamic class C0 { public function C0() { try { if (((++g1) ? Number() : new RegExp(delete g1.a, +g2))) {  } else { with ([(g2 is String), (g1 * (g2 ? g1 : (<><b/></>)))]) {  } for (var k3 in ((++g1) <= String((g2 >= 128), g2[0], new C0(g1, g2)))) { break; } } return; } finally {  } } } }
+import pk.*;
+function f0(...r):* { return r.length; }
+var g1:* = {a: 1, b: [1, 2], m: function ():* { return 1; }}; var g2:Object = new Object();
+for each (var e0 in int()) { try { function fn9(a0:Function, a1:XML, a2:Object, ...rest) { trace([g1, a0]); g2 = delete a1.a; } } catch (x1:TypeError) {  } finally { for (var k2 in (g1 += (<><b/></>))) { for each (var e3 in g1) {  } } throw g2; } try {  } finally { for (var k2 in isNaN(g2, g1, trace())) { try { var v2t9:XML = [[(NaN ? g1 : g1), g1], [(g2 ? g2 : g2), g2]]; } catch (x3:Error) { continue; var v5t6:Object = (<><b/></>); } finally { g1 = [delete g2.a, (~false === (NaN & g1))]; } } for (var i2:int = 0; i2 < 3; i2++) { while (g1.@x) { ({}); 127; ; } switch (g2) {  default: trace(g2); } throw g2; } } if (f0((g1.a ? [g2, g2] : (2.5 ? false : null)))) { throw (g1 < ((({a: 1, b: 'x'}) !== g1) ? (++g1) : g2.@x)); } else { if (-parseInt((g2 ? g1 : g2))) { if (g2.length) {  } else { break; continue; } function fn40(a0:*, a1:uint, a2:Number, a3 = null, ...rest):* { [((g1 in a0) * g1), new RegExp(('' ? a0 : ''), new RegExp(g2))]; trace(((a1.@x ? a3[0] : +a1) ^ (!a1 == a1))); } lab3: { trace(new RegExp((function (p) { return p + g1; }))); break lab3; } } for (var i2:int = 0; i2 < 3; i2++) { if (new C0()) { ; var v1t5:Boolean = trace(delete g1.a, String()); g1; } else { g1 = g1; } switch (g1.m(Math.max())) { case true: g1; case 0: trace((function (p:Number) { return p + g1; })); case true: break; default: break; } } switch (void (g2.a = typeof g2)) { case null: throw g1.@x; case g2.a: g2 = ''; case 1: var v4t9:XML = new Date(); default: lab3: { var v1t0 = (g2.length != delete g2.a); break lab3; } } } }
+for (var i0:int = 0; i0 < 3; i0++) {  }
+;
+lab0: { with (({})) { g2; } break lab0; }
+with ((g1 ? [g2, Math.max()] : g2)) {  }

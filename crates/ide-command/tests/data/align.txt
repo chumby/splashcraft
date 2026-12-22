@@ -1,0 +1,5472 @@
+@@ al_bottom pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_bottom post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="130"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="109.5"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_bottom_stage pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_bottom_stage post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="330"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="200"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="309.5"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_hc_stage pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_hc_stage post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="215"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="45"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-85"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_horizontal_center pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_horizontal_center post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="145"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-25"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-155"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_left pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_left post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-190"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-310"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_left_stage pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_left_stage post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-10"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-320"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_right pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_right post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="290"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="140"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_top pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_top post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="-80"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="-20"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_vertical_center pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ al_vertical_center post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="-40"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="44.75"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ alfr_hc pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!2200 1400S2|201 1400!201 1400|201 400!201 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!5226 2003S2|5226 4000!5226 4000|4000 4000!4000 4000|4000 2003!4000 2003|5226 2003"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!8014 1811S2|6400 1811!6400 1811|6400 800!6400 800|8014 800!8014 800|8014 1811"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ alfr_hc post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="145.35"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!2200 1400S2|201 1400!201 1400|201 400!201 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-25.3"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!5226 2003S2|5226 4000!5226 4000|4000 4000!4000 4000|4000 2003!4000 2003|5226 2003"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-155"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!8014 1811S2|6400 1811!6400 1811|6400 800!6400 800|8014 800!8014 800|8014 1811"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ almix_bottom pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f97-00008705" lastModified="1794252695"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="360" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ almix_bottom pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f97-00008705" lastModified="1794252695">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ almix_bottom post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f97-00008705" lastModified="1794252695"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-3.2"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true" centerPoint3DX="360" centerPoint3DY="275">
+<matrix>
+<Matrix tx="360" ty="275"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix ty="230"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ almix_bottom post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f97-00008705" lastModified="1794252695">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ almix_left pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f93-0000867f" lastModified="1794252691"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="360" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ almix_left pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f93-0000867f" lastModified="1794252691">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ almix_left post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f93-0000867f" lastModified="1794252691"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="-63.2" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true" centerPoint3DX="50" centerPoint3DY="65">
+<matrix>
+<Matrix tx="50" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<matrix>
+<Matrix tx="-140"/>
+</matrix>
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-140"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+<DOMShape selected="true" isFloating="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ almix_left post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f93-0000867f" lastModified="1794252691">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ almix_vertical_center pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f95-000086c2" lastModified="1794252693"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="360" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ almix_vertical_center pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f95-000086c2" lastModified="1794252693">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ almix_vertical_center post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f95-000086c2" lastModified="1794252693"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-84.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true" centerPoint3DX="360" centerPoint3DY="160">
+<matrix>
+<Matrix tx="360" ty="160"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<matrix>
+<Matrix ty="-115"/>
+</matrix>
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="-115"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix ty="115"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ almix_vertical_center post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f95-000086c2" lastModified="1794252693">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ dist_bottom_edge pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_bottom_edge post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="44.5"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_horizontal_center pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_horizontal_center post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-20"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_left_edge pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_left_edge post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-35"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_left_stage pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_left_stage post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-10"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="35"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="150"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_right_edge pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_right_edge post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-5"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_top_edge pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_top_edge post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="20"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_vertical_center pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ dist_vertical_center post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="32.25"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ distfr_vc pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!2200 1400S2|201 1400!201 1400|201 400!201 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!5226 2003S2|5226 4000!5226 4000|4000 4000!4000 4000|4000 2003!4000 2003|5226 2003"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!8014 1811S2|6400 1811!6400 1811|6400 800!6400 800|8014 800!8014 800|8014 1811"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ distfr_vc post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!2200 1400S2|201 1400!201 1400|201 400!201 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!5226 2003S2|5226 4000!5226 4000|4000 4000!4000 4000|4000 2003!4000 2003|5226 2003"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="32.3"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!8014 1811S2|6400 1811!6400 1811|6400 800!6400 800|8014 800!8014 800|8014 1811"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ distmix_hc pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f99-00008748" lastModified="1794252697"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="360" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ distmix_hc pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f99-00008748" lastModified="1794252697">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ distmix_hc post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f99-00008748" lastModified="1794252697"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="135.85" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true" centerPoint3DX="360" centerPoint3DY="65">
+<matrix>
+<Matrix tx="360" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<matrix>
+<Matrix tx="-30"/>
+</matrix>
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-30"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+<DOMShape selected="true" isFloating="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ distmix_hc post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f99-00008748" lastModified="1794252697">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ match_h pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ match_h post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix d="2" ty="-45"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix d="1.98019409179688" ty="-63.95"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ match_stage pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ match_stage post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="5.5" d="8" tx="-270" ty="-315"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="9.16667175292969" d="4" tx="-1878.35" ty="-450"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="6.875" d="7.92079162597656" tx="-2115" ty="-451.6"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ match_w pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ match_w post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.66667175292969" tx="-153.35"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.25" tx="-90"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ match_wh pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ match_wh post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix d="2" ty="-45"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.66667175292969" tx="-153.35"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.25" d="1.98019409179688" tx="-90" ty="-63.95"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ matchfr_wh pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!2200 1400S2|201 1400!201 1400|201 400!201 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!5226 2003S2|5226 4000!5226 4000|4000 4000!4000 4000|4000 2003!4000 2003|5226 2003"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!8014 1811S2|6400 1811!6400 1811|6400 800!6400 800|8014 800!8014 800|8014 1811"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ matchfr_wh post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix d="1.99699401855469" ty="-44.85"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!2200 1400S2|201 1400!201 1400|201 400!201 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.63050842285156" tx="-145.4"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!5226 2003S2|5226 4000!5226 4000|4000 4000!4000 4000|4000 2003!4000 2003|5226 2003"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.23854064941406" d="1.97526550292969" tx="-85.95" ty="-63.65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!8014 1811S2|6400 1811!6400 1811|6400 800!6400 800|8014 800!8014 800|8014 1811"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ matchmix_wh pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f9b-0000878b" lastModified="1794252699"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="360" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ matchmix_wh pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f9b-0000878b" lastModified="1794252699">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ matchmix_wh post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f9b-0000878b" lastModified="1794252699"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true" centerPoint3DX="360" centerPoint3DY="65">
+<matrix>
+<Matrix a="1.27436828613281" d="2.33200073242188" tx="360" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="1.27436828613281" d="2.33200073242188" tx="-52.1" ty="-366.3"/>
+</matrix>
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.27436828613281" d="2.33200073242188" tx="-52.1" ty="-366.3"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="1.01950073242188" d="2.33200073242188" tx="-1.15" ty="-59.95"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ matchmix_wh post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f9b-0000878b" lastModified="1794252699">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ space_h pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ space_h post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-15"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ space_h_stage pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ space_h_stage post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-10"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="55"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="150"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ space_v pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ space_v post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!5200 2000S6|5200 4000!5200 4000|4000 4000!4000 4000|4000 2000!4000 2000|5200 2000"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="19.75"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8000 1810S6|6400 1810!6400 1810|6400 800!6400 800|8000 800!8000 800|8000 1810"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ spacefr_h pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!2200 1400S2|201 1400!201 1400|201 400!201 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!5226 2003S2|5226 4000!5226 4000|4000 4000!4000 4000|4000 2003!4000 2003|5226 2003"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!8014 1811S2|6400 1811!6400 1811|6400 800!6400 800|8014 800!8014 800|8014 1811"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ spacefr_h post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!2200 1400S2|201 1400!201 1400|201 400!201 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-15.65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!5226 2003S2|5226 4000!5226 4000|4000 4000!4000 4000|4000 2003!4000 2003|5226 2003"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<edges>
+<Edge fillStyle1="1" edges="!8014 1811S2|6400 1811!6400 1811|6400 800!6400 800|8014 800!8014 800|8014 1811"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ spacemix_v pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f9d-000087ce" lastModified="1794252701"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-94.9"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="360" ty="65"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ spacemix_v pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f9d-000087ce" lastModified="1794252701">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ spacemix_v post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af21f9d-000087ce" lastModified="1794252701"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMRectangleObject objectWidth="60" objectHeight="100" x="200" y="100" selected="true" lockFlag="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="105.8" ty="-57.7"/>
+</matrix>
+<fill>
+<SolidColor color="#0000FF"/>
+</fill>
+<stroke>
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</stroke>
+</DOMRectangleObject>
+<DOMSymbolInstance libraryItemName="Sym" selected="true" centerPoint3DX="360" centerPoint3DY="99.45">
+<matrix>
+<Matrix tx="360" ty="99.45"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+</DOMSymbolInstance>
+<DOMGroup selected="true">
+<matrix>
+<Matrix ty="-0.05"/>
+</matrix>
+<members>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix ty="-0.05"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FFFF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!3000 5000S6|4600 5000!4600 5000|4600 6000!4600 6000|3000 6000!3000 6000|3000 5000"/>
+</edges>
+</DOMShape>
+</members>
+</DOMGroup>
+<DOMShape selected="true" isFloating="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ spacemix_v post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af21f9d-000087ce" lastModified="1794252701">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-360" ty="-65"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!7200 800[7531 800 7765 946!7765 946[8000 1093 8000 1300!8000 1300[8000 1507 7765 1653!7765 1653[7531 1800 7200 1800!7200 1800[6869 1800 6634 1653!6634 1653[6400 1507 6400 1300!6400 1300[6400 1093 6634 946!6634 946[6869 800 7200 800"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0"?>
+<flash_preset version="1.0">
+	<filter name="Glow" enabled="true" blurX="5" blurY="5" strength="250" quality="low" knockout="false" inner="true" color="#ff0000ff"/>
+	<filter name="Bevel" enabled="false" blurX="5" blurY="5" strength="100" quality="low" angle="45" distance="5" knockout="false" type="full" highlightColor="#ffff00ff" shadowColor="#000000ff"/>
+	<filter name="GradientBevel" enabled="true" blurX="5" blurY="5" strength="100" quality="high" angle="45" distance="5" knockout="false" type="inner" colors="[#ffffffff:0], [#ff000000:128], [#000000ff:255]"/>
+	<filter name="AdjustColor" enabled="true" brightness="20" contrast="0" saturation="0" hue="-40"/>
+</flash_preset>

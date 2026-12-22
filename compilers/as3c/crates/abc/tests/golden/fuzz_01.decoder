@@ -1,0 +1,68 @@
+version 16 46
+int 1 -1968803275
+int 2 892652718
+uint 1 1319934166
+uint 2 855625789
+double 1 -4.043236739032173E86
+decimals 0
+string 1 .b$zx:
+string 2 
+string 3 $y
+string 4 
+ns 1 24 .b$zx:
+ns 2 8 
+ns 3 23 null
+ns 4 5 .b$zx:
+mn 1 7 Q(,null)
+mn 2 29 X
+mn 3 18 S(CONSTANT_RTQnameLA)
+mn 4 18 S(CONSTANT_RTQnameLA)
+mn 5 17 S(CONSTANT_RTQnameL)
+mn 6 17 S(CONSTANT_RTQnameL)
+mn 7 29 X
+mn 8 17 S(CONSTANT_RTQnameL)
+mn 9 9 X
+mn 10 9 M(,null)
+mn 11 18 S(CONSTANT_RTQnameLA)
+mn 12 13 Q(,.b$zx:)
+method 0
+methodInfo(8,[8,0,14],0,140,[0],[7],[2,3,4])
+method 1
+methodInfo(0,[14],4,156,[2,2],[18,12],[3])
+method 2
+methodInfo(9,[6],5,12,[1],[13],null)
+method 3
+methodInfo(0,[9,3,14],1,152,[1],[11],[1,1,1])
+method 4
+methodInfo(3,[10,11],1,188,[2],[0],[4,6])
+method 5
+methodInfo(8,[2,9,2],3,32,null,null,null)
+method 6
+methodInfo(1,[9],1,96,null,null,null)
+method 7
+methodInfo(4,null,2,160,null,null,null)
+metadata 0
+metadataInfo(0,0,[3],[4])
+class 0
+startInstance(7,4,false,false,false,[4,2],0,0)
+traitCount(0)
+endInstance()
+startClass(7,0)
+traitCount(4)
+methodTrait(242,12,2,5,[0,0])
+slotTrait(134,2,5,8,1,6,null)
+functionTrait(229,4,8,9,[0,0])
+slotTrait(208,12,2,8,0,0,[0,0])
+endClass()
+script 0
+startScript(6)
+traitCount(2)
+slotTrait(150,12,5,13,0,0,null)
+methodTrait(161,5,0,2,null)
+endScript()
+script 1
+startScript(6)
+traitCount(2)
+slotTrait(38,10,4,8,11,29,null)
+methodTrait(114,9,0,1,[0,0])
+endScript()

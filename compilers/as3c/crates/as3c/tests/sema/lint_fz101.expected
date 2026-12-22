@@ -1,0 +1,4 @@
+E	lint_fz101.as	1	456	1108	Decrement operand is invalid.
+E	lint_fz101.as	1	456	1108	Decrement operand is invalid.
+E	lint_fz101.as	1	260	1048	Method cannot be used as a constructor.
+E	lint_fz101.as	4	78	1184	Incompatible default value of type int where Function is expected.

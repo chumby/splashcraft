@@ -1,0 +1,85 @@
+version 16 46
+int 1 -2052255013
+int 2 80088505
+int 3 -1838998949
+int 4 -2090271997
+uint 1 849809492
+uint 2 1932047775
+double 1 8.915000354700181E-94
+double 2 NaN
+double 3 0.5
+double 4 2.6508330179150267E-100
+decimals 0
+string 1 :
+string 2 \ufffd
+string 3 $_xy$x
+string 4 
+string 5 cc:z
+string 6 a_xa
+string 7 
+string 8 
+string 9 \ufffd\ufffd..\ufffd
+string 10 \ufffd\ufffd\ufffd
+string 11 \ufffd\u0000\u007f\ufffd
+string 12 _
+ns 1 22 
+ns 2 26 $_xy$x
+nsset 1 []
+nsset 2 [$_xy$x,null,]
+nsset 3 X
+mn 1 28 L[$_xy$x,null,]
+mn 2 14 X
+mn 3 9 M(\ufffd\ufffd..\ufffd,[$_xy$x,null,])
+mn 4 16 S(a_xa)
+mn 5 7 Q($_xy$x,)
+mn 6 16 X
+mn 7 7 Q($_xy$x,null)
+mn 8 7 Q(,)
+mn 9 9 X
+mn 10 7 Q(,)
+mn 11 7 Q($_xy$x,null)
+method 0
+methodInfo(3,null,14,54,null,null,null)
+method 1
+methodInfo(11,null,7,59,[10],[24],null)
+metadata 0
+metadataInfo(0,8,null,null)
+class 0
+startInstance(1,10,false,false,false,[4,7],1,4)
+traitCount(1)
+slotTrait(192,9,2,10,0,0,[0])
+endInstance()
+startClass(1,1)
+traitCount(0)
+endClass()
+script 0
+startScript(0)
+traitCount(2)
+methodTrait(210,5,4,0,[0,0])
+slotTrait(198,5,4,11,0,0,null)
+endScript()
+script 1
+startScript(0)
+traitCount(2)
+slotTrait(176,5,5,11,0,0,null)
+slotTrait(144,1,0,12,0,0,null)
+endScript()
+body 0
+startMethodBody(0,8,9,6,4,0,16)
+startOpcodes(0)
+startExceptions(1)
+exception(0,14,10,8,11)
+target(0)
+OP_ifnlt(38,4)
+OP_callproperty(94073,1510)
+target(10)
+OP_getproperty(7855)
+OP_bitnot()
+target(14)
+OP_bitnot()
+OP_decrement_i()
+endOpcodes()
+endExceptions()
+traitCount(1)
+methodTrait(3,9,5,0,null)
+endMethodBody()

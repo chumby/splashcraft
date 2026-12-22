@@ -1,0 +1,17 @@
+W	lint_fz1234.as	1	1	1008	variable 'onLoad' has no type declaration.
+W	lint_fz1234.as	1	1	1082	Migration issue: Method g will behave differently in ActionScript 3.0 due to the change in scoping for the this keyword. See the entry for warning 1083 for additional information.
+W	lint_fz1234.as	1	1	1086	Migration issue: ActionScript 3.0 iterates over an object's properties within a "for x in target" statement in random order.
+W	lint_fz1234.as	1	1	1114	The super() statement will be executed prior to entering this constructor.  Add a call to super() within the constructor if you want to explicitly control when it is executed.
+W	lint_fz1234.as	1	1	3553	Function value used where type Boolean was expected.  Possibly the parentheses () are missing after this function reference.
+W	lint_fz1234.as	1	1	3575	Date(x) behaves the same as new Date().toString(). To cast a value to type Date use "x as Date" instead of Date(x).
+W	lint_fz1234.as	1	1	3583	More than one argument named 'p' specified.  References to that argument will always resolve to the last one.
+W	lint_fz1234.as	1	1	3583	More than one argument named 'q' specified.  References to that argument will always resolve to the last one.
+W	lint_fz1234.as	1	182	1084	class 'C0' will be scoped to the default namespace:  internal.  It will not be visible outside of this package.
+W	lint_fz1234.as	1	228	3583	More than one argument named 'p' specified.  References to that argument will always resolve to the last one.
+W	lint_fz1234.as	1	252	1110	The constant was not initialized.
+W	lint_fz1234.as	1	271	1008	variable 'i' has no type declaration.
+W	lint_fz1234.as	1	288	1106	Empty statement found where block of code expected. Did you type ';' accidentally?
+W	lint_fz1234.as	1	298	1112	Array(x) behaves the same as new Array(x).  To cast a value to type Array use the expression x as Array instead of Array(x).
+W	lint_fz1234.as	3	47	1008	variable '_level0' has no type declaration.
+W	lint_fz1234.as	3	47	1084	var '_level0' will be scoped to the default namespace: macromedia.asc.semantics.ObjectValue@0: internal.  It will not be visible outside of this package.
+W	lint_fz1234.as	3	62	1086	Migration issue: ActionScript 3.0 iterates over an object's properties within a "for x in target" statement in random order.

@@ -1,0 +1,38 @@
+[package]
+name = "ide-publish"
+description = "SWF publishing: the document model written as a SWF, ActionScript 2 compiled by as2c"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+web-time.workspace = true
+ide-command.workspace = true
+ide-model.workspace = true
+ide-render.workspace = true
+ide-tween.workspace = true
+ide-xfl.workspace = true
+ide-deflate.workspace = true
+ide-jpeg.workspace = true
+swf.workspace = true
+as2c.workspace = true
+as3c.workspace = true
+as3c-abc.workspace = true
+ide-asm.workspace = true
+playerglobal.workspace = true
+aslibs.workspace = true
+ide-cff.workspace = true
+png = "0.17"
+gif = "0.14"
+usvg = { version = "0.50", default-features = false }
+miniz_oxide.workspace = true
+ttf-parser.workspace = true
+# MP3 encoding and decoding for sounds (pure Rust, no dependencies).
+rusty_mp3 = "1.0.6"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+zune-jpeg.workspace = true

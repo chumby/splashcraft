@@ -1,0 +1,13 @@
+[package]
+name = "ide-cff"
+description = "TrueType/OpenType to OpenType CFF subsets (DefineFont4 font data for the SWF player's text engine). Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+ttf-parser.workspace = true
+
+[lints]
+workspace = true

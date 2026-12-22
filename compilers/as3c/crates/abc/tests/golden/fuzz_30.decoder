@@ -1,0 +1,80 @@
+version 16 46
+int 1 415165642
+uint 1 468470087
+uint 2 145046001
+uint 3 1770491215
+uint 4 -399316109
+decimals 0
+ns 1 8 null
+ns 2 5 null
+nsset 1 []
+nsset 2 X
+nsset 3 X
+nsset 4 [null,null,null]
+mn 1 13 Q(null,null)
+method 0
+methodInfo(1,[1,1,1],0,247,null,null,[0,0,0])
+method 1
+methodInfo(1,null,0,183,null,null,null)
+method 2
+methodInfo(1,[1,1,1],0,56,[1,3],[18,3],null)
+method 3
+methodInfo(1,[1,1,1],0,127,[1,1],[5,14],null)
+metadata 0
+metadataInfo(0,0,[0,0],[0,0])
+script 0
+startScript(0)
+traitCount(2)
+slotTrait(32,4,3,1,0,0,null)
+slotTrait(144,1,2,2,0,0,null)
+endScript()
+body 0
+startMethodBody(3,1,5,4,3,0,15)
+startOpcodes(3)
+startExceptions(0)
+OP_increment()
+OP_iffalse(21,5)
+OP_jump(-39,9)
+OP_pushconstant(7)
+OP_finddef(11)
+OP_dup()
+OP_deldescendants()
+endOpcodes()
+endExceptions()
+traitCount(2)
+slotTrait(176,1,1,1,1,14,null)
+slotTrait(192,2,4,0,0,0,[0])
+endMethodBody()
+body 1
+startMethodBody(2,6,9,5,0,0,37)
+startOpcodes(2)
+startExceptions(2)
+exception(23,19,14,1,1)
+exception(16,13,6,1,1)
+OP_getproperty(14)
+OP_setglobalslot(84648)
+target(6)
+OP_findpropstrict(7)
+OP_pushtrue()
+OP_setglobalslot(6)
+OP_debugline(88594)
+OP_divide_p(4)
+OP_modulo()
+OP_setproperty(17)
+OP_pushundefined()
+OP_getlocal2()
+OP_sxi1()
+target(23)
+OP_increment_i()
+OP_convert_m_p(7)
+OP_getlocal2()
+OP_callsupervoid(16368,94687)
+OP_sxi16()
+OP_deldescendants()
+OP_urshift()
+OP_nextvalue()
+endOpcodes()
+endExceptions()
+traitCount(1)
+methodTrait(209,1,3,1,null)
+endMethodBody()

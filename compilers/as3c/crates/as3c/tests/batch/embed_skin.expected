@@ -1,0 +1,4 @@
+E /tmp/as3c-golden/embed_skin/app/Cls.as:3:5: '' results in generated code, cannot use existing class 'app.Cls'
+E /tmp/as3c-golden/embed_skin/app/Main.as:4:9: class for skin 'app.Skin' not found
+E /tmp/as3c-golden/embed_skin/app/Main.as:6:9: java.lang.NullPointerException: Cannot invoke "String.startsWith(String)" because "n" is null
+DONE false

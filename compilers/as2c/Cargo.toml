@@ -1,0 +1,12 @@
+[package]
+name = "as2c"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "ActionScript 1/2 compiler producing AVM1 bytecode the way the reference IDE does"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+

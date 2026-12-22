@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="proj_full-dialog" category="Projector" name="Toggle Full Screen Mode">
+		<properties>
+		</properties>
+		<actionscript>
+<![CDATA[
+	//Toggle Full Screen Behavior
+	Stage["displayState"] = Stage["displayState"] == "fullScreen" ? "normal" : "fullScreen";
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

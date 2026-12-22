@@ -1,0 +1,7 @@
+E	fuzz_s99.as	3	18	1133	The native attribute can only be used with function definitions.
+E	fuzz_s99.as	3	18	1165	Interface attribute native is invalid.
+E	fuzz_s99.as	5	19	1134	The dynamic attribute can only be used with class definitions.
+E	fuzz_s99.as	5	19	1132	The attribute final can only be used on a method defined in a class.
+E	fuzz_s99.as	3	46	1166	Namespace declarations are not permitted in interfaces.
+E	fuzz_s99.as	3	51	1003	Access specifiers are not allowed with namespace attributes.
+E	fuzz_s99.as	3	73	1166	Namespace declarations are not permitted in interfaces.

@@ -1,0 +1,2 @@
+E	1	8	1083	Syntax error: else is unexpected.
+T	(Program@15 (Stmts@4 _ 0 0 0 (Namespace@0 1 _ (Identifier@0 "CONFIG" 0) _) (Import@0 _ (PackageName@0 _ (PackageIds@0 1 (Identifier@0 "__AS3__" 0) (Identifier@0 "vec" 0) (Identifier@0 "Vector" 0)))) (Use@0 _ (Member@0 _ (Get@0 <empty> 0 0 0 (Identifier@0 "AS3" 0)))) (If@4 (List@4 (Member@4 _ (Get@4 <empty> 0 0 0 (Identifier@4 "x" 0)))) (Stmts@15 _ 0 0 0 (ExprStmt@15 0 (List@15 (Error@15 1083)))) _)))

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="mc_drag-dialog" category="Movieclip" name="Start Dragging" class="movieclip, button">
+		<properties>
+			<property id="target" default='this'/>
+		</properties>
+		<dialog id="mc_drag-dialog" title="Start Dragging" buttons="accept, cancel">
+			<vbox>
+				<label value="Movie clip to drag:" control="target"/>
+				<targetlist id="target" class="movieclip"/>
+			</vbox>
+		</dialog>
+		<actionscript>
+<![CDATA[
+	//Start Dragging Behavior
+	startDrag($target$);
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

@@ -1,0 +1,13 @@
+<dialog title="Probe" buttons="accept, cancel">
+  <label value="A label" id="lab"/>
+  <textbox id="tb" value="hello"/>
+  <checkbox id="cb1" label="One" checked="true"/>
+  <checkbox id="cb2" label="Two"/>
+  <radiogroup id="rg"><radio label="Ra" value="ra"/><radio label="Rb" value="rb" selected="true"/></radiogroup>
+  <menulist id="ml"><menupop><menuitem label="M1" value="m1"/><menuitem label="M2" value="m2" selected="true"/></menupop></menulist>
+  <listbox id="lb"><listitem label="L1" value="l1"/><listitem label="L2" value="l2"/></listbox>
+  <colorchip id="cc" color="#336699"/>
+  <property id="pp" value="secret"/>
+  <popupslider id="ps" value="7" minvalue="0" maxvalue="10"/>
+  <button id="bt" label="Button"/>
+</dialog>

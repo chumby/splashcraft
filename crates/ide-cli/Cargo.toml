@@ -1,0 +1,35 @@
+[package]
+name = "ide-cli"
+description = "splashcraft-cli: SplashCraft developer and corpus tool (native only)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "splashcraft-cli"
+path = "src/main.rs"
+
+[dependencies]
+ide-xfl.workspace = true
+ide-flabin.workspace = true
+ide-model.workspace = true
+ide-command.workspace = true
+ide-jsfl.workspace = true
+ide-render.workspace = true
+ide-tween.workspace = true
+ide-geom.workspace = true
+ide-publish.workspace = true
+ide-asm.workspace = true
+# Frames of a SWF drawn offscreen (`splashcraft-cli extract --frames`).
+ide-player.workspace = true
+as3c-abc.workspace = true
+swf.workspace = true
+png = "0.17"
+serde.workspace = true
+serde_json.workspace = true
+clap.workspace = true
+
+[lints]
+workspace = true

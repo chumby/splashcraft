@@ -1,0 +1,8 @@
+W	lint_fz77.as	3	17	1100	Assignment within conditional.  Did you mean == instead of =?
+W	lint_fz77.as	3	17	1106	Empty statement found where block of code expected. Did you type ';' accidentally?
+W	lint_fz77.as	4	27	1008	variable 's' has no type declaration.
+W	lint_fz77.as	4	27	1084	var 's' will be scoped to the default namespace: macromedia.asc.semantics.ObjectValue@0: internal.  It will not be visible outside of this package.
+W	lint_fz77.as	4	38	1086	Migration issue: ActionScript 3.0 iterates over an object's properties within a "for x in target" statement in random order.
+W	lint_fz77.as	4	7	1070	Migration issue: _level is no longer supported. For more information, see the flash.display package.
+W	lint_fz77.as	5	10	1008	variable 'i' has no type declaration.
+W	lint_fz77.as	5	27	1106	Empty statement found where block of code expected. Did you type ';' accidentally?

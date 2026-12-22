@@ -1,0 +1,223 @@
+version 16 46
+int 1 3
+double 1 NaN
+double 2 -0.5
+double 3 6.283185307179586
+decimals 0
+string 1 top.as
+string 2 
+string 3 int
+string 4 helper$0
+string 5 a
+string 6 b
+string 7 c
+string 8 d
+string 9 e
+string 10 Function
+string 11 trace
+string 12 top.as$1
+string 13 http://adobe.com/AS3/2006/builtin
+string 14 String
+string 15 Array
+string 16 k
+string 17 Object
+string 18 Number
+string 19 uint
+string 20 f
+string 21 top.as$1:helper
+string 22 void
+string 23 Math
+string 24 PI
+string 25 PI2
+string 26 helper
+string 27 myns
+string 28 http://example.com/ns
+string 29 g
+ns 1 22 
+ns 2 5 top.as$1
+ns 3 8 http://adobe.com/AS3/2006/builtin
+ns 4 8 http://example.com/ns
+nsset 1 [,top.as$1,http://adobe.com/AS3/2006/builtin]
+mn 1 7 Q(,int)
+mn 2 7 Q(,Function)
+mn 3 9 M(trace,[,top.as$1,http://adobe.com/AS3/2006/builtin])
+mn 4 9 M(String,[,top.as$1,http://adobe.com/AS3/2006/builtin])
+mn 5 9 M(Array,[,top.as$1,http://adobe.com/AS3/2006/builtin])
+mn 6 9 M(k,[,top.as$1,http://adobe.com/AS3/2006/builtin])
+mn 7 7 Q(top.as$1,a)
+mn 8 7 Q(top.as$1,b)
+mn 9 7 Q(,Object)
+mn 10 7 Q(top.as$1,c)
+mn 11 7 Q(,Number)
+mn 12 7 Q(top.as$1,d)
+mn 13 7 Q(,uint)
+mn 14 7 Q(top.as$1,e)
+mn 15 7 Q(top.as$1,f)
+mn 16 7 Q(,void)
+mn 17 9 M(Math,[,top.as$1,http://adobe.com/AS3/2006/builtin])
+mn 18 9 M(PI,[,top.as$1,http://adobe.com/AS3/2006/builtin])
+mn 19 7 Q(top.as$1,PI2)
+mn 20 9 M(helper,[,top.as$1,http://adobe.com/AS3/2006/builtin])
+mn 21 7 Q(top.as$1,myns)
+mn 22 7 Q(top.as$1,g)
+mn 23 7 Q(top.as$1,helper)
+method 0
+methodInfo(1,null,2,0,null,null,null)
+method 1
+methodInfo(16,[0,9,11,13,11],21,138,[0,1,1,2],[0,6,3,6],[5,6,7,8,9])
+method 2
+methodInfo(0,null,2,0,null,null,null)
+script 0
+startScript(2)
+traitCount(4)
+slotTrait(6,21,1,0,4,8,null)
+slotTrait(0,22,2,1,0,0,null)
+slotTrait(6,19,3,11,3,6,null)
+slotTrait(0,23,4,0,0,0,null)
+endScript()
+body 0
+startMethodBody(0,3,2,2,2,0,18)
+startOpcodes(0)
+startExceptions(0)
+OP_debugfile(1)
+OP_debugline(4)
+OP_getglobalscope()
+OP_getslot(2)
+OP_dup()
+OP_increment_i()
+OP_setlocal1()
+OP_getlocal1()
+OP_getglobalscope()
+OP_swap()
+OP_setslot(2)
+OP_kill(1)
+OP_returnvalue()
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()
+body 1
+startMethodBody(1,12,7,2,3,0,152)
+startOpcodes(1)
+startExceptions(0)
+OP_debugfile(1)
+OP_debugline(3)
+OP_newactivation()
+OP_dup()
+OP_setlocal(6)
+OP_pushscope()
+OP_debug(1,4,5,3)
+OP_getscopeobject(0)
+OP_getlocal1()
+OP_setslot(1)
+OP_getscopeobject(0)
+OP_getlocal2()
+OP_setslot(2)
+OP_getscopeobject(0)
+OP_getlocal3()
+OP_setslot(3)
+OP_getscopeobject(0)
+OP_getlocal(4)
+OP_setslot(4)
+OP_getscopeobject(0)
+OP_getlocal(5)
+OP_setslot(5)
+OP_debug(1,5,0,3)
+OP_debug(1,6,1,3)
+OP_debug(1,7,2,3)
+OP_debug(1,8,3,3)
+OP_debug(1,9,4,3)
+OP_debugline(4)
+OP_getscopeobject(0)
+OP_newfunction(0)
+OP_coerce(2)
+OP_setslot(6)
+OP_debugfile(1)
+OP_debugline(5)
+OP_findpropstrict(3)
+OP_getscopeobject(0)
+OP_getslot(1)
+OP_getscopeobject(0)
+OP_getslot(2)
+OP_getscopeobject(0)
+OP_getslot(3)
+OP_getscopeobject(0)
+OP_getslot(4)
+OP_getscopeobject(0)
+OP_getslot(5)
+OP_getscopeobject(0)
+OP_getslot(6)
+OP_getglobalscope()
+OP_call(0)
+OP_getscopeobject(0)
+OP_getslot(1)
+OP_typeof()
+OP_getscopeobject(0)
+OP_getslot(1)
+OP_findpropstrict(4)
+OP_getproperty(4)
+OP_astypelate()
+OP_getscopeobject(0)
+OP_getslot(1)
+OP_findpropstrict(5)
+OP_getproperty(5)
+OP_instanceof()
+OP_pushstring(16)
+OP_getscopeobject(0)
+OP_getslot(2)
+OP_in()
+OP_getscopeobject(0)
+OP_getslot(2)
+OP_deleteproperty(6)
+OP_callproperty(3,11)
+OP_pop()
+OP_debugline(6)
+OP_returnvoid()
+endOpcodes()
+endExceptions()
+traitCount(6)
+slotTrait(0,7,1,0,0,0,null)
+slotTrait(0,8,2,9,0,0,null)
+slotTrait(0,10,3,11,1,6,null)
+slotTrait(0,12,4,13,1,3,null)
+slotTrait(0,14,5,11,2,6,null)
+slotTrait(0,15,6,2,0,0,null)
+endMethodBody()
+body 2
+startMethodBody(2,3,2,1,2,0,50)
+startOpcodes(2)
+startExceptions(0)
+OP_getlocal0()
+OP_pushscope()
+OP_debugfile(1)
+OP_debugline(3)
+OP_newfunction(1)
+OP_getglobalscope()
+OP_swap()
+OP_setslot(4)
+OP_debugline(1)
+OP_pushbyte(7)
+OP_getglobalscope()
+OP_swap()
+OP_setslot(2)
+OP_debugline(2)
+OP_getscopeobject(0)
+OP_findpropstrict(17)
+OP_getproperty(17)
+OP_getproperty(18)
+OP_pushbyte(2)
+OP_multiply()
+OP_initproperty(19)
+OP_debugline(8)
+OP_findpropstrict(20)
+OP_pushbyte(1)
+OP_callproperty(20,1)
+OP_coerce_a()
+OP_setlocal1()
+OP_getlocal1()
+OP_returnvalue()
+OP_kill(1)
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()

@@ -1,0 +1,108 @@
+version 15 46
+int 1 -1621690587
+int 2 540155982
+int 3 -245324529
+int 4 1212228019
+uint 1 -319259735
+double 1 2.9093922323102847E107
+double 2 9.833903694199332E-305
+double 3 0.5
+decimals 0
+string 1 
+string 2 a.yx_
+string 3 \ufffd\u007f\ufffd\ufffd\ufffd
+string 4 \ufffd\ufffd\ufffd
+ns 1 5 \ufffd\u007f\ufffd\ufffd\ufffd
+ns 2 25 a.yx_
+nsset 1 []
+nsset 2 X
+nsset 3 [\ufffd\u007f\ufffd\ufffd\ufffd]
+nsset 4 [\ufffd\u007f\ufffd\ufffd\ufffd,a.yx_]
+mn 1 16 null
+mn 2 7 Q(\ufffd\u007f\ufffd\ufffd\ufffd,)
+mn 3 13 Q(null,\ufffd\ufffd\ufffd)
+mn 4 7 X
+method 0
+methodInfo(4,[3,1],1,36,null,null,null)
+method 1
+methodInfo(3,[0],2,22,null,null,null)
+metadata 0
+metadataInfo(0,1,[4,2],[1,4])
+metadata 1
+metadataInfo(1,3,null,null)
+class 0
+startInstance(4,1,false,true,false,[],1,0)
+traitCount(3)
+methodTrait(163,2,9,0,null)
+functionTrait(69,2,9,1,[0])
+functionTrait(37,3,7,0,null)
+endInstance()
+startClass(4,1)
+traitCount(2)
+classTrait(196,2,5,1,null)
+methodTrait(115,3,4,0,[1,3])
+endClass()
+class 1
+startInstance(2,2,false,false,false,[2],1,0)
+traitCount(1)
+methodTrait(82,1,6,0,[0,0])
+endInstance()
+startClass(2,1)
+traitCount(1)
+methodTrait(145,4,1,1,null)
+endClass()
+script 0
+startScript(0)
+traitCount(1)
+methodTrait(226,3,5,1,null)
+endScript()
+body 0
+startMethodBody(0,6,0,8,5,0,8)
+startOpcodes(0)
+startExceptions(2)
+exception(5,5,6,3,0)
+exception(6,1,3,4,0)
+OP_iflt(11,4)
+OP_nextvalue()
+target(5)
+OP_divide_p(10)
+OP_si32()
+endOpcodes()
+endExceptions()
+traitCount(1)
+methodTrait(162,1,7,1,null)
+endMethodBody()
+body 1
+startMethodBody(1,4,8,4,7,0,39)
+startOpcodes(1)
+startExceptions(0)
+OP_pushscope()
+OP_iftrue(-21,5)
+OP_ifge(-39,9)
+OP_astype(7)
+OP_lookupswitch(2,[16,26,-39,-22],11,16)
+OP_bitnot()
+OP_si8()
+OP_setlocal1()
+OP_multiply_p(14)
+OP_ifstricteq(-36,37)
+target(37)
+OP_checkfilter()
+OP_getlocal2()
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()
+body 2
+startMethodBody(0,6,6,8,4,0,6)
+startOpcodes(0)
+startExceptions(1)
+exception(4,3,6,4,0)
+OP_instanceof()
+OP_coerce_u()
+OP_debugline(26218)
+endOpcodes()
+endExceptions()
+traitCount(1)
+functionTrait(53,3,9,0,null)
+endMethodBody()

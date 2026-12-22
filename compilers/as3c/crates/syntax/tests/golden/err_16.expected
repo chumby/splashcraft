@@ -1,0 +1,2 @@
+E	1	2	1084	Syntax error: expecting identifier before semicolon.
+T	(Program@3 (Stmts@1 _ 0 0 0 (Namespace@0 1 _ (Identifier@0 "CONFIG" 0) _) (Import@0 _ (PackageName@0 _ (PackageIds@0 1 (Identifier@0 "__AS3__" 0) (Identifier@0 "vec" 0) (Identifier@0 "Vector" 0)))) (Use@0 _ (Member@0 _ (Get@0 <empty> 0 0 0 (Identifier@0 "AS3" 0)))) (ExprStmt@1 0 (List@1 (Member@1 _ (Get@1 <empty> 0 0 0 (Identifier@1 "expected property identifier" 1)))))))

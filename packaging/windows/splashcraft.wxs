@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Windows installer, made by build.sh with wixl (msitools), which reads a part of WiX 3's
+     language. $(var.Version), $(var.Exe) and $(var.Icon) come from its command line. For all the
+     computer's users, so it asks for an administrator. -->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <!-- UpgradeCode stays the same for ever: it is how a newer version finds the older one to
+       replace. Windows compares the version's first three numbers, so each release raises one. -->
+  <Product Id="*" UpgradeCode="75CDF477-19CF-42D1-A464-3E497673AFDE" Name="SplashCraft"
+           Version="$(var.Version)" Manufacturer="Blue Octy LLC" Language="1033">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine"
+             Description="SplashCraft $(var.Version)" Manufacturer="Blue Octy LLC"/>
+    <!-- The same version made again replaces the one there too. -->
+    <MajorUpgrade AllowSameVersionUpgrades="yes"
+                  DowngradeErrorMessage="A newer version of SplashCraft is installed already."/>
+    <Media Id="1" Cabinet="splashcraft.cab" EmbedCab="yes"/>
+
+    <Icon Id="SplashCraft.ico" SourceFile="$(var.Icon)"/>
+    <Property Id="ARPPRODUCTICON" Value="SplashCraft.ico"/>
+    <Property Id="ARPNOMODIFY" Value="1"/>
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLDIR" Name="SplashCraft">
+          <Component Id="Program" Guid="*" Win64="yes">
+            <File Id="SplashCraftExe" Name="splashcraft.exe" Source="$(var.Exe)" KeyPath="yes"/>
+          </Component>
+          <!-- Documents: SplashCraft is offered for .fla and .xfl files (Open with, Default apps).
+               It doesn't take them from a program that has them. -->
+          <Component Id="FileTypes" Guid="*" Win64="yes">
+            <!-- (Whole keys: wixl ends those of values straight in a RegistryKey with a \.) -->
+            <RegistryValue Root="HKLM" Key="Software\Classes\SplashCraft.Document"
+                           Type="string" Value="SplashCraft Document" KeyPath="yes"/>
+            <RegistryValue Root="HKLM" Key="Software\Classes\SplashCraft.Document\DefaultIcon"
+                           Type="string" Value="[INSTALLDIR]splashcraft.exe,0"/>
+            <RegistryValue Root="HKLM" Key="Software\Classes\SplashCraft.Document\shell\open\command"
+                           Type="string" Value="&quot;[INSTALLDIR]splashcraft.exe&quot; &quot;%1&quot;"/>
+            <RegistryValue Root="HKLM" Key="Software\Classes\.fla\OpenWithProgids" Name="SplashCraft.Document"
+                           Type="string" Value=""/>
+            <RegistryValue Root="HKLM" Key="Software\Classes\.xfl\OpenWithProgids" Name="SplashCraft.Document"
+                           Type="string" Value=""/>
+            <RegistryValue Root="HKLM" Key="Software\Blue Octy\SplashCraft\Capabilities" Name="ApplicationName"
+                           Type="string" Value="SplashCraft"/>
+            <RegistryValue Root="HKLM" Key="Software\Blue Octy\SplashCraft\Capabilities" Name="ApplicationDescription"
+                           Type="string" Value="Authoring tool for SWF animations"/>
+            <RegistryValue Root="HKLM" Key="Software\Blue Octy\SplashCraft\Capabilities\FileAssociations" Name=".fla"
+                           Type="string" Value="SplashCraft.Document"/>
+            <RegistryValue Root="HKLM" Key="Software\Blue Octy\SplashCraft\Capabilities\FileAssociations" Name=".xfl"
+                           Type="string" Value="SplashCraft.Document"/>
+            <RegistryValue Root="HKLM" Key="Software\RegisteredApplications" Name="SplashCraft"
+                           Type="string" Value="Software\Blue Octy\SplashCraft\Capabilities"/>
+          </Component>
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Component Id="StartMenu" Guid="*" Win64="yes">
+          <Shortcut Id="StartMenuShortcut" Name="SplashCraft" Target="[INSTALLDIR]splashcraft.exe"
+                    Description="Authoring tool for SWF animations" WorkingDirectory="INSTALLDIR"
+                    Icon="SplashCraft.ico"/>
+          <RegistryValue Root="HKLM" Key="Software\Blue Octy\SplashCraft" Name="StartMenu"
+                         Type="integer" Value="1" KeyPath="yes"/>
+        </Component>
+      </Directory>
+    </Directory>
+
+    <Feature Id="Main" Title="SplashCraft" Level="1">
+      <ComponentRef Id="Program"/>
+      <ComponentRef Id="FileTypes"/>
+      <ComponentRef Id="StartMenu"/>
+    </Feature>
+  </Product>
+</Wix>

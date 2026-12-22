@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SplashCraft
+Comment=Authoring tool for SWF animations
+Exec=splashcraft %F
+Icon=splashcraft
+Terminal=false
+Categories=Graphics;VectorGraphics;Development;
+MimeType=application/x-fla;application/x-xfl;
+StartupWMClass=splashcraft

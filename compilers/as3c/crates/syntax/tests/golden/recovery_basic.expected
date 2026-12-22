@@ -1,0 +1,5 @@
+E	2	9	1084	Syntax error: expecting identifier before semicolon.
+E	3	13	1084	Syntax error: expecting identifier before leftbrace.
+E	3	13	1084	Syntax error: expecting rightparen before leftbrace.
+E	4	15	1071	Syntax error: expected a definition keyword (such as function) after attribute x, not y.
+T	(Program@50 (Stmts@4 _ 0 0 0 (Namespace@0 1 _ (Identifier@0 "CONFIG" 0) _) (Import@0 _ (PackageName@0 _ (PackageIds@0 1 (Identifier@0 "__AS3__" 0) (Identifier@0 "vec" 0) (Identifier@0 "Vector" 0)))) (Use@0 _ (Member@0 _ (Get@0 <empty> 0 0 0 (Identifier@0 "AS3" 0)))) (VarDef@4 var _ (List@4 (VarBinding@4 var _ (TypedId@4 1 (QualifiedIdentifier@4 "a" 0 0 _) _) (Number@8 "1")))) (VarDef@14 var _ (List@14 (VarBinding@14 var _ (TypedId@14 1 (QualifiedIdentifier@14 "b" 0 0 _) _) (Member@18 _ (Get@18 <empty> 0 0 0 (Identifier@18 "expected property identifier" 0)))))) (FunDef@29 _ (FunName@29 <empty> (QualifiedIdentifier@29 "f" 0 0 _)) (FunctionCommon@29 "f$0" #30 (Sig@32 (Params@32 (Param@32 0 var 1 (Identifier@32 "expected identifer" 0) _ _)) _ 1 0) (Stmts@0 _ 0 0 0 (Return@34 _)) 1 0 1 _)) (Class@42 0 _ (QualifiedIdentifier@42 "X" 0 0 _) _ _ (Stmts@0 _ 0 0 0))))

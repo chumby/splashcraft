@@ -1,0 +1,2 @@
+E	1	1	1204	/* found without matching */ .
+T	(Program@131 (Stmts@0 _ 0 0 1 (Namespace@0 1 _ (Identifier@0 "CONFIG" 0) _)))

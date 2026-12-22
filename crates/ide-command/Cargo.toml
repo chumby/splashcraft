@@ -1,0 +1,39 @@
+[package]
+name = "ide-command"
+description = "Document edits for SplashCraft: commands, their inverses, and the undo history. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+# Font Embedding's East Asian character ranges (pure Rust).
+encoding_rs = "0.8"
+ide-model.workspace = true
+ide-geom.workspace = true
+ide-xfl.workspace = true
+ide-jpeg.workspace = true
+ide-deflate.workspace = true
+ide-render.workspace = true
+as3c-abc.workspace = true
+swf.workspace = true
+miniz_oxide.workspace = true
+ide-tween.workspace = true
+ttf-parser.workspace = true
+thiserror.workspace = true
+regex.workspace = true
+png = "0.17"
+gif = "0.14"
+tiff = "0.11"
+fax = "0.2"
+rusty_mp3 = "1.0.6"
+nellymoser-rs.workspace = true
+symphonia-core = "0.5.5"
+symphonia-codec-aac = "0.5.5"
+serde.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

@@ -1,0 +1,60 @@
+version 16 46
+int 1 -2119997598
+uint 1 214383067
+double 1 6.290044387653821E-149
+double 2 2.70847588668235E-190
+double 3 2.885057160105456E159
+double 4 -3.91873759087194E-180
+decimals 0
+string 1 yc
+string 2 zb$.b
+ns 1 26 yc
+ns 2 8 zb$.b
+ns 3 25 yc
+ns 4 5 yc
+nsset 1 []
+nsset 2 [yc,zb$.b]
+nsset 3 [zb$.b,yc]
+nsset 4 [yc]
+mn 1 7 Q(null,yc)
+mn 2 18 S(CONSTANT_RTQnameLA)
+mn 3 9 X
+mn 4 14 M(yc,[yc])
+mn 5 13 Q(zb$.b,zb$.b)
+mn 6 7 Q(yc,zb$.b)
+mn 7 7 Q(yc,zb$.b)
+mn 8 7 X
+mn 9 13 Q(zb$.b,yc)
+mn 10 7 Q(zb$.b,yc)
+method 0
+methodInfo(5,[5,7],1,208,null,null,[2,2])
+metadata 0
+metadataInfo(0,1,[1],[2])
+metadata 1
+metadataInfo(1,1,[1,2],[2,1])
+metadata 2
+metadataInfo(2,1,null,null)
+class 0
+startInstance(9,3,true,true,false,[9,0],0,2)
+traitCount(3)
+methodTrait(162,6,2,0,null)
+classTrait(116,2,0,1,null)
+classTrait(116,2,4,1,[1])
+endInstance()
+startClass(9,0)
+traitCount(3)
+classTrait(164,5,3,1,null)
+methodTrait(65,1,2,0,null)
+methodTrait(97,5,5,0,[2])
+endClass()
+class 1
+startInstance(8,8,true,true,true,[8],0,0)
+traitCount(0)
+endInstance()
+startClass(8,0)
+traitCount(0)
+endClass()
+script 0
+startScript(0)
+traitCount(0)
+endScript()

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The documents' file types, which the freedesktop database doesn't have. A .fla is a zip
+     archive or, older, an OLE file; a .xfl marks the folder of an uncompressed document. -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-fla">
+    <comment>FLA document</comment>
+    <sub-class-of type="application/zip"/>
+    <sub-class-of type="application/x-ole-storage"/>
+    <generic-icon name="x-office-drawing"/>
+    <alias type="application/vnd.adobe.fla"/>
+    <glob pattern="*.fla"/>
+  </mime-type>
+  <mime-type type="application/x-xfl">
+    <comment>XFL document</comment>
+    <generic-icon name="x-office-drawing"/>
+    <glob pattern="*.xfl"/>
+  </mime-type>
+</mime-info>

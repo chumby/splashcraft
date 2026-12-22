@@ -1,0 +1,122 @@
+xml=<root a="1" b="two">\n  <item id="1">one</item>\n  <item id="2">two</item>\n  <other>\n    x\n    <b>bold</b>\n    y\n  </other>\n</root>
+toString=<root a="1" b="two">\n  <item id="1">one</item>\n  <item id="2">two</item>\n  <other>\n    x\n    <b>bold</b>\n    y\n  </other>\n</root>
+items=2
+item1=two
+item1xml=<item id="2">two</item>
+ids=12
+idsxml=1\n2
+attrEqNum=true
+attrEqStr=true
+attrStar=2
+attrXml=1
+desc=bold
+descItems=2
+descAttr=12
+filter=two
+filterStr=<item id="1">one</item>
+filterGt=1
+star=3
+otherText=xy
+otherTextLen=2
+otherString=<other>\n  x\n  <b>bold</b>\n  y\n</other>
+otherSimple=false
+otherComplex=true
+itemSimple=true
+listSimple=false
+children=3
+elements=3
+elementsItem=2
+name=item
+localName=item
+nameLocal=item
+kindEl=element
+kindAttr=attribute
+kindText=text
+childIndex=1
+parentName=root
+rootParent=null
+nopeLen=0
+nopeStr=true
+nopeAttr=0
+beyond=undefined
+xLength=1
+xIndex0=true
+itemEqStr=true
+sameItem=true
+instXML=true true true
+descMethod=2
+attribute=two
+attributes=2
+child=2
+childIdx=item
+concatAttr=11
+numAttr=2
+inItem=true false true false
+comments=0
+pis=0
+forEach=12
+forIn=0,1,
+forEachArray=6
+forEachObject=pq
+forEachAttrs=a=1;b=two;
+interp=<dyn attr="a&lt;b&quot;c" k="lit">a&lt;b"c</dyn>
+interpXml=<a>\n  <b id="2"/>\n  <b id="2"/>\n</a>
+interpNum=<a n="6">4</a>
+listLit=2
+listLitXml=<a/>\n<b>t</b>
+ctorChild=2
+ctorText=  text  
+ctorEmpty=
+ctorNum=text
+ctorBad=!ERR
+ctorTwoRoots=!ERR
+ctorDecl=!ERR
+listCtor=2
+emptyEl=<a/>
+escape=<a v="&quot;&lt;&amp;>&#xA;">&lt;&amp;&gt;"</a>
+entities=<&A
+cdata=<x> <a>&lt;x&gt;</a>
+whitespace=  hi  there  
+mixedWs=<a>\n  x\n  <b/>\n  y\n</a>
+nested=<a>\n  <b>\n    <c>1</c>\n    <d/>\n  </b>\n  <e>t</e>\n</a>
+listToString=<item id="1">one</item>\n<item id="2">two</item>
+filterChild=<p>\n  <n>b</n>\n</p>
+filterMethodName=1 p
+ns=b
+typeof=xml xml
+typeofMore=xml xml undefined number
+nsAttrs=1
+nsXml=<a xmlns="u" xmlns:p="v" k="1">\n  <p:b/>\n</a>
+nsQualified=1
+nsPrefixedPlain=1
+nsDefault=0
+nsDefaultSet=0
+nsStar=1
+nsName=u::b
+setItem=<item id="1">uno</item>
+setAttr=39 3
+setNew=<newone>n</newone> 4
+setDeep=<q>\n  <r>\n    <s>1</s>\n  </r>\n</q>
+setXml=3 1 0
+setRepl=1 same
+plusEq=one!
+attrPlus=11
+delItem=1 two
+delAll=0 1
+delAttr=0 1
+append=<a>\n  <z/>\n  <b/>\n  <c/>\n</a>
+appendText=<a>t&lt;</a>
+insert=<a>\n  <s/>\n  <f/>\n  <b/>\n  <m/>\n  <c/>\n</a>
+replace=<a>\n  <n/>\n  <c/>\n</a>
+replaceIdx=<a>\n  <b/>\n  t\n</a>
+setChildren=<a>\n  <c/>\n  <d/>\n</a>
+setName=<w>\n  <q/>\n</w>
+copy=1 7 null
+normalize=1 xy
+attrIdSet=1
+listAssignMany=!ERR
+pretty0=<a><b>1</b></a>
+indent4=<a>\n    <b>\n        <c/>\n    </b>\n</a>
+keepComments=2 <a>\n  <!--k-->\n  <b/>\n</a>
+keepWs=3
+settings=2 true

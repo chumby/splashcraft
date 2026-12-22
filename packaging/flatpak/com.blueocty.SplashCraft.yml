@@ -1,0 +1,45 @@
+# SplashCraft as a Flatpak (x86_64 and aarch64). Like the snap, it packs a release binary built
+# on the host (packaging/linux/build-binaries.sh). Run ./build.sh.
+app-id: com.blueocty.SplashCraft
+runtime: org.freedesktop.Platform
+runtime-version: '26.08'
+sdk: org.freedesktop.Sdk
+command: splashcraft
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  # Test Movie's sound (ALSA, routed to PulseAudio / PipeWire by the runtime).
+  - --socket=pulseaudio
+  # What a tested movie loads, and the script server (on this computer only).
+  - --share=network
+  # FLAs and their assets anywhere in home and on removable drives; SplashCraft's file
+  # dialog is its own, not the portal's.
+  - --filesystem=home
+  - --filesystem=/media
+  - --filesystem=/run/media
+modules:
+  - name: splashcraft
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 splashcraft /app/bin/splashcraft
+      - sed 's/^Icon=.*/Icon=com.blueocty.SplashCraft/; /^StartupWMClass=/d'
+        splashcraft.desktop > com.blueocty.SplashCraft.desktop
+      - install -Dm644 com.blueocty.SplashCraft.desktop -t /app/share/applications
+      - install -Dm644 com.blueocty.SplashCraft.metainfo.xml -t /app/share/metainfo
+      - install -Dm644 splashcraft-mime.xml
+        /app/share/mime/packages/com.blueocty.SplashCraft.xml
+      - for s in 16 24 32 48 64 128 256 512; do
+          install -Dm644 icons/hicolor/${s}x${s}/apps/splashcraft.png
+            /app/share/icons/hicolor/${s}x${s}/apps/com.blueocty.SplashCraft.png;
+        done
+    sources:
+      - type: file
+        path: ../../target/x86_64-unknown-linux-gnu/release/splashcraft
+        only-arches: [x86_64]
+      - type: file
+        path: ../../target/aarch64-unknown-linux-gnu/release/splashcraft
+        only-arches: [aarch64]
+      - type: dir
+        path: ../linux

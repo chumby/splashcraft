@@ -1,0 +1,173 @@
+# Keyboard Shortcuts' groups for the Actions panel, the Debug Movie window, the script editor
+# and the Test Movie window, as legacy 5.5's: its tree, names and
+# keys (⌘ written Ctrl, ⌥ Alt), keeping the commands SplashCraft has in that place (the
+# debugger's too, for when it comes). Not kept: the app-wide menus (File ▸ New, Window,
+# Help: the Drawing Menu Commands group's), and the vendor's services.
+#
+# "[Group]" starts a group; an indented line belongs to the one above it; a name, a tab and
+# the keys (";" between them). Indent Code / Outdent Code: legacy 5.5's labels are swapped
+# (its "Indent Code", ⌘[, takes a tab away); SplashCraft names them by what they do and
+# keeps the keys.
+
+[Actions Panel]
+Auto Format	Ctrl+Shift+F
+Check Syntax	Ctrl+T
+Show Code Hint	Ctrl+Space
+Script Assist	Ctrl+Shift+E
+Esc Shortcut Keys
+Hidden Characters	Ctrl+Shift+8
+Line Numbers	Ctrl+Shift+L
+Word Wrap	Ctrl+Shift+W
+Find Again	Ctrl+G
+Find and Replace…	Ctrl+F
+Go to Line…	Ctrl+,
+Balance Braces	Ctrl+'
+Indent Code	Ctrl+]
+Outdent Code	Ctrl+[
+Code Collapse
+  Collapse Between Braces	Ctrl+Shift+'
+  Collapse Selection	Ctrl+Shift+C
+  Collapse Outside Selection	Ctrl+Alt+C
+  Expand Selection	Ctrl+Shift+X
+  Expand All	Ctrl+Alt+X
+Apply /* */ Comment
+Apply // Comment
+Remove Comment
+Toggle Breakpoint	Ctrl+B
+Remove All Breakpoints	Ctrl+Shift+B
+Reload Code Hints
+Pin Script	Ctrl+=
+Close Script	Ctrl+-
+Close All Scripts	Ctrl+Shift+-
+Import Script…	Ctrl+Shift+I
+Export Script…	Ctrl+Shift+P
+Preferences…	Ctrl+U
+
+[Debug Movie]
+Edit
+  Copy	Ctrl+C
+  Select All	Ctrl+A
+  Find…	Ctrl+F
+  Find Again	Ctrl+G
+  Go to Line…	Ctrl+,
+View
+  Hidden Characters	Ctrl+Shift+8
+  Word Wrap	Ctrl+Shift+W
+Debug
+  Continue	Alt+F5
+  End Debug Session	Alt+F12
+  Step In	Alt+F6
+  Step Over	Alt+F7
+  Step Out	Alt+F8
+  Toggle Breakpoint	Ctrl+B
+  Remove All Breakpoints	Ctrl+Shift+B
+  Begin Remote Debug Session
+    ActionScript 3.0
+    ActionScript 2.0
+
+[Script Edit]
+File
+  Close	Ctrl+W
+  Save	Ctrl+S
+  Save As…	Ctrl+Shift+S
+Edit
+  Find and Replace…	Ctrl+F
+  Find Again	Ctrl+G
+  Go to Line…	Ctrl+,
+  Indent Code	Ctrl+]
+  Outdent Code	Ctrl+[
+  Balance Braces	Ctrl+'
+  Code Collapse
+    Collapse Between Braces	Ctrl+Shift+'
+    Collapse Selection	Ctrl+Shift+C
+    Collapse Outside Selection	Ctrl+Alt+C
+    Expand Selection	Ctrl+Shift+X
+    Expand All	Ctrl+Alt+X
+  Apply /* */ Comment
+  Apply // Comment
+  Remove Comment
+View
+  Hidden Characters	Ctrl+Shift+8
+  Line Numbers	Ctrl+Shift+L
+  Word Wrap	Ctrl+Shift+W
+Tools
+  Auto Format	Ctrl+Shift+F
+  Check Syntax	Ctrl+T
+  Show Code Hint	Ctrl+Space
+Control
+  Test Movie
+    Test	Ctrl+Enter
+Debug
+  Debug Movie
+    Debug	Ctrl+Shift+Enter
+  Continue	Alt+F5
+  End Debug Session	Alt+F12
+  Step In	Alt+F6
+  Step Over	Alt+F7
+  Step Out	Alt+F8
+  Toggle Breakpoint	Ctrl+B
+  Remove Breakpoints in This File	Ctrl+Shift+B
+  Remove Breakpoints in All AS Files
+  Begin Remote Debug Session
+    ActionScript 3.0
+    ActionScript 2.0
+
+[Test Movie]
+File
+  Close	Ctrl+W
+View
+  Zoom In	Ctrl+=
+  Zoom Out	Ctrl+-
+  Magnification
+    25%
+    50%
+    100%	Ctrl+1
+    200%
+    400%	Ctrl+4
+    800%	Ctrl+8
+    Show Frame	Ctrl+2
+    Show All	Ctrl+3
+  Bandwidth Profiler	Ctrl+B
+  Streaming Graph	Ctrl+G
+  Frame By Frame Graph	Ctrl+F
+  Simulate Download	Ctrl+Enter
+  Download Settings
+    14.4 (1.2 KB/s)
+    28.8 (2.3 KB/s)
+    56K (4.7 KB/s)
+    DSL (32.6 KB/s)
+    T1 (131.2 KB/s)
+    User Setting 6 (2.3 KB/s)
+    User Setting 7 (2.3 KB/s)
+    User Setting 8 (2.3 KB/s)
+    Customize…
+  Quality
+    Low
+    Medium
+    High
+  Show Redraw Regions	Ctrl+E
+Control
+  Play	Enter
+  Rewind	Shift+,;Ctrl+Alt+R
+  Loop
+  Step Forward One Frame	.
+  Step Backward One Frame	,
+  Disable Keyboard Shortcuts
+Debug
+  Continue	Alt+F5
+  End Debug Session	Alt+F12
+  Step In	Alt+F6
+  Step Over	Alt+F7
+  Step Out	Alt+F8
+  Toggle Breakpoint
+  Remove All Breakpoints
+  Begin Remote Debug Session
+    ActionScript 3.0
+    ActionScript 2.0
+  List Objects	Ctrl+L
+  List Variables	Ctrl+Alt+V
+Window
+  Controller
+  ActionScript 2.0 Debugger	Shift+F4
+  Output	F2
+  Combine as Tabs

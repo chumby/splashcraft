@@ -1,0 +1,18 @@
+[package]
+name = "ide-flabin"
+description = "Legacy binary FLA (FLA v6..v10, OLE2 compound file) reader. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+ide-xfl.workspace = true
+
+[dev-dependencies]
+ide-model.workspace = true
+ide-publish.workspace = true
+
+[lints]
+workspace = true

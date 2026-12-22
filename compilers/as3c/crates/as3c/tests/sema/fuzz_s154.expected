@@ -1,0 +1,24 @@
+E	fuzz_s154.as	3	1	1011	The virtual attribute may be used only on class property definitions.
+E	fuzz_s154.as	5	18	1133	The native attribute can only be used with function definitions.
+E	fuzz_s154.as	5	18	1165	Interface attribute native is invalid.
+E	fuzz_s154.as	4	18	1017	The definition of base class D was not found.
+E	fuzz_s154.as	4	261	1003	Access specifiers are not allowed with namespace attributes.
+E	fuzz_s154.as	4	129	1039	Target of continue statement was not found.
+E	fuzz_s154.as	3	285	1145	Native methods cannot have a body.
+E	fuzz_s154.as	3	355	1143	The override attribute can only be used on a method defined in a class.
+E	fuzz_s154.as	3	355	1034	Variables cannot be native.
+E	fuzz_s154.as	3	150	1007	A super statement can be used only inside class instance constructors.
+E	fuzz_s154.as	5	28	1045	Interface IEventDispatcher was not found.
+E	fuzz_s154.as	5	52	1139	Variable declarations are not permitted in interfaces.
+E	fuzz_s154.as	5	78	1139	Variable declarations are not permitted in interfaces.
+E	fuzz_s154.as	5	78	1134	The dynamic attribute can only be used with class definitions.
+E	fuzz_s154.as	5	99	1139	Variable declarations are not permitted in interfaces.
+E	fuzz_s154.as	5	152	1125	Methods defined in an interface must not have a body.
+E	fuzz_s154.as	5	152	1023	Incompatible override.
+E	fuzz_s154.as	5	152	1021	Duplicate function definition.
+E	fuzz_s154.as	5	308	1139	Variable declarations are not permitted in interfaces.
+E	fuzz_s154.as	5	184	1007	A super statement can be used only inside class instance constructors.
+E	fuzz_s154.as	5	279	1139	Variable declarations are not permitted in interfaces.
+E	fuzz_s154.as	7	185	1154	Only one of public, private, protected, or internal can be specified on a definition.
+E	fuzz_s154.as	7	241	1132	The attribute final can only be used on a method defined in a class.
+E	fuzz_s154.as	7	174	1007	A super statement can be used only inside class instance constructors.

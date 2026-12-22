@@ -1,0 +1,486 @@
+# Version tags for declarations of as3/ (after edits.txt) whose tag differs from Ruffle's:
+# OWNER<TAB>MEMBER<TAB>API. MEMBER is empty for the definition itself, else `[static ]name` with
+# protected:: / AS3:: / flash_proxy:: for those namespaces. API is Ruffle's numbering (660 +
+# ApiVersion index: 662 SWF Player 10.0, 667 10.1, 670 10.2, 661 AIR, 674 SWF Player 11.0, then 2
+# more for each 11.x; 750 and 751: AIR 2.5 or 2.6, and players from 11.0; 760: none).
+# `-` means no tag (every version).
+#
+# Written by `playerglobal tag REFERENCE_DIR` from which reference playerglobal.swc has each name.
+String	static fromCharCode	760
+XML	AS3::toJSON	674
+XMLList	AS3::toJSON	674
+__AS3__.vec:Vector		662
+adobe.utils:MMEndCommand		662
+avmplus:FLASH10_FLAGS		662
+avmplus:HIDE_NSURI_METHODS		662
+avmplus:HIDE_OBJECT		662
+avmplus:INCLUDE_ACCESSORS		662
+avmplus:INCLUDE_BASES		662
+avmplus:INCLUDE_CONSTRUCTOR		662
+avmplus:INCLUDE_INTERFACES		662
+avmplus:INCLUDE_METADATA		662
+avmplus:INCLUDE_METHODS		662
+avmplus:INCLUDE_TRAITS		662
+avmplus:INCLUDE_VARIABLES		662
+avmplus:USE_ITRAITS		662
+avmplus:describeType		662
+avmplus:getQualifiedClassName		662
+avmplus:getQualifiedSuperclassName		662
+flash.automation:AutomationAction		662
+flash.automation:KeyboardAutomationAction		662
+flash.automation:MouseAutomationAction		662
+flash.automation:StageCapture		662
+flash.automation:StageCapture	static RASTER	674
+flash.automation:StageCapture	static SCREEN	674
+flash.automation:StageCapture	static STAGE	674
+flash.automation:StageCaptureEvent		662
+flash.automation:StageCaptureEvent	pts	760
+flash.desktop:Clipboard		662
+flash.desktop:ClipboardTransferMode		662
+flash.desktop:IFilePromise		661
+flash.display3D.textures:CubeTexture		674
+flash.display3D.textures:Texture		674
+flash.display3D.textures:VideoTexture		760
+flash.display3D:Context3DBlendFactor		674
+flash.display3D:Context3DBufferUsage		760
+flash.display3D:Context3DClearMask		674
+flash.display3D:Context3DCompareMode		674
+flash.display:AVLoader		690
+flash.display:BlendMode	static SHADER	662
+flash.display:DisplayObjectContainer	removeChildren	674
+flash.display:DisplayObjectContainer	stopAllMovieClips	760
+flash.display:GraphicsPath	cubicCurveTo	674
+flash.display:GraphicsPathCommand	static CUBIC_CURVE_TO	674
+flash.display:IDrawCommand		750
+flash.display:LoaderInfo	childSandboxBridge	674
+flash.display:LoaderInfo	isURLInaccessible	662
+flash.display:LoaderInfo	parentSandboxBridge	674
+flash.display:SWFVersion	static FLASH10	662
+flash.display:SWFVersion	static FLASH11	670
+flash.display:SWFVersion	static FLASH12	674
+flash.display:Stage	constructor	674
+flash.display:Stage	stageVideos	670
+flash.display:StageDisplayState	static FULL_SCREEN_INTERACTIVE	662
+flash.display:StageQuality	static HIGH_16X16	674
+flash.display:StageQuality	static HIGH_16X16_LINEAR	674
+flash.display:StageQuality	static HIGH_8X8	674
+flash.display:StageQuality	static HIGH_8X8_LINEAR	674
+flash.events:AVHTTPStatusEvent		760
+flash.events:AVPauseAtPeriodEndEvent		690
+flash.events:DRMAuthenticateEvent		662
+flash.events:DRMDeviceGroupErrorEvent		684
+flash.events:DRMDeviceGroupEvent		684
+flash.events:DRMErrorEvent	static DRM_LOAD_DEVICEID_ERROR	674
+flash.events:DRMLicenseRequestEvent		760
+flash.events:DRMMetadataEvent		688
+flash.events:Event	static BROWSER_ZOOM_CHANGE	760
+flash.events:Event	static CLEAR	662
+flash.events:Event	static CONTEXT3D_CREATE	674
+flash.events:Event	static COPY	662
+flash.events:Event	static CUT	662
+flash.events:Event	static EXIT_FRAME	662
+flash.events:Event	static FRAME_CONSTRUCTED	662
+flash.events:Event	static FRAME_LABEL	674
+flash.events:Event	static PASTE	662
+flash.events:Event	static SELECT_ALL	662
+flash.events:Event	static SUSPEND	684
+flash.events:Event	static TEXTURE_READY	674
+flash.events:Event	static TEXT_INTERACTION_MODE_CHANGE	670
+flash.events:FullScreenEvent	static FULL_SCREEN_INTERACTIVE_ACCEPTED	674
+flash.events:GameInputEvent		674
+flash.events:HTTPStatusEvent	responseHeaders	662
+flash.events:HTTPStatusEvent	responseURL	662
+flash.events:HTTPStatusEvent	static HTTP_RESPONSE_STATUS	662
+flash.events:MouseEvent	static RELEASE_OUTSIDE	674
+flash.events:OutputProgressEvent		750
+flash.events:StageVideoAvailabilityEvent	driver	760
+flash.events:StageVideoAvailabilityEvent	reason	760
+flash.events:StageVideoEvent		670
+flash.events:StageVideoEvent	codecInfo	674
+flash.events:ThrottleEvent		674
+flash.events:ThrottleType		674
+flash.events:TouchEvent	static PROXIMITY_BEGIN	674
+flash.events:TouchEvent	static PROXIMITY_END	674
+flash.events:TouchEvent	static PROXIMITY_MOVE	674
+flash.events:TouchEvent	static PROXIMITY_OUT	674
+flash.events:TouchEvent	static PROXIMITY_OVER	674
+flash.events:TouchEvent	static PROXIMITY_ROLL_OUT	674
+flash.events:TouchEvent	static PROXIMITY_ROLL_OVER	674
+flash.events:TransformGestureEvent	velocity	760
+flash.events:VideoEvent	codecInfo	674
+flash.events:VideoTextureEvent		760
+flash.filters:ShaderFilter		662
+flash.geom:Matrix3D		662
+flash.geom:Matrix3D	copyToMatrix3D	674
+flash.geom:Orientation3D		662
+flash.geom:PerspectiveProjection		662
+flash.geom:Transform	getRelativeMatrix3D	662
+flash.geom:Transform	matrix3D	662
+flash.geom:Transform	perspectiveProjection	662
+flash.geom:Utils3D		662
+flash.geom:Vector3D		662
+flash.media:AVNetworkingParams		760
+flash.media:AVTagData		760
+flash.media:AudioOutputChangeReason		760
+flash.media:Camera	static isSupported	662
+flash.media:Microphone	codec	662
+flash.media:Microphone	enableVAD	662
+flash.media:Microphone	encodeQuality	662
+flash.media:Microphone	framesPerPacket	662
+flash.media:Microphone	noiseSuppressionLevel	662
+flash.media:Microphone	static isSupported	662
+flash.media:Sound	extract	662
+flash.media:Sound	isURLInaccessible	662
+flash.media:SoundCodec		662
+flash.media:SoundCodec	static PCMA	674
+flash.media:SoundCodec	static PCMU	674
+flash.media:StageVideo		670
+flash.media:StageVideoAvailabilityReason		760
+flash.net.drm:DRMDeviceGroup		684
+flash.net.drm:VoucherAccessInfo	deviceGroup	760
+flash.net.drm:VoucherAccessInfo	policyID	760
+flash.net:DatagramSocket		661
+flash.net:FileReference	data	662
+flash.net:FileReference	load	662
+flash.net:FileReference	save	662
+flash.net:NetConnection	protocol	662
+flash.net:NetConnection	unconnectedPeerStreams	662
+flash.net:NetGroupReceiveMode		662
+flash.net:NetGroupReplicationStrategy		662
+flash.net:NetGroupSendMode		662
+flash.net:NetGroupSendResult		662
+flash.net:NetStream	appendBytes	662
+flash.net:NetStream	appendBytesAction	662
+flash.net:NetStream	attach	662
+flash.net:NetStream	audioReliable	662
+flash.net:NetStream	audioSampleAccess	662
+flash.net:NetStream	backBufferLength	662
+flash.net:NetStream	backBufferTime	662
+flash.net:NetStream	bufferTimeMax	662
+flash.net:NetStream	dataReliable	662
+flash.net:NetStream	farID	662
+flash.net:NetStream	farNonce	662
+flash.net:NetStream	inBufferSeek	662
+flash.net:NetStream	info	662
+flash.net:NetStream	maxPauseBufferTime	662
+flash.net:NetStream	multicastAvailabilitySendToAll	662
+flash.net:NetStream	multicastAvailabilityUpdatePeriod	662
+flash.net:NetStream	multicastFetchPeriod	662
+flash.net:NetStream	multicastInfo	662
+flash.net:NetStream	multicastPushNeighborLimit	662
+flash.net:NetStream	multicastRelayMarginDuration	662
+flash.net:NetStream	multicastWindowDuration	662
+flash.net:NetStream	nearNonce	662
+flash.net:NetStream	peerStreams	662
+flash.net:NetStream	play2	662
+flash.net:NetStream	preloadEmbeddedData	662
+flash.net:NetStream	setDRMAuthenticationCredentials	662
+flash.net:NetStream	static CONNECT_TO_FMS	662
+flash.net:NetStream	static DIRECT_CONNECTIONS	662
+flash.net:NetStream	static resetDRMVouchers	662
+flash.net:NetStream	step	662
+flash.net:NetStream	useHardwareDecoder	674
+flash.net:NetStream	videoReliable	662
+flash.net:NetStream	videoSampleAccess	662
+flash.net:NetStreamInfo		662
+flash.net:NetStreamInfo	isLive	672
+flash.net:NetStreamInfo	metaData	672
+flash.net:NetStreamInfo	resourceName	672
+flash.net:NetStreamInfo	uri	672
+flash.net:NetStreamInfo	xmpData	672
+flash.net:NetStreamMulticastInfo		662
+flash.net:NetStreamPlayOptions		662
+flash.net:URLRequestMethod	static DELETE	662
+flash.net:URLRequestMethod	static HEAD	662
+flash.net:URLRequestMethod	static OPTIONS	662
+flash.net:URLRequestMethod	static PUT	662
+flash.net:XMLSocket	timeout	662
+flash.profiler:Telemetry		674
+flash.sampler:NewObjectSample	size	662
+flash.sampler:StackFrame	scriptID	662
+flash.sampler:getLexicalScopes		662
+flash.sampler:getMasterString		670
+flash.sampler:getSavedThis		662
+flash.sampler:sampleInternalAllocs		662
+flash.sampler:setSamplerCallback		662
+flash.security:CertificateStatus		750
+flash.sensors:Geolocation		662
+flash.system:ApplicationDomain	domainMemory	662
+flash.system:ApplicationDomain	getQualifiedDefinitionNames	674
+flash.system:ApplicationDomain	static MIN_DOMAIN_MEMORY_LENGTH	662
+flash.system:Capabilities	static isEmbeddedInAcrobat	662
+flash.system:IME	static compositionAbandoned	662
+flash.system:IME	static compositionSelectionChanged	662
+flash.system:IME	static isSupported	662
+flash.system:ImageDecodingPolicy		751
+flash.system:LoaderContext	allowCodeImport	662
+flash.system:LoaderContext	allowLoadBytesCodeExecution	662
+flash.system:Security	static APPLICATION	662
+flash.system:Security	static pageDomain	672
+flash.system:System	static disposeXML	662
+flash.system:System	static freeMemory	662
+flash.system:System	static pauseForGCIfCollectionImminent	674
+flash.system:System	static privateMemory	662
+flash.system:System	static totalMemoryNumber	662
+flash.system:SystemUpdaterType		662
+flash.system:TouchscreenType		662
+flash.text.ime:CompositionAttributeRange		662
+flash.text.ime:IIMEClient		662
+flash.text:FontType	static EMBEDDED_CFF	662
+flash.text:TextField	static isFontCompatible	662
+flash.text:TextFormatAlign	static END	674
+flash.text:TextFormatAlign	static START	674
+flash.text:TextInteractionMode		670
+flash.ui:ContextMenu	clipboardItems	662
+flash.ui:ContextMenu	clipboardMenu	662
+flash.ui:ContextMenu	static isSupported	662
+flash.ui:ContextMenuClipboardItems		662
+flash.ui:GameInput		684
+flash.ui:GameInputControl		684
+flash.ui:GameInputDevice		684
+flash.ui:KeyLocation	static D_PAD	670
+flash.ui:Keyboard	static A	662
+flash.ui:Keyboard	static ALTERNATE	662
+flash.ui:Keyboard	static AUDIO	670
+flash.ui:Keyboard	static B	662
+flash.ui:Keyboard	static BACK	670
+flash.ui:Keyboard	static BACKQUOTE	662
+flash.ui:Keyboard	static BACKSLASH	662
+flash.ui:Keyboard	static BLUE	670
+flash.ui:Keyboard	static C	662
+flash.ui:Keyboard	static CHANNEL_DOWN	670
+flash.ui:Keyboard	static CHANNEL_UP	670
+flash.ui:Keyboard	static COMMA	662
+flash.ui:Keyboard	static COMMAND	662
+flash.ui:Keyboard	static CharCodeStrings	662
+flash.ui:Keyboard	static D	662
+flash.ui:Keyboard	static DVR	670
+flash.ui:Keyboard	static E	662
+flash.ui:Keyboard	static EQUAL	662
+flash.ui:Keyboard	static EXIT	670
+flash.ui:Keyboard	static F	662
+flash.ui:Keyboard	static FAST_FORWARD	670
+flash.ui:Keyboard	static G	662
+flash.ui:Keyboard	static GREEN	670
+flash.ui:Keyboard	static GUIDE	670
+flash.ui:Keyboard	static H	662
+flash.ui:Keyboard	static HELP	670
+flash.ui:Keyboard	static I	662
+flash.ui:Keyboard	static INFO	670
+flash.ui:Keyboard	static INPUT	670
+flash.ui:Keyboard	static J	662
+flash.ui:Keyboard	static K	662
+flash.ui:Keyboard	static KEYNAME_BEGIN	662
+flash.ui:Keyboard	static KEYNAME_BREAK	662
+flash.ui:Keyboard	static KEYNAME_CLEARDISPLAY	662
+flash.ui:Keyboard	static KEYNAME_CLEARLINE	662
+flash.ui:Keyboard	static KEYNAME_DELETE	662
+flash.ui:Keyboard	static KEYNAME_DELETECHAR	662
+flash.ui:Keyboard	static KEYNAME_DELETELINE	662
+flash.ui:Keyboard	static KEYNAME_DOWNARROW	662
+flash.ui:Keyboard	static KEYNAME_END	662
+flash.ui:Keyboard	static KEYNAME_EXECUTE	662
+flash.ui:Keyboard	static KEYNAME_F1	662
+flash.ui:Keyboard	static KEYNAME_F10	662
+flash.ui:Keyboard	static KEYNAME_F11	662
+flash.ui:Keyboard	static KEYNAME_F12	662
+flash.ui:Keyboard	static KEYNAME_F13	662
+flash.ui:Keyboard	static KEYNAME_F14	662
+flash.ui:Keyboard	static KEYNAME_F15	662
+flash.ui:Keyboard	static KEYNAME_F16	662
+flash.ui:Keyboard	static KEYNAME_F17	662
+flash.ui:Keyboard	static KEYNAME_F18	662
+flash.ui:Keyboard	static KEYNAME_F19	662
+flash.ui:Keyboard	static KEYNAME_F2	662
+flash.ui:Keyboard	static KEYNAME_F20	662
+flash.ui:Keyboard	static KEYNAME_F21	662
+flash.ui:Keyboard	static KEYNAME_F22	662
+flash.ui:Keyboard	static KEYNAME_F23	662
+flash.ui:Keyboard	static KEYNAME_F24	662
+flash.ui:Keyboard	static KEYNAME_F25	662
+flash.ui:Keyboard	static KEYNAME_F26	662
+flash.ui:Keyboard	static KEYNAME_F27	662
+flash.ui:Keyboard	static KEYNAME_F28	662
+flash.ui:Keyboard	static KEYNAME_F29	662
+flash.ui:Keyboard	static KEYNAME_F3	662
+flash.ui:Keyboard	static KEYNAME_F30	662
+flash.ui:Keyboard	static KEYNAME_F31	662
+flash.ui:Keyboard	static KEYNAME_F32	662
+flash.ui:Keyboard	static KEYNAME_F33	662
+flash.ui:Keyboard	static KEYNAME_F34	662
+flash.ui:Keyboard	static KEYNAME_F35	662
+flash.ui:Keyboard	static KEYNAME_F4	662
+flash.ui:Keyboard	static KEYNAME_F5	662
+flash.ui:Keyboard	static KEYNAME_F6	662
+flash.ui:Keyboard	static KEYNAME_F7	662
+flash.ui:Keyboard	static KEYNAME_F8	662
+flash.ui:Keyboard	static KEYNAME_F9	662
+flash.ui:Keyboard	static KEYNAME_FIND	662
+flash.ui:Keyboard	static KEYNAME_HELP	662
+flash.ui:Keyboard	static KEYNAME_HOME	662
+flash.ui:Keyboard	static KEYNAME_INSERT	662
+flash.ui:Keyboard	static KEYNAME_INSERTCHAR	662
+flash.ui:Keyboard	static KEYNAME_INSERTLINE	662
+flash.ui:Keyboard	static KEYNAME_LEFTARROW	662
+flash.ui:Keyboard	static KEYNAME_MENU	662
+flash.ui:Keyboard	static KEYNAME_MODESWITCH	662
+flash.ui:Keyboard	static KEYNAME_NEXT	662
+flash.ui:Keyboard	static KEYNAME_PAGEDOWN	662
+flash.ui:Keyboard	static KEYNAME_PAGEUP	662
+flash.ui:Keyboard	static KEYNAME_PAUSE	662
+flash.ui:Keyboard	static KEYNAME_PLAYPAUSE	760
+flash.ui:Keyboard	static KEYNAME_PREV	662
+flash.ui:Keyboard	static KEYNAME_PRINT	662
+flash.ui:Keyboard	static KEYNAME_PRINTSCREEN	662
+flash.ui:Keyboard	static KEYNAME_REDO	662
+flash.ui:Keyboard	static KEYNAME_RESET	662
+flash.ui:Keyboard	static KEYNAME_RIGHTARROW	662
+flash.ui:Keyboard	static KEYNAME_SCROLLLOCK	662
+flash.ui:Keyboard	static KEYNAME_SELECT	662
+flash.ui:Keyboard	static KEYNAME_STOP	662
+flash.ui:Keyboard	static KEYNAME_SYSREQ	662
+flash.ui:Keyboard	static KEYNAME_SYSTEM	662
+flash.ui:Keyboard	static KEYNAME_UNDO	662
+flash.ui:Keyboard	static KEYNAME_UPARROW	662
+flash.ui:Keyboard	static KEYNAME_USER	662
+flash.ui:Keyboard	static L	662
+flash.ui:Keyboard	static LAST	670
+flash.ui:Keyboard	static LEFTBRACKET	662
+flash.ui:Keyboard	static LIVE	670
+flash.ui:Keyboard	static M	662
+flash.ui:Keyboard	static MASTER_SHELL	670
+flash.ui:Keyboard	static MENU	670
+flash.ui:Keyboard	static MINUS	662
+flash.ui:Keyboard	static N	662
+flash.ui:Keyboard	static NEXT	670
+flash.ui:Keyboard	static NUMBER_0	662
+flash.ui:Keyboard	static NUMBER_1	662
+flash.ui:Keyboard	static NUMBER_2	662
+flash.ui:Keyboard	static NUMBER_3	662
+flash.ui:Keyboard	static NUMBER_4	662
+flash.ui:Keyboard	static NUMBER_5	662
+flash.ui:Keyboard	static NUMBER_6	662
+flash.ui:Keyboard	static NUMBER_7	662
+flash.ui:Keyboard	static NUMBER_8	662
+flash.ui:Keyboard	static NUMBER_9	662
+flash.ui:Keyboard	static NUMPAD	662
+flash.ui:Keyboard	static O	662
+flash.ui:Keyboard	static P	662
+flash.ui:Keyboard	static PAUSE	670
+flash.ui:Keyboard	static PERIOD	662
+flash.ui:Keyboard	static PLAY	670
+flash.ui:Keyboard	static PLAY_PAUSE	760
+flash.ui:Keyboard	static PREVIOUS	670
+flash.ui:Keyboard	static Q	662
+flash.ui:Keyboard	static QUOTE	662
+flash.ui:Keyboard	static R	662
+flash.ui:Keyboard	static RECORD	670
+flash.ui:Keyboard	static RED	670
+flash.ui:Keyboard	static REWIND	670
+flash.ui:Keyboard	static RIGHTBRACKET	662
+flash.ui:Keyboard	static S	662
+flash.ui:Keyboard	static SEARCH	670
+flash.ui:Keyboard	static SEMICOLON	662
+flash.ui:Keyboard	static SETUP	670
+flash.ui:Keyboard	static SKIP_BACKWARD	670
+flash.ui:Keyboard	static SKIP_FORWARD	670
+flash.ui:Keyboard	static SLASH	662
+flash.ui:Keyboard	static STOP	670
+flash.ui:Keyboard	static STRING_BEGIN	662
+flash.ui:Keyboard	static STRING_BREAK	662
+flash.ui:Keyboard	static STRING_CLEARDISPLAY	662
+flash.ui:Keyboard	static STRING_CLEARLINE	662
+flash.ui:Keyboard	static STRING_DELETE	662
+flash.ui:Keyboard	static STRING_DELETECHAR	662
+flash.ui:Keyboard	static STRING_DELETELINE	662
+flash.ui:Keyboard	static STRING_DOWNARROW	662
+flash.ui:Keyboard	static STRING_END	662
+flash.ui:Keyboard	static STRING_EXECUTE	662
+flash.ui:Keyboard	static STRING_F1	662
+flash.ui:Keyboard	static STRING_F10	662
+flash.ui:Keyboard	static STRING_F11	662
+flash.ui:Keyboard	static STRING_F12	662
+flash.ui:Keyboard	static STRING_F13	662
+flash.ui:Keyboard	static STRING_F14	662
+flash.ui:Keyboard	static STRING_F15	662
+flash.ui:Keyboard	static STRING_F16	662
+flash.ui:Keyboard	static STRING_F17	662
+flash.ui:Keyboard	static STRING_F18	662
+flash.ui:Keyboard	static STRING_F19	662
+flash.ui:Keyboard	static STRING_F2	662
+flash.ui:Keyboard	static STRING_F20	662
+flash.ui:Keyboard	static STRING_F21	662
+flash.ui:Keyboard	static STRING_F22	662
+flash.ui:Keyboard	static STRING_F23	662
+flash.ui:Keyboard	static STRING_F24	662
+flash.ui:Keyboard	static STRING_F25	662
+flash.ui:Keyboard	static STRING_F26	662
+flash.ui:Keyboard	static STRING_F27	662
+flash.ui:Keyboard	static STRING_F28	662
+flash.ui:Keyboard	static STRING_F29	662
+flash.ui:Keyboard	static STRING_F3	662
+flash.ui:Keyboard	static STRING_F30	662
+flash.ui:Keyboard	static STRING_F31	662
+flash.ui:Keyboard	static STRING_F32	662
+flash.ui:Keyboard	static STRING_F33	662
+flash.ui:Keyboard	static STRING_F34	662
+flash.ui:Keyboard	static STRING_F35	662
+flash.ui:Keyboard	static STRING_F4	662
+flash.ui:Keyboard	static STRING_F5	662
+flash.ui:Keyboard	static STRING_F6	662
+flash.ui:Keyboard	static STRING_F7	662
+flash.ui:Keyboard	static STRING_F8	662
+flash.ui:Keyboard	static STRING_F9	662
+flash.ui:Keyboard	static STRING_FIND	662
+flash.ui:Keyboard	static STRING_HELP	662
+flash.ui:Keyboard	static STRING_HOME	662
+flash.ui:Keyboard	static STRING_INSERT	662
+flash.ui:Keyboard	static STRING_INSERTCHAR	662
+flash.ui:Keyboard	static STRING_INSERTLINE	662
+flash.ui:Keyboard	static STRING_LEFTARROW	662
+flash.ui:Keyboard	static STRING_MENU	662
+flash.ui:Keyboard	static STRING_MODESWITCH	662
+flash.ui:Keyboard	static STRING_NEXT	662
+flash.ui:Keyboard	static STRING_PAGEDOWN	662
+flash.ui:Keyboard	static STRING_PAGEUP	662
+flash.ui:Keyboard	static STRING_PAUSE	662
+flash.ui:Keyboard	static STRING_PREV	662
+flash.ui:Keyboard	static STRING_PRINT	662
+flash.ui:Keyboard	static STRING_PRINTSCREEN	662
+flash.ui:Keyboard	static STRING_REDO	662
+flash.ui:Keyboard	static STRING_RESET	662
+flash.ui:Keyboard	static STRING_RIGHTARROW	662
+flash.ui:Keyboard	static STRING_SCROLLLOCK	662
+flash.ui:Keyboard	static STRING_SELECT	662
+flash.ui:Keyboard	static STRING_STOP	662
+flash.ui:Keyboard	static STRING_SYSREQ	662
+flash.ui:Keyboard	static STRING_SYSTEM	662
+flash.ui:Keyboard	static STRING_UNDO	662
+flash.ui:Keyboard	static STRING_UPARROW	662
+flash.ui:Keyboard	static STRING_USER	662
+flash.ui:Keyboard	static SUBTITLE	670
+flash.ui:Keyboard	static T	662
+flash.ui:Keyboard	static U	662
+flash.ui:Keyboard	static V	662
+flash.ui:Keyboard	static VOD	670
+flash.ui:Keyboard	static W	662
+flash.ui:Keyboard	static X	662
+flash.ui:Keyboard	static Y	662
+flash.ui:Keyboard	static YELLOW	670
+flash.ui:Keyboard	static Z	662
+flash.ui:Keyboard	static hasVirtualKeyboard	662
+flash.ui:Keyboard	static physicalKeyboardType	662
+flash.ui:KeyboardType		662
+flash.ui:Mouse	static cursor	662
+flash.ui:Mouse	static registerCursor	670
+flash.ui:Mouse	static supportsCursor	662
+flash.ui:Mouse	static supportsNativeCursor	670
+flash.ui:Mouse	static unregisterCursor	670
+flash.ui:MouseCursor		662
+flash.ui:MouseCursorData		670
+flash.ui:Multitouch		662
+flash.ui:MultitouchInputMode		662
+flash.utils:ByteArray	clear	662
+flash.utils:ByteArray	deflate	662
+flash.utils:ByteArray	inflate	662
+flash.utils:CompressionAlgorithm		750

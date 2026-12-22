@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="web_page-dialog" category="Web" name="Go to Web Page">
+		<properties>
+			<property id="url" default='http://www.example.com'/>
+			<property id="window" default='"_self"'/>
+		</properties>
+		<dialog id="web_page-dialog" title="Go to Web Page" buttons="accept, cancel">
+			<vbox>
+				<label value="URL:" control="url"/>
+				<textbox id="url" literal="true" size="40" required="true"/>
+				<label value="Open in:" control="window"/>
+				<menulist id="window" literal="true">
+					<menupop>
+						<menuitem label='"_self"'/>
+						<menuitem label='"_blank"'/>
+						<menuitem label='"_parent"'/>
+						<menuitem label='"_top"'/>
+					</menupop>
+				</menulist>
+			</vbox>
+		</dialog>
+		<actionscript>
+<![CDATA[
+	//Go to Web Page Behavior
+	getURL($url$, $window$);
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="mc_unload-dialog" category="Movieclip" name="Unload Movie Clip" class="frame, movieclip, button">
+		<properties>
+			<property id="target" default='this'/>
+		</properties>
+		<dialog id="mc_unload-dialog" title="Unload Movie Clip" buttons="accept, cancel">
+			<vbox>
+				<label value="Movie clip to unload:" control="target"/>
+				<targetlist id="target" class="movieclip"/>
+			</vbox>
+		</dialog>
+		<actionscript>
+<![CDATA[
+	//Unload Movie Clip Behavior
+	$target$.unloadMovie();
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

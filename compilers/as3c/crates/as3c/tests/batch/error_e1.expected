@@ -1,0 +1,4 @@
+E /tmp/as3c-golden/error_e1/p/A.as:1:73: [1061] Call to a possibly undefined method nope through a reference with static type p:B.
+E /tmp/as3c-golden/error_e1/p/A.as:1:96: [1067] Implicit coercion of a value of type int to an unrelated type String.
+E /tmp/as3c-golden/error_e1/p/A.as:1:99: [1180] Call to a possibly undefined method missing.
+DONE false

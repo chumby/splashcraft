@@ -1,0 +1,139 @@
+version 15 46
+int 1 -51890004
+int 2 1659819044
+uint 1 308838353
+uint 2 1535212108
+uint 3 -1799560154
+double 1 -0.0
+double 2 1.0656417595719894E-165
+double 3 1.0E21
+double 4 NaN
+decimals 0
+string 1 z
+string 2 :
+string 3 ac
+string 4 
+string 5 \ufffd\u0000\ufffd\ufffd\ufffd
+string 6 \ufffd\ufffd\ufffd\ufffdA\ufffd
+ns 1 5 X
+ns 2 25 :
+ns 3 24 \ufffd\u0000\ufffd\ufffd\ufffd
+ns 4 22 null
+ns 5 22 \ufffd\u0000\ufffd\ufffd\ufffd
+ns 6 5 ac
+nsset 1 [\ufffd\u0000\ufffd\ufffd\ufffd,null]
+nsset 2 []
+nsset 3 X
+mn 1 9 M(ac,[\ufffd\u0000\ufffd\ufffd\ufffd,null])
+method 0
+methodInfo(1,[1,1],0,107,[2],[9],null)
+method 1
+methodInfo(1,[1,1],0,101,null,null,null)
+class 0
+startInstance(1,1,true,false,false,[1],1,7)
+traitCount(4)
+methodTrait(129,1,0,1,null)
+methodTrait(18,1,7,1,null)
+methodTrait(145,1,7,1,null)
+slotTrait(112,1,5,1,5,4,null)
+endInstance()
+startClass(1,0)
+traitCount(0)
+endClass()
+class 1
+startInstance(1,1,false,true,false,[1,1],0,5)
+traitCount(1)
+classTrait(212,1,1,2,[1])
+endInstance()
+startClass(1,0)
+traitCount(4)
+functionTrait(133,1,5,1,null)
+slotTrait(192,1,4,1,0,0,[2,2])
+methodTrait(226,0,3,0,[1,2])
+methodTrait(81,1,6,0,null)
+endClass()
+class 2
+startInstance(1,1,true,false,false,[3,1],1,3)
+traitCount(2)
+functionTrait(213,1,4,0,null)
+methodTrait(65,1,8,1,[1])
+endInstance()
+startClass(1,1)
+traitCount(2)
+slotTrait(192,1,3,1,4,21,[2])
+methodTrait(35,1,1,1,null)
+endClass()
+script 0
+startScript(0)
+traitCount(1)
+slotTrait(48,1,1,1,2,17,null)
+endScript()
+body 0
+startMethodBody(0,4,5,4,9,0,45)
+startOpcodes(0)
+startExceptions(2)
+exception(42,45,22,0,0)
+exception(26,10,37,1,0)
+OP_applytype(1731556954)
+OP_li8()
+OP_decrement_p(4)
+OP_pushuint(3)
+OP_getlocal1()
+OP_iflt(-34,16)
+OP_getsuper(16)
+OP_ifnle(-35,22)
+target(22)
+OP_astypelate()
+OP_increment()
+OP_setsuper(42123)
+OP_newarray(4920)
+OP_returnvalue()
+OP_bkptline()
+OP_si8()
+OP_pushint(41566)
+OP_add()
+OP_not()
+OP_newcatch(14)
+OP_pushfalse()
+OP_lessequals()
+endOpcodes()
+endExceptions()
+traitCount(3)
+slotTrait(80,1,5,1,0,0,null)
+methodTrait(19,1,4,1,null)
+classTrait(84,1,4,2,[0])
+endMethodBody()
+body 1
+startMethodBody(1,1,8,9,2,0,18)
+startOpcodes(1)
+startExceptions(0)
+OP_divide()
+OP_increment_p(8)
+OP_coerce_s()
+OP_convert_o()
+OP_coerce_a()
+OP_callpropvoid(9745,98096)
+OP_astypelate()
+OP_coerce_i()
+OP_ifnle(-21,18)
+endOpcodes()
+endExceptions()
+traitCount(1)
+methodTrait(115,1,0,0,[2,0])
+endMethodBody()
+body 2
+startMethodBody(1,5,8,3,6,0,16)
+startOpcodes(1)
+startExceptions(0)
+OP_bkptline()
+OP_getdescendants(5861)
+OP_newclass(2)
+OP_lf32()
+OP_setglobalslot(42929)
+OP_findproperty(14)
+endOpcodes()
+endExceptions()
+traitCount(2)
+slotTrait(54,1,0,1,0,0,null)
+methodTrait(98,1,0,1,null)
+endMethodBody()

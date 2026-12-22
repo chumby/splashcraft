@@ -1,0 +1,11 @@
+bt=[] string
+cb1=[true] string
+cb2=[false] string
+cc=[] string
+dismiss=[accept] string
+lb=[] string
+ml=[m2] string
+pp=[secret] string
+ps=[] string
+rg=[ra] string
+tb=[hello] string

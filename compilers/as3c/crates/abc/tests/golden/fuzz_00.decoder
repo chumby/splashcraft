@@ -1,0 +1,97 @@
+version 16 46
+int 1 506456969
+int 2 2127877499
+int 3 -1026658492
+int 4 1930549411
+double 1 0.5
+double 2 -1.039999246087972E177
+decimals 0
+string 1 a.yx$b
+string 2 
+string 3 _a:x:
+string 4 \ufffd\ufffd\ufffd.
+string 5 x
+string 6 \u0000\ufffd
+ns 1 24 a.yx$b
+ns 2 8 \u0000\ufffd
+ns 3 26 \u0000\ufffd
+ns 4 22 \u0000\ufffd
+ns 5 24 \ufffd\ufffd\ufffd.
+ns 6 24 \u0000\ufffd
+nsset 1 [\u0000\ufffd,\ufffd\ufffd\ufffd.]
+mn 1 9 M(\ufffd\ufffd\ufffd.,[\u0000\ufffd,\ufffd\ufffd\ufffd.])
+mn 2 7 Q(\u0000\ufffd,\u0000\ufffd)
+mn 3 7 Q(null,null)
+mn 4 7 Q(\u0000\ufffd,null)
+mn 5 9 X
+mn 6 14 M(,[\u0000\ufffd,\ufffd\ufffd\ufffd.])
+method 0
+methodInfo(3,[3,5],1,243,null,null,[6,2])
+method 1
+methodInfo(4,[5],5,109,[1],[12],null)
+method 2
+methodInfo(2,[5,1],3,117,null,null,null)
+method 3
+methodInfo(1,null,0,215,null,null,null)
+method 4
+methodInfo(2,null,5,193,null,null,null)
+method 5
+methodInfo(2,[9],6,88,[2],[10],null)
+method 6
+methodInfo(0,[2,3,5],5,29,[4],[7],null)
+class 0
+startInstance(6,2,true,true,true,[2,1],4,6)
+traitCount(2)
+functionTrait(165,6,4,1,null)
+slotTrait(64,7,2,0,4,19,null)
+endInstance()
+startClass(6,1)
+traitCount(4)
+methodTrait(35,6,9,3,null)
+methodTrait(81,9,6,3,null)
+functionTrait(101,4,0,6,[1])
+slotTrait(32,3,4,3,0,0,null)
+endClass()
+script 0
+startScript(5)
+traitCount(0)
+endScript()
+script 1
+startScript(4)
+traitCount(2)
+slotTrait(166,5,4,3,0,0,null)
+classTrait(132,3,2,0,null)
+endScript()
+body 0
+startMethodBody(4,4,8,4,7,0,29)
+startOpcodes(4)
+startExceptions(1)
+exception(3,6,20,1,7)
+OP_setlocal(17)
+OP_increment_i()
+target(3)
+OP_pushscope()
+OP_getglobalscope()
+OP_multiply_i()
+target(6)
+OP_debugfile(49550)
+OP_decrement_p(2)
+OP_setlocal1()
+OP_multiply_p(3)
+OP_bitand()
+OP_nextvalue()
+OP_dxnslate()
+OP_dxnslate()
+OP_sf64()
+target(20)
+OP_pushundefined()
+OP_debugfile(3)
+OP_iflt(-10,27)
+OP_si16()
+OP_timestamp()
+endOpcodes()
+endExceptions()
+traitCount(2)
+functionTrait(149,4,5,0,null)
+methodTrait(242,4,1,6,[2,2])
+endMethodBody()

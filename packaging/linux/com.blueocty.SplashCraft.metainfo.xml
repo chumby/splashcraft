@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata (software centres; required by Flatpak). -->
+<component type="desktop-application">
+  <id>com.blueocty.SplashCraft</id>
+  <name>SplashCraft</name>
+  <summary>Authoring tool for SWF animations</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <developer id="com.blueocty">
+    <name>Blue Octy LLC</name>
+  </developer>
+  <description>
+    <p>
+      SplashCraft is an authoring tool for SWF animations that reads and writes FLA documents
+      (XFL and binary): drawing, symbols, timelines and tweens, ActionScript 2.0 and 3.0, and
+      publishing to SWF and HTML.
+    </p>
+    <p>
+      It also includes a Model Context Protocol server (splashcraft mcp), so AI assistants and
+      other MCP clients can open, edit, render and save documents.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.blueocty.SplashCraft.desktop</launchable>
+  <provides>
+    <binary>splashcraft</binary>
+    <mediatype>application/x-fla</mediatype>
+    <mediatype>application/x-xfl</mediatype>
+  </provides>
+  <categories>
+    <category>Graphics</category>
+    <category>VectorGraphics</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-11-21"/>
+  </releases>
+</component>

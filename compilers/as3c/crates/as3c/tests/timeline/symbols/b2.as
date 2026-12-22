@@ -1,0 +1,3 @@
+bounce++;
+gotoAndPlay(1);
+

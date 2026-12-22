@@ -1,0 +1,12 @@
+[package]
+name = "ide-jpeg"
+description = "JPEG as legacy 5.5 encodes published bitmaps, byte for byte. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

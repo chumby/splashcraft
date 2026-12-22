@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="mc_goto_stop-dialog" category="Movieclip" name="Go to and Stop" class="frame, movieclip, button">
+		<properties>
+			<property id="target" default='this'/>
+			<property id="frame" default='1'/>
+		</properties>
+		<dialog id="mc_goto_stop-dialog" title="Go to and Stop" buttons="accept, cancel">
+			<vbox>
+				<label value="Movie clip to stop:" control="target"/>
+				<targetlist id="target" class="movieclip"/>
+				<label value="Frame number or label to stop at:" control="frame"/>
+				<textbox id="frame" literal="true" size="20" required="true"/>
+			</vbox>
+		</dialog>
+		<actionscript>
+<![CDATA[
+	//Go to and Stop Behavior
+	$target$.gotoAndStop($frame$);
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

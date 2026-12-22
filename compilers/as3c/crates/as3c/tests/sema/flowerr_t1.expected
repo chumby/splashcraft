@@ -1,0 +1,12 @@
+E	flowerr_t1.as	14	21	1024	Overriding a function that is not marked for override.
+E	flowerr_t1.as	15	30	1025	Cannot redefine a final method.
+E	flowerr_t1.as	16	30	1020	Method marked override must override another method.
+E	flowerr_t1.as	18	21	1021	Duplicate function definition.
+E	flowerr_t1.as	19	35	1151	A conflict exists with definition f2 in namespace internal.
+E	flowerr_t1.as	21	17	1033	Virtual variables are not supported.
+E	flowerr_t1.as	23	14	1126	Function does not have a body.
+E	flowerr_t1.as	26	25	1146	A constructor cannot be a getter or setter method.
+E	flowerr_t1.as	26	25	1021	Duplicate function definition.
+E	flowerr_t1.as	25	28	1042	The this keyword can not be used in static methods. It can only be used in instance methods, function closures, and global code.
+E	flowerr_t1.as	24	36	1201	A super statement cannot occur after a this, super, return, or throw statement.
+E	flowerr_t1.as	26	25	1130	A constructor cannot specify a return type.

@@ -1,0 +1,15 @@
+[package]
+name = "ide-xfl"
+description = "XFL (legacy 5/5.5 FLA) container and XML reader. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+miniz_oxide.workspace = true
+ide-deflate.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

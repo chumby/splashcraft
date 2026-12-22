@@ -1,0 +1,58 @@
+<abc>
+<class name='shapes:IThing' slot='1'>
+<info type='shapes:IThing'/>
+<iinit>
+<info name='' paramTypes='' paramNames=''/>
+</iinit>
+<getter name='shapes:IThing:thing' dispID='0' attr='0'>
+<info name='' paramTypes='' returnType='int' paramNames=''/>
+</getter>
+<method name='shapes:IThing:draw' dispID='0' attr='0'>
+<info name='' paramTypes='int ' returnType='String' paramNames=''/>
+</method>
+<cinit>
+<info name='' paramTypes='' paramNames=''/>
+</cinit>
+</class>
+<class name='shapes:Shapes' slot='2'>
+<info type='shapes:Shapes' superType='flash.display:Sprite'/>
+<iinit>
+<info name='' paramTypes='int String Boolean ' paramNames=''/>
+</iinit>
+<var name='shapes:Shapes:ratio' type='Number'>
+<value>0.1</value>
+</var>
+<var name='shapes:v' type='__AS3__.vec:Vector.<String>'>
+</var>
+<const name='NEG' type='int'>
+<value>-42</value>
+</const>
+<var name='big' type='Number'>
+<value>1.0E21</value>
+</var>
+<var name='s' type='String'>
+<value>xé😀</value>
+</var>
+<method name='draw' dispID='0' attr='0'>
+<info name='' paramTypes='int ' returnType='String' paramNames=''/>
+</method>
+<getter name='thing' dispID='0' attr='0'>
+<info name='' paramTypes='' returnType='int' paramNames=''/>
+</getter>
+<setter name='thing' dispID='0' attr='0'>
+<info name='' paramTypes='int ' returnType='void' paramNames=''/>
+</setter>
+<method name='toString' dispID='0' attr='2'>
+<info name='' paramTypes='' returnType='String' paramNames=''/>
+</method>
+<cinit>
+<info name='' paramTypes='' paramNames=''/>
+</cinit>
+<const name='NAMES' type='Array'>
+</const>
+<var name='shapes:Shapes:count' type='uint'>
+<value>4.294967295E9</value>
+</var>
+<metadata/>
+</class>
+</abc>

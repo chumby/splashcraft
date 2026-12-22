@@ -1,0 +1,129 @@
+[package]
+name = "splashcraft"
+description = "SplashCraft: an authoring tool for SWF animations."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "splashcraft"
+path = "src/main.rs"
+
+[dependencies]
+web-time.workspace = true
+pulldown-cmark = { version = "0.13", default-features = false }
+# Script files in the system code page (Preferences ▸ ActionScript ▸ Default Encoding).
+encoding_rs = "0.8"
+ide-command.workspace = true
+ide-geom.workspace = true
+ide-svg.workspace = true
+ide-jsfl.workspace = true
+ide-model.workspace = true
+ide-publish.workspace = true
+as2c.workspace = true
+ide-flabin.workspace = true
+ide-player.workspace = true
+ide-lsp.workspace = true
+ide-asm.workspace = true
+swf.workspace = true
+ide-render.workspace = true
+ide-tween.workspace = true
+ide-xfl.workspace = true
+egui.workspace = true
+# links: what opens a web page in the browser.
+eframe = { workspace = true, features = ["default_fonts", "wgpu", "accesskit", "links"] }
+log.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+egui_dock = { version = "0.21.1", features = ["serde"] }
+png = "0.17"
+ttf-parser.workspace = true
+spellbook = "0.4"
+# Local time for Sound Properties' import date (already in the tree through Ruffle).
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+ide-mcp.workspace = true
+# The window title on Wayland desktops without server-side decorations (GNOME): winit's
+# Adwaita-style title bar, drawn with ab_glyph (pure Rust). Without it the frame has no title.
+winit = { version = "0.30", default-features = false, features = ["wayland-csd-adwaita"] }
+env_logger = { version = "0.11", default-features = false, features = ["auto-color", "humantime"] }
+# The Clipboard preference's bitmap for other programs (the same arboard egui-winit uses).
+arboard = { version = "3.6", default-features = false, features = ["image-data"] }
+
+# Caps Lock's state (winit reports no Caps Lock key on macOS) and the files the Finder opens
+# (`opened.rs`); already in the tree through arboard.
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = { version = "0.6", default-features = false, features = ["std"] }
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSApplication", "NSEvent", "NSMenu", "NSMenuItem", "NSResponder"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSArray", "NSString", "NSURL"] }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = "0.2"
+js-sys = "0.3"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = ["Window", "Document", "HtmlCanvasElement", "Element", "Node", "Storage", "BeforeUnloadEvent", "Event", "EventTarget", "KeyboardEvent"] }
+
+[lints]
+workspace = true
+
+# Linux packages: packaging/linux/build-packages.sh (cargo-deb, cargo-generate-rpm) from the
+# binaries packaging/linux/build-binaries.sh makes. The binary needs glibc 2.31 and libasound;
+# everything else (Vulkan/GL, X11/Wayland) is opened at run time when present.
+[package.metadata.deb]
+name = "splashcraft"
+maintainer = "Blue Octy LLC"
+copyright = "2026 Blue Octy LLC"
+extended-description = """\
+SplashCraft is an authoring tool for SWF animations that reads and writes FLA documents \
+(XFL and binary): drawing, symbols, timelines and tweens, ActionScript 2.0 and 3.0, and \
+publishing to SWF and HTML. `splashcraft mcp` is its Model Context Protocol server."""
+section = "graphics"
+priority = "optional"
+depends = "libc6 (>= 2.31), libasound2t64 | libasound2 (>= 1.0.16)"
+# ALSA's default device through the sound server: without one of these (Raspberry Pi OS has
+# neither) it is the sound card itself, which the server holds, and movies play silent.
+recommends = "libvulkan1 | libegl1, pipewire-alsa | libasound2-plugins"
+assets = [
+  ["target/release/splashcraft", "usr/bin/", "755"],
+  ["../../packaging/linux/splashcraft.desktop", "usr/share/applications/", "644"],
+  ["../../packaging/linux/splashcraft-mime.xml", "usr/share/mime/packages/splashcraft.xml", "644"],
+  ["../../packaging/linux/icons/hicolor/16x16/apps/splashcraft.png", "usr/share/icons/hicolor/16x16/apps/", "644"],
+  ["../../packaging/linux/icons/hicolor/24x24/apps/splashcraft.png", "usr/share/icons/hicolor/24x24/apps/", "644"],
+  ["../../packaging/linux/icons/hicolor/32x32/apps/splashcraft.png", "usr/share/icons/hicolor/32x32/apps/", "644"],
+  ["../../packaging/linux/icons/hicolor/48x48/apps/splashcraft.png", "usr/share/icons/hicolor/48x48/apps/", "644"],
+  ["../../packaging/linux/icons/hicolor/64x64/apps/splashcraft.png", "usr/share/icons/hicolor/64x64/apps/", "644"],
+  ["../../packaging/linux/icons/hicolor/128x128/apps/splashcraft.png", "usr/share/icons/hicolor/128x128/apps/", "644"],
+  ["../../packaging/linux/icons/hicolor/256x256/apps/splashcraft.png", "usr/share/icons/hicolor/256x256/apps/", "644"],
+  ["../../packaging/linux/icons/hicolor/512x512/apps/splashcraft.png", "usr/share/icons/hicolor/512x512/apps/", "644"],
+]
+
+[package.metadata.generate-rpm]
+name = "splashcraft"
+summary = "Authoring tool for SWF animations"
+vendor = "Blue Octy LLC"
+packager = "Blue Octy LLC"
+auto-req = "no"
+assets = [
+  { source = "target/release/splashcraft", dest = "/usr/bin/splashcraft", mode = "755" },
+  { source = "../../packaging/linux/splashcraft.desktop", dest = "/usr/share/applications/splashcraft.desktop", mode = "644" },
+  { source = "../../packaging/linux/splashcraft-mime.xml", dest = "/usr/share/mime/packages/splashcraft.xml", mode = "644" },
+  { source = "../../packaging/linux/icons/hicolor/*/apps/splashcraft.png", dest = "/usr/share/icons/hicolor/", mode = "644" },
+]
+
+[package.metadata.generate-rpm.requires]
+glibc = ">= 2.31"
+"libasound.so.2()(64bit)" = "*"
+
+# As the .deb's: ALSA's default device through the sound server.
+[package.metadata.generate-rpm.recommends]
+pipewire-alsa = "*"
+
+[dev-dependencies]
+miniz_oxide.workspace = true
+pollster = "1"

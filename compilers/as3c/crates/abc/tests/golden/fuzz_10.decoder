@@ -1,0 +1,65 @@
+version 16 46
+uint 1 1034457690
+uint 2 -934334899
+uint 3 1020699787
+double 1 3.8537367877939576E-175
+decimals 0
+string 1 \ufffdA\ufffd\ufffd
+ns 1 26 \ufffdA\ufffd\ufffd
+nsset 1 [\ufffdA\ufffd\ufffd]
+nsset 2 [\ufffdA\ufffd\ufffd]
+nsset 3 [\ufffdA\ufffd\ufffd]
+mn 1 13 Q(\ufffdA\ufffd\ufffd,null)
+mn 2 13 Q(\ufffdA\ufffd\ufffd,\ufffdA\ufffd\ufffd)
+mn 3 7 Q(\ufffdA\ufffd\ufffd,\ufffdA\ufffd\ufffd)
+mn 4 7 Q(\ufffdA\ufffd\ufffd,\ufffdA\ufffd\ufffd)
+mn 5 16 S(\ufffdA\ufffd\ufffd)
+mn 6 27 X
+mn 7 9 M(\ufffdA\ufffd\ufffd,[\ufffdA\ufffd\ufffd])
+mn 8 7 Q(\ufffdA\ufffd\ufffd,\ufffdA\ufffd\ufffd)
+mn 9 7 Q(\ufffdA\ufffd\ufffd,\ufffdA\ufffd\ufffd)
+mn 10 16 S(\ufffdA\ufffd\ufffd)
+method 0
+methodInfo(4,[5],1,250,[9,1],[0,26],[0])
+method 1
+methodInfo(6,[6],1,41,[1,1],[21,27],null)
+method 2
+methodInfo(4,[0],1,66,null,null,null)
+method 3
+methodInfo(7,[6],1,27,[7],[21],null)
+method 4
+methodInfo(2,[7,8],1,197,null,null,[1,1])
+method 5
+methodInfo(9,[5],1,159,null,null,[1])
+metadata 0
+metadataInfo(0,1,[2,1],[1,1])
+metadata 1
+metadataInfo(1,1,[1,1],[1,1])
+metadata 2
+metadataInfo(2,1,null,null)
+class 0
+startInstance(3,6,false,true,true,[8],3,1)
+traitCount(1)
+methodTrait(3,11,5,5,null)
+endInstance()
+startClass(3,5)
+traitCount(0)
+endClass()
+class 1
+startInstance(0,6,false,false,false,[],4,0)
+traitCount(3)
+functionTrait(53,1,5,7,null)
+slotTrait(32,5,4,7,0,0,null)
+methodTrait(162,1,7,4,null)
+endInstance()
+startClass(0,3)
+traitCount(0)
+endClass()
+script 0
+startScript(4)
+traitCount(4)
+methodTrait(147,9,1,5,null)
+methodTrait(211,4,8,3,null)
+slotTrait(166,7,1,8,0,0,null)
+functionTrait(101,5,0,2,[0,2])
+endScript()

@@ -1,0 +1,10 @@
+E	fuzz_s82.as	4	18	1133	The native attribute can only be used with function definitions.
+E	fuzz_s82.as	4	18	1165	Interface attribute native is invalid.
+E	fuzz_s82.as	4	28	1045	Interface IEventDispatcher was not found.
+E	fuzz_s82.as	4	46	1045	Interface K was not found.
+E	fuzz_s82.as	4	50	1003	Access specifiers are not allowed with namespace attributes.
+E	fuzz_s82.as	4	73	1157	Interface members cannot be declared public, private, protected, or internal.
+E	fuzz_s82.as	4	73	1169	Namespace attributes are not permitted on interface methods.
+E	fuzz_s82.as	4	147	1139	Variable declarations are not permitted in interfaces.
+E	fuzz_s82.as	4	147	1132	The attribute final can only be used on a method defined in a class.
+E	fuzz_s82.as	7	36	1045	Interface IEventDispatcher was not found.

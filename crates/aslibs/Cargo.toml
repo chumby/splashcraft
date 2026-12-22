@@ -1,0 +1,15 @@
+[package]
+name = "aslibs"
+description = "SplashCraft's own ActionScript 3 library SWCs (textLayout.swc, flex.swc) built from Apache-licensed sources. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+as3c.workspace = true
+as3c-abc.workspace = true
+playerglobal.workspace = true
+
+[lints]
+workspace = true

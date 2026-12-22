@@ -1,0 +1,11 @@
+interface I0 { function im():void; }
+dynamic class C0 extends Error { protected static function mf0(x:*, y:int = 2):* { try {  } catch (x1) { for (var k2 in g2) { if (g1) { ; trace(((g1++) ? g2 : [delete g1.a, g1.b])); } else { g1; trace(new XML(new RegExp())); } } } catch (x1:Error) {  } } protected function mf1(x:*, y:int = 2):* { function fn58(a0:uint, ...rest) { function fn92(a0:Number):* { try { return; } catch (x3:Error) {  } finally { return a0[0]; } } do { function fn50(a0:*, a1:String):void { trace(g1.b); } } while (g2.length); } while (m1.a) { return g1; } do { try {  } finally {  } } while (g2); } public var m2:Boolean; public static var m3:Array; trace(null); }
+dynamic class C1 extends Error { public function C1() { super(); try { try { for (var k3 in (++g2)) { trace((function (p) { return p + g2; })); } } catch (x2:Error) { throw (g2.a = g1.toString()); for each (var e3 in (g2--)) { (function (p:int) { return p + g1; }); return; trace(g2.@x); } while ([(g2 & Number()), g2]) { return; } } finally { g2; } while ((g1 ? delete g1.a : [(function (p:Number) { return p + g1; }), g1.b])) { continue; } } catch (x1:Error) {  } catch (x1:Error) { g2 = new RegExp(g2.m()); } } }
+final class C2 extends Error { internal var m0:String; internal static function get p1():int { return 1; } internal static function set p1(v:int):void { } public function C2() { super(); function fn51(a0:String, a1:Number, a2:uint, a3 = 1) { return; for (var i2:int = 0; i2 < 3; i2++) { if ((--a3[0])) {  } else {  } } a1 = (g1 ? [g2, a2.m(127, g1)] : (--a3[0])); } with ((g1.a = g1)) {  } } }
+function f0(...r):* { return r.length; }
+var g1:* = {a: 1, b: [1, 2], m: function ():* { return 1; }}; var g2:Object = new Object();
+try { function fn97():int { do { for each (var e3 in g2) {  } try { ; g2; g1 = new XML(g1); } catch (x3:Error) { ; } catch (x3) { break; trace((--g1)); } finally { new C0(g2); } } while (+g2); } } catch (x0:*) { ; } catch (x0) { new Date(g1); var v0t7:* = ((g1[0] >> (function (p:Number) { return p + g1; })) >> ~~g1); }
+for (var i0:int = 0; i0 < 3; i0++) { ; while ((g1 as I0)) { var v8t2:uint = g2; function fn80(a0:Object, a1:uint):* { a1 = void g1; } continue; } for each (var e1 in (++g1)) {  } }
+;
+trace((function (p:uint) { return p + g1; }));
+do { while ([g2['k'], ([g1, g1] ? g2.toString() : delete g1.a)]) {  } } while (delete g2.a);

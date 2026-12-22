@@ -1,0 +1,16 @@
+[package]
+name = "ide-lsp"
+description = "SplashCraft's script services: ActionScript syntax checks, outlines, and a Language Server Protocol server over TCP."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+as2c.workspace = true
+as3c.workspace = true
+ide-asm.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

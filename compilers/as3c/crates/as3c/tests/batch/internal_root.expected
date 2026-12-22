@@ -1,0 +1,7 @@
+W /tmp/as3c-golden/internal_root/p/Helper.as:2:15: [1104] No constructor function was specified for class Helper.
+W /tmp/as3c-golden/internal_root/p/Root.as:5:19: [1114] The super() statement will be executed prior to entering this constructor.  Add a call to super() within the constructor if you want to explicitly control when it is executed.
+W /tmp/as3c-golden/internal_root/p/Root.as:5:19: [1114] The super() statement will be executed prior to entering this constructor.  Add a call to super() within the constructor if you want to explicitly control when it is executed.
+ABC p.Helper [] false false EAAuAAAAABEIcDpIZWxwZXIABFJvb3QBcAZPYmplY3QBbgNpbnQXX19nb190b19kZWZpbml0aW9uX2hlbHAEZmlsZSovdG1wL2FzM2MtZ29sZGVuL2ludGVybmFsX3Jvb3QvcC9IZWxwZXIuYXMDcG9zAjQ4BG1ha2UCNzUGSGVscGVyAjI2BgUBFwQWAhYEGAECAQQIBwIDBwMFBwMGBwMHBwINBwQPCQ8BBAAAAgAAAgIAAAACAAAAAgADCAIJCwoMCAIJCwoOCAIJCwoQAQYCCQUAAgIDQAAEAAEABUEAAQEBAAABAwEGRAAAAQIEAAEBAwQD0DBHAAABAQEEBQjQMF0BSgEASAAAAgEBBAUG0DDQSQBHAAADAgEBAxPQMF0HXQJmAjBdAmYCWAAdaAZHAAA=
+ABC p.Root [] false false -
+ABC p.Root [] false false -
+DONE false

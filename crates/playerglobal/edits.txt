@@ -1,0 +1,212 @@
+# SplashCraft's changes to Ruffle's AS3 globals (as3/), applied by the generator before it
+# compiles them. Each edit names a file (`@ path`, relative to as3/), then the old text between
+# `<<<` and `---` and its replacement between `---` and `>>>`. The old text must occur exactly
+# once, so an edit that no longer fits a newer Ruffle fails the build instead of being skipped.
+#
+# Version tags ([API("n")]) are not edited here: they come from api-tags.tsv.
+# Per-target text uses the generator's line directives: //#if FP9|Fl40, //#else, //#endif.
+
+# --- Script groups as in legacy 5.5's playerglobal (scripts.txt): the errors, QName and XML are
+# scripts of their own, not part of the Object script.
+@ Toplevel.as
+<<<
+include "Error.as"
+
+---
+>>>
+@ Toplevel.as
+<<<
+include "ArgumentError.as"
+include "DefinitionError.as"
+include "EvalError.as"
+include "TypeError.as"
+include "RangeError.as"
+include "ReferenceError.as"
+include "SecurityError.as"
+include "SyntaxError.as"
+include "UninitializedError.as"
+include "URIError.as"
+include "VerifyError.as"
+---
+>>>
+@ Toplevel.as
+<<<
+include "QName.as"
+include "XML.as"
+include "XMLList.as"
+---
+>>>
+# `trace` is in the flash.utils functions' script (flash/utils/describeType there), not the
+# Object script: code using it depends on that script (catalog `<dep id="trace" type="e" />`
+# in a published SWC).
+@ Toplevel.as
+<<<
+
+    public native function trace(...rest):void;
+---
+>>>
+@ flash/utils.as
+<<<
+    public native function unescapeMultiByte(s:String):String;
+}
+---
+    public native function unescapeMultiByte(s:String):String;
+}
+
+package {
+    public native function trace(...rest):void;
+}
+>>>
+@ globals.as
+<<<
+include "flash/errors/IOError.as" // IOError is a superclass of EOFError
+include "flash/errors/EOFError.as"
+---
+>>>
+@ globals.as
+<<<
+include "flash/errors/MemoryError.as"
+---
+>>>
+
+# --- Base classes: before SWF Player 10 (and in SWF Lite 4) the context menu classes
+# extend EventDispatcher; NativeMenu and NativeMenuItem came with 10.
+@ flash/ui/ContextMenu.as
+<<<
+    import flash.display.NativeMenu;
+
+    public final class ContextMenu extends NativeMenu {
+---
+    import flash.display.NativeMenu;
+    import flash.events.EventDispatcher;
+
+//#if FP9|Fl40
+    public final class ContextMenu extends EventDispatcher {
+//#else
+    public final class ContextMenu extends NativeMenu {
+//#endif
+>>>
+@ flash/ui/ContextMenuItem.as
+<<<
+    import flash.display.NativeMenuItem;
+
+    public final class ContextMenuItem extends NativeMenuItem {
+---
+    import flash.display.NativeMenuItem;
+    import flash.events.EventDispatcher;
+
+//#if FP9|Fl40
+    public final class ContextMenuItem extends EventDispatcher {
+//#else
+    public final class ContextMenuItem extends NativeMenuItem {
+//#endif
+>>>
+
+# --- Constructor parameters that later players added.
+@ flash/events/IMEEvent.as
+<<<
+        private var _imeClient:IIMEClient;
+
+        public function IMEEvent(
+            type:String,
+            bubbles:Boolean = false,
+            cancelable:Boolean = false,
+            text:String = "",
+            imeClient:IIMEClient = null
+        ) {
+            super(type, bubbles, cancelable, text);
+            this._imeClient = imeClient;
+        }
+---
+        private var _imeClient:Object;
+
+        public function IMEEvent(
+            type:String,
+            bubbles:Boolean = false,
+            cancelable:Boolean = false,
+//#if FP9
+            text:String = ""
+        ) {
+            super(type, bubbles, cancelable, text);
+        }
+//#else
+            text:String = "",
+            imeClient:IIMEClient = null
+        ) {
+            super(type, bubbles, cancelable, text);
+            this._imeClient = imeClient;
+        }
+//#endif
+>>>
+@ flash/net/NetStream.as
+<<<
+        public function NetStream(connection:NetConnection, peer:String = CONNECT_TO_FMS) {}
+---
+//#if FP9
+        public function NetStream(connection:NetConnection) {}
+//#else
+        public function NetStream(connection:NetConnection, peer:String = "connectToFMS") {}
+//#endif
+>>>
+
+# --- SWF Player 11 added the algorithm parameter (and CompressionAlgorithm).
+@ flash/utils/ByteArray.as
+<<<
+        public native function compress(algorithm:String = CompressionAlgorithm.ZLIB):void;
+---
+        public native function compress():void;
+>>>
+@ flash/utils/ByteArray.as
+<<<
+        public native function uncompress(algorithm:String = CompressionAlgorithm.ZLIB):void;
+---
+        public native function uncompress():void;
+>>>
+
+# --- Private fields typed with classes some targets leave out.
+@ flash/display/Stage.as
+<<<
+        private var _colorCorrection:String = ColorCorrection.DEFAULT;
+---
+        private var _colorCorrection:String = "default";
+>>>
+@ flash/display/Stage.as
+<<<
+        private var _nativeWindow:NativeWindow;
+---
+        private var _nativeWindow:Object;
+>>>
+@ flash/ui/ContextMenu.as
+<<<
+        private var _clipboardItems:ContextMenuClipboardItems = new ContextMenuClipboardItems();
+---
+        private var _clipboardItems:Object;
+>>>
+
+# --- Ruffle's internal interfaces (IDataInput2 extends IDataInput) are not legacy 5.5's API: a
+# library class can only name public types.
+@ flash/utils/ByteArray.as
+<<<
+    public class ByteArray implements IDataInput2, IDataOutput2 {
+---
+    public class ByteArray implements IDataInput, IDataOutput {
+>>>
+
+# --- A class Ruffle leaves untagged; its members and Context3D.createRectangleTexture are 11.8.
+@ flash/display3D/textures/RectangleTexture.as
+<<<
+    [Ruffle(Abstract)]
+    public final class RectangleTexture extends TextureBase {
+---
+    [API("690")]
+    [Ruffle(Abstract)]
+    public final class RectangleTexture extends TextureBase {
+>>>
+
+# --- Workers are 11.4 in the documentation, and WorkerDomain's members need Worker (682).
+@ flash/system/WorkerDomain.as
+<<<
+    [API("680")] // the docs say 682, that's wrong
+---
+    [API("682")]
+>>>

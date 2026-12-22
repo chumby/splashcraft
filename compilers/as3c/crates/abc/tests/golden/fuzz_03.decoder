@@ -1,0 +1,82 @@
+version 16 46
+int 1 984528365
+uint 1 -1158930481
+double 1 1.1419016496756198E-116
+decimals 0
+string 1 
+string 2 cab:$
+string 3 
+string 4 :zab
+string 5 \ufffd\ufffd\ufffd\ufffd\ufffd
+string 6 axb:b.
+string 7 .:b$
+ns 1 23 null
+ns 2 25 \ufffd\ufffd\ufffd\ufffd\ufffd
+ns 3 22 \ufffd\ufffd\ufffd\ufffd\ufffd
+ns 4 22 axb:b.
+ns 5 26 cab:$
+ns 6 26 
+nsset 1 []
+nsset 2 []
+nsset 3 [,cab:$]
+mn 1 7 Q(null,)
+mn 2 27 L[]
+mn 3 17 S(CONSTANT_RTQnameL)
+mn 4 17 S(CONSTANT_RTQnameL)
+mn 5 27 X
+mn 6 13 Q(cab:$,:zab)
+mn 7 27 L[,cab:$]
+mn 8 28 L[]
+mn 9 7 Q(axb:b.,cab:$)
+mn 10 18 S(CONSTANT_RTQnameLA)
+method 0
+methodInfo(9,[4],4,14,[1],[5],null)
+method 1
+methodInfo(1,null,6,162,null,null,null)
+method 2
+methodInfo(9,null,3,57,[0],[16],null)
+method 3
+methodInfo(5,[6],6,21,null,null,null)
+method 4
+methodInfo(0,[0,0,2],1,5,null,null,null)
+method 5
+methodInfo(9,[0,0],6,81,null,null,null)
+method 6
+methodInfo(5,[0],1,24,[3],[16],null)
+method 7
+methodInfo(0,[8,9],3,103,null,null,null)
+metadata 0
+metadataInfo(0,2,[0,8],[3,3])
+class 0
+startInstance(8,0,true,true,true,[6,9],0,1)
+traitCount(4)
+methodTrait(114,3,1,2,[0,0])
+methodTrait(226,3,6,6,null)
+classTrait(36,10,0,1,null)
+slotTrait(166,9,0,7,0,0,null)
+endInstance()
+startClass(8,1)
+traitCount(4)
+methodTrait(129,6,8,5,null)
+slotTrait(118,4,4,9,0,0,[0])
+slotTrait(6,6,4,7,1,25,null)
+methodTrait(194,8,3,2,null)
+endClass()
+class 1
+startInstance(5,7,false,true,false,[1],0,0)
+traitCount(0)
+endInstance()
+startClass(5,1)
+traitCount(4)
+methodTrait(129,8,5,1,null)
+slotTrait(0,4,0,6,1,18,null)
+methodTrait(193,8,5,3,[0])
+slotTrait(112,3,1,7,1,18,[0,0])
+endClass()
+script 0
+startScript(0)
+traitCount(3)
+methodTrait(195,4,8,0,[0,0])
+methodTrait(162,9,8,2,null)
+methodTrait(147,0,3,3,null)
+endScript()

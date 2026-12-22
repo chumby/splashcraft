@@ -1,0 +1,72 @@
+version 16 46
+uint 1 1484161659
+uint 2 292730529
+uint 3 -1804065726
+uint 4 1872702627
+decimals 0
+string 1 \u007f\u0000\ufffdA\ufffd
+string 2 .zy$yy
+string 3 _$y_
+nsset 1 [null,null,null]
+nsset 2 [null]
+mn 1 9 M(.zy$yy,[null])
+mn 2 16 S(\u007f\u0000\ufffdA\ufffd)
+method 0
+methodInfo(4,null,2,49,null,null,null)
+method 1
+methodInfo(0,[0],4,143,[1,3],[17,10],[2])
+method 2
+methodInfo(2,[1,1],3,242,null,null,[1,2])
+method 3
+methodInfo(2,[2,4,1],4,233,[2],[19],[3,1,0])
+method 4
+methodInfo(2,null,3,205,[1],[5],null)
+metadata 0
+metadataInfo(0,3,null,null)
+metadata 1
+metadataInfo(1,3,[1,1],[3,2])
+metadata 2
+metadataInfo(2,3,null,null)
+class 0
+startInstance(1,1,false,false,false,[2],2,0)
+traitCount(1)
+slotTrait(0,3,3,1,3,16,null)
+endInstance()
+startClass(1,3)
+traitCount(1)
+functionTrait(21,2,4,1,null)
+endClass()
+class 1
+startInstance(1,0,false,false,true,[],0,0)
+traitCount(4)
+slotTrait(160,2,0,1,1,16,null)
+slotTrait(48,1,2,2,1,14,null)
+methodTrait(193,1,8,2,[1])
+slotTrait(208,1,5,2,1,24,[1])
+endInstance()
+startClass(1,0)
+traitCount(3)
+slotTrait(102,2,2,3,3,18,[2])
+methodTrait(162,2,1,2,null)
+methodTrait(163,2,8,0,null)
+endClass()
+script 0
+startScript(1)
+traitCount(1)
+classTrait(52,1,0,1,null)
+endScript()
+body 0
+startMethodBody(2,3,7,2,7,0,5)
+startOpcodes(2)
+startExceptions(2)
+exception(3,0,0,1,0)
+exception(2,4,3,1,2)
+target(0)
+OP_nextname()
+OP_convert_s()
+target(2)
+OP_multiply()
+target(3)
+OP_subtract()
+target(4)
+X macromedia.abc.DecoderException

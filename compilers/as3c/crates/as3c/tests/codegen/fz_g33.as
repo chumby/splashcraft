@@ -1,0 +1,6 @@
+interface I0 { function im():void; }
+class C0 extends Error { protected static function get p0():int { return 0; } protected static function set p0(v:int):void { } private function get p1():int { return 1; } private function set p1(v:int):void { } public function C0() { super();  } trace(undefined); }
+dynamic class C1 extends Array { private function mf0(x:*, y:int = 2):* {  } internal function get p1():int { return 1; } internal function set p1(v:int):void { } public function C1() {  } trace(40000); }
+function f0(...r):* { return r.length; }
+var g1:* = {a: 1, b: [1, 2], m: function ():* { return 1; }}; var g2:Object = new Object();
+for (var k0 in [4294967295, g1[0]]) { switch ("q\n") { case true: trace(g2.length); default: lab2: { with (([g2[0], []] as String)) { break; g1 = /x/; g1 = g2.toString(); } break lab2; } } try { switch (((delete g2.a ? String() : [128, g2]) == g1)) {  default: switch ((function (p) { return p + g2; })) { case g1: ; } } var v1t10:Function = g1; } catch (x1) { while (g1) { while ((int(!({a: 1, b: 'x'})) ? (g2--) : -(g2 as Object))) { var v8t9:XML = g1; } continue; function fn47(a0:uint, a1:Array, ...rest):int { return; trace(0x10); } } g2 = new XML(); function fn30(a0 = 'd'):* { switch (undefined) { case null: break; case null: break; default: ; } } } catch (x1:Error) {  } finally { delete g1.a; } }

@@ -1,0 +1,100 @@
+version 16 46
+int 1 1726249255
+int 2 -1563486305
+int 3 -1336128935
+int 4 1184533024
+uint 1 -1696538183
+decimals 0
+string 1 z
+string 2 
+string 3 \ufffd\ufffd:.
+ns 1 5 X
+ns 2 25 \ufffd\ufffd:.
+ns 3 22 \ufffd\ufffd:.
+ns 4 8 
+ns 5 8 
+nsset 1 [\ufffd\ufffd:.,\ufffd\ufffd:.]
+nsset 2 []
+nsset 3 [,\ufffd\ufffd:.,\ufffd\ufffd:.]
+nsset 4 []
+mn 1 18 S(CONSTANT_RTQnameLA)
+mn 2 9 X
+mn 3 7 Q(\ufffd\ufffd:.,\ufffd\ufffd:.)
+mn 4 7 Q(,\ufffd\ufffd:.)
+mn 5 9 M(,null)
+mn 6 29 Q(\ufffd\ufffd:.,\ufffd\ufffd:..<null>)
+mn 7 7 Q(\ufffd\ufffd:.,)
+mn 8 7 Q(,\ufffd\ufffd:.)
+mn 9 27 X
+mn 10 16 S(z)
+method 0
+methodInfo(4,[5,10,8],2,96,null,null,null)
+method 1
+methodInfo(0,[0,0,10],1,151,null,null,[3,4,0])
+method 2
+methodInfo(3,null,0,144,null,null,null)
+method 3
+methodInfo(0,[3,0],0,231,null,null,[0,3])
+method 4
+methodInfo(6,[5],1,169,null,null,[4])
+method 5
+methodInfo(9,[1],3,89,[4],[18],null)
+method 6
+methodInfo(10,null,1,182,null,null,null)
+method 7
+methodInfo(3,[0,1],0,45,[0,2],[7,21],null)
+metadata 0
+metadataInfo(0,2,null,null)
+metadata 1
+metadataInfo(1,2,null,null)
+metadata 2
+metadataInfo(2,2,null,null)
+script 0
+startScript(2)
+traitCount(2)
+slotTrait(102,5,2,7,3,15,[2])
+slotTrait(118,9,4,9,0,0,null)
+endScript()
+script 1
+startScript(4)
+traitCount(1)
+methodTrait(81,6,1,2,[1,2])
+endScript()
+body 0
+startMethodBody(2,0,2,4,3,0,23)
+startOpcodes(2)
+startExceptions(2)
+exception(4,3,5,10,0)
+exception(17,21,8,4,10)
+OP_getlocal2()
+OP_convert_m_p(16)
+target(3)
+OP_in()
+target(4)
+OP_decrement_i()
+target(5)
+OP_modulo_p(8)
+OP_setlocal1()
+target(8)
+OP_getsuper(10245)
+OP_pushnan()
+OP_coerce(8)
+OP_ifstrictne(33,18)
+OP_setlocal0()
+OP_getscopeobject(189)
+target(21)
+OP_newcatch(10)
+endOpcodes()
+endExceptions()
+traitCount(4)
+functionTrait(21,4,2,6,null)
+slotTrait(144,8,2,4,0,0,null)
+slotTrait(112,4,3,5,2,9,null)
+slotTrait(176,7,4,1,3,25,null)
+endMethodBody()
+body 1
+startMethodBody(7,5,6,7,1,0,25)
+startOpcodes(7)
+startExceptions(1)
+exception(11,4,13,11,6)
+X macromedia.abc.DecoderException

@@ -1,0 +1,6399 @@
+@@ tr_fliph_group pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22190-00008d02" lastModified="1794253200"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_group pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22190-00008d02" lastModified="1794253200">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_fliph_group post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22190-00008d02" lastModified="1794253200"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="-1" tx="500"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="-1" tx="300" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_group post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22190-00008d02" lastModified="1794253200">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_fliph_inst pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22186-00008b70" lastModified="1794253190"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_inst pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22186-00008b70" lastModified="1794253190">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_fliph_inst post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22186-00008b70" lastModified="1794253190"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="-1" tx="120"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_inst post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22186-00008b70" lastModified="1794253190">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_fliph_multi pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2219b-00008e90" lastModified="1794253211"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_multi pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2219b-00008e90" lastModified="1794253211">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_fliph_multi post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2219b-00008e90" lastModified="1794253211"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="-1" tx="430"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="-1" tx="430"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="-1" tx="430"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="-1" tx="230" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_multi post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2219b-00008e90" lastModified="1794253211">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_fliph_obj pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2217b-000089de" lastModified="1794253179"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_obj pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2217b-000089de" lastModified="1794253179">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_fliph_obj post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2217b-000089de" lastModified="1794253179"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="-1" tx="770"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_obj post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2217b-000089de" lastModified="1794253179">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_fliph_raw pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle0="1" fillStyle1="1" strokeStyle="1" edges="!1214.5 1400S7[1200 #547.EC 1200 1300!1200 1300[1200 1093 1434 946!1434 946[1669 800 2000 800!2000 800[#7DC.AD 800 2025 800!2025 800[#831.A7 #321.65 2165.5 809.5!2165.5 809.5[#886.DE #32B.E4 2200 814.5"/>
+<Edge fillStyle0="1" strokeStyle="1" edges="!2200 814.5S5|2200 400!2200 400|200 400!200 400|200 1400!200 1400|1214.5 1400"/>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 814.5S6[#965.24 #34E.42 2565 946!2565 946[2800 1093 2800 1300!2800 1300[2800 1507 2565 1653!2565 1653[2331 1800 2000 1800!2000 1800[1669 1800 1434 1653!1434 1653[#597.62 #673.5E 1429 1649.5!1429 1649.5[#593.AA #670.A8 1426.5 1648
+!1426.5 1648[#58B.6C #66B.7D 1412.5 1639!1412.5 1639[#582.EA #665.F1 1409.5 1637!1409.5 1637[#4E7.76 #5FD.2 1214.5 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_fliph_raw post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="-1" tx="150"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 814.5S6[#965.24 #34E.42 2565 946!2565 946[2800 1093 2800 1300!2800 1300[2800 1507 2565 1653!2565 1653[2331 1800 2000 1800!2000 1800[1669 1800 1434 1653!1434 1653[#597.62 #673.5E 1429 1649.5!1429 1649.5[#593.AA #670.A8 1426.5 1648
+!1426.5 1648[#58B.6C #66B.7D 1412.5 1639!1412.5 1639[#582.EA #665.F1 1409.5 1637!1409.5 1637[#4E7.76 #5FD.2 1214.5 1400!1214.5 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 814.5"/>
+<Edge fillStyle0="1" fillStyle1="1" strokeStyle="1" edges="
+!1214.5 1400S7[1200 #547.EC 1200 1300!1200 1300[1200 1093 1434 946!1434 946[1669 800 2000 800!2000 800[#7DC.AD 800 2025 800!2025 800[#831.A7 #321.65 2165.5 809.5!2165.5 809.5[#886.DE #32B.E4 2200 814.5"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_flipv_group pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22192-00008d45" lastModified="1794253202"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_flipv_group pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22192-00008d45" lastModified="1794253202">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_flipv_group post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22192-00008d45" lastModified="1794253202"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix d="-1" ty="260"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix d="-1" tx="200" ty="160"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_flipv_group post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22192-00008d45" lastModified="1794253202">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_flipv_inst pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22188-00008bb3" lastModified="1794253192"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_flipv_inst pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22188-00008bb3" lastModified="1794253192">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_flipv_inst post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22188-00008bb3" lastModified="1794253192"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix d="-1" ty="90"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_flipv_inst post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22188-00008bb3" lastModified="1794253192">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_flipv_obj pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2217d-00008a21" lastModified="1794253181"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_flipv_obj pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2217d-00008a21" lastModified="1794253181">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_flipv_obj post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2217d-00008a21" lastModified="1794253181"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix d="-1" ty="460"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_flipv_obj post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2217d-00008a21" lastModified="1794253181">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_reset_group pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221aa-000090df" lastModified="1794253226"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="1.7320556640625" b="0.5" c="-1" d="0.86602783203125" tx="-53" ty="-107.6"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="1.7320556640625" b="0.5" c="-1" d="0.86602783203125" tx="193.4" ty="79"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_reset_group pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221aa-000090df" lastModified="1794253226">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_reset_group post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221aa-000090df" lastModified="1794253226"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix tx="0.05" ty="-0.05"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="0.999984741210938" b="3.0517578125e-05" d="0.999969482421875" tx="200.05" ty="99.95"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30.05"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_reset_group post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221aa-000090df" lastModified="1794253226">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_reset_inst pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221a7-00009059" lastModified="1794253223"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.7320556640625" b="0.5" c="-1" d="0.86602783203125" tx="1.1" ty="-23.95"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_reset_inst pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221a7-00009059" lastModified="1794253223">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_reset_inst post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221a7-00009059" lastModified="1794253223"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="0.05" ty="0.05"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_reset_inst post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221a7-00009059" lastModified="1794253223">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_reset_multi pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221ac-00009122" lastModified="1794253228"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="98.8" ty="-88.75"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="98.8" ty="-88.75"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="98.8" ty="-88.75"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="0.86602783203125" b="0.5" c="-0.5" d="0.86602783203125" tx="222" ty="97.85"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_reset_multi pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221ac-00009122" lastModified="1794253228">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_reset_multi post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221ac-00009122" lastModified="1794253228"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix tx="-67.75" ty="72.95"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="68.3" ty="-64.8"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix tx="0.35" ty="18.85"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="0.999984741210938" b="1.52587890625e-05" d="0.999984741210938" tx="200.3" ty="118.85"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_reset_multi post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221ac-00009122" lastModified="1794253228">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_reset_obj pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221a8-0000909c" lastModified="1794253224"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="1.7320556640625" b="0.5" c="-1" d="0.86602783203125" tx="-51.8" ty="-161.7"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_reset_obj pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221a8-0000909c" lastModified="1794253224">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_reset_obj post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221a8-0000909c" lastModified="1794253224"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix tx="0.05" ty="-0.05"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_reset_obj post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221a8-0000909c" lastModified="1794253224">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_group pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22196-00008dcb" lastModified="1794253206"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_group pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22196-00008dcb" lastModified="1794253206">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_group post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22196-00008dcb" lastModified="1794253206"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="111.15" ty="-115.2"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="224.45" ty="77.6"/>
+</matrix>
+<transformationPoint>
+<Point x="49.95" y="30.05"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_group post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22196-00008dcb" lastModified="1794253206">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_inst pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2218b-00008c39" lastModified="1794253195"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_inst pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2218b-00008c39" lastModified="1794253195">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_inst post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2218b-00008c39" lastModified="1794253195"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="34.2" ty="-25.45"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_inst post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2218b-00008c39" lastModified="1794253195">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_multi pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221a2-00008f94" lastModified="1794253218"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_multi pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221a2-00008f94" lastModified="1794253218">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_multi post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221a2-00008f94" lastModified="1794253218"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="110.95" ty="-94.5"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="110.95" ty="-94.5"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="110.95" ty="-94.5"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="224.25" ty="98.3"/>
+</matrix>
+<transformationPoint>
+<Point x="49.95" y="30.05"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_multi post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221a2-00008f94" lastModified="1794253218">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_obj pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22181-00008aa7" lastModified="1794253185"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_obj pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22181-00008aa7" lastModified="1794253185">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_obj post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22181-00008aa7" lastModified="1794253185"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="187.35" ty="-172.6"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_obj post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22181-00008aa7" lastModified="1794253185">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot33_raw pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle0="1" fillStyle1="1" strokeStyle="1" edges="!1214.5 1400S7[1200 #547.EC 1200 1300!1200 1300[1200 1093 1434 946!1434 946[1669 800 2000 800!2000 800[#7DC.AD 800 2025 800!2025 800[#831.A7 #321.65 2165.5 809.5!2165.5 809.5[#886.DE #32B.E4 2200 814.5"/>
+<Edge fillStyle0="1" strokeStyle="1" edges="!2200 814.5S5|2200 400!2200 400|200 400!200 400|200 1400!200 1400|1214.5 1400"/>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 814.5S6[#965.24 #34E.42 2565 946!2565 946[2800 1093 2800 1300!2800 1300[2800 1507 2565 1653!2565 1653[2331 1800 2000 1800!2000 1800[1669 1800 1434 1653!1434 1653[#597.62 #673.5E 1429 1649.5!1429 1649.5[#593.AA #670.A8 1426.5 1648
+!1426.5 1648[#58B.6C #66B.7D 1412.5 1639!1412.5 1639[#582.EA #665.F1 1409.5 1637!1409.5 1637[#4E7.76 #5FD.2 1214.5 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot33_raw post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="0.838668823242188" b="0.544631958007812" c="-0.544631958007812" d="0.838668823242188" tx="42.05" ty="-32"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 814.5S6[#965.24 #34E.42 2565 946!2565 946[2800 1093 2800 1300!2800 1300[2800 1507 2565 1653!2565 1653[2331 1800 2000 1800!2000 1800[1669 1800 1434 1653!1434 1653[#597.62 #673.5E 1429 1649.5!1429 1649.5[#593.AA #670.A8 1426.5 1648
+!1426.5 1648[#58B.6C #66B.7D 1412.5 1639!1412.5 1639[#582.EA #665.F1 1409.5 1637!1409.5 1637[#4E7.76 #5FD.2 1214.5 1400!1214.5 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 814.5"/>
+<Edge fillStyle0="1" fillStyle1="1" strokeStyle="1" edges="
+!1214.5 1400S7[1200 #547.EC 1200 1300!1200 1300[1200 1093 1434 946!1434 946[1669 800 2000 800!2000 800[#7DC.AD 800 2025 800!2025 800[#831.A7 #321.65 2165.5 809.5!2165.5 809.5[#886.DE #32B.E4 2200 814.5"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_group pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2218d-00008c7c" lastModified="1794253197"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_group pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2218d-00008c7c" lastModified="1794253197">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90_group post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2218d-00008c7c" lastModified="1794253197"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="380" ty="-120"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="280" ty="80"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_group post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2218d-00008c7c" lastModified="1794253197">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90_inst pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22182-00008aea" lastModified="1794253186"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_inst pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22182-00008aea" lastModified="1794253186">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90_inst post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22182-00008aea" lastModified="1794253186"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="105" ty="-15"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_inst post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22182-00008aea" lastModified="1794253186">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90_multi pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22197-00008e0e" lastModified="1794253207"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_multi pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22197-00008e0e" lastModified="1794253207">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90_multi post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22197-00008e0e" lastModified="1794253207"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="355" ty="-75"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="355" ty="-75"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="355" ty="-75"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="255" ty="125"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_multi post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22197-00008e0e" lastModified="1794253207">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90_obj pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22176-00008957" lastModified="1794253174"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_obj pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22176-00008957" lastModified="1794253174">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90_obj post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22176-00008957" lastModified="1794253174"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="615" ty="-155"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_obj post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22176-00008957" lastModified="1794253174">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90_raw pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle0="1" fillStyle1="1" strokeStyle="1" edges="!1214.5 1400S7[1200 #547.EC 1200 1300!1200 1300[1200 1093 1434 946!1434 946[1669 800 2000 800!2000 800[#7DC.AD 800 2025 800!2025 800[#831.A7 #321.65 2165.5 809.5!2165.5 809.5[#886.DE #32B.E4 2200 814.5"/>
+<Edge fillStyle0="1" strokeStyle="1" edges="!2200 814.5S5|2200 400!2200 400|200 400!200 400|200 1400!200 1400|1214.5 1400"/>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 814.5S6[#965.24 #34E.42 2565 946!2565 946[2800 1093 2800 1300!2800 1300[2800 1507 2565 1653!2565 1653[2331 1800 2000 1800!2000 1800[1669 1800 1434 1653!1434 1653[#597.62 #673.5E 1429 1649.5!1429 1649.5[#593.AA #670.A8 1426.5 1648
+!1426.5 1648[#58B.6C #66B.7D 1412.5 1639!1412.5 1639[#582.EA #665.F1 1409.5 1637!1409.5 1637[#4E7.76 #5FD.2 1214.5 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90_raw post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0" tx="130" ty="-20"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 814.5S6[#965.24 #34E.42 2565 946!2565 946[2800 1093 2800 1300!2800 1300[2800 1507 2565 1653!2565 1653[2331 1800 2000 1800!2000 1800[1669 1800 1434 1653!1434 1653[#597.62 #673.5E 1429 1649.5!1429 1649.5[#593.AA #670.A8 1426.5 1648
+!1426.5 1648[#58B.6C #66B.7D 1412.5 1639!1412.5 1639[#582.EA #665.F1 1409.5 1637!1409.5 1637[#4E7.76 #5FD.2 1214.5 1400!1214.5 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 814.5"/>
+<Edge fillStyle0="1" fillStyle1="1" strokeStyle="1" edges="
+!1214.5 1400S7[1200 #547.EC 1200 1300!1200 1300[1200 1093 1434 946!1434 946[1669 800 2000 800!2000 800[#7DC.AD 800 2025 800!2025 800[#831.A7 #321.65 2165.5 809.5!2165.5 809.5[#886.DE #32B.E4 2200 814.5"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90ccw_group pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2218f-00008cbf" lastModified="1794253199"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90ccw_group pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2218f-00008cbf" lastModified="1794253199">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90ccw_group post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2218f-00008cbf" lastModified="1794253199"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="0" b="-1" c="1" d="0" tx="120" ty="380"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="0" b="-1" c="1" d="0" tx="220" ty="180"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90ccw_group post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2218f-00008cbf" lastModified="1794253199">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90ccw_inst pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22184-00008b2d" lastModified="1794253188"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90ccw_inst pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22184-00008b2d" lastModified="1794253188">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90ccw_inst post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22184-00008b2d" lastModified="1794253188"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="0" b="-1" c="1" d="0" tx="15" ty="105"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90ccw_inst post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22184-00008b2d" lastModified="1794253188">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90ccw_obj pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22179-0000899b" lastModified="1794253177"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90ccw_obj pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22179-0000899b" lastModified="1794253177">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_rot90ccw_obj post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22179-0000899b" lastModified="1794253177"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="0" b="-1" c="1" d="0" tx="155" ty="615"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_rot90ccw_obj post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22179-0000899b" lastModified="1794253177">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_group pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22194-00008d88" lastModified="1794253204"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_group pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22194-00008d88" lastModified="1794253204">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_group post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af22194-00008d88" lastModified="1794253204"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="-125" ty="65"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="175" ty="115"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_group post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af22194-00008d88" lastModified="1794253204">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_inst pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2218a-00008bf6" lastModified="1794253194"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_inst pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2218a-00008bf6" lastModified="1794253194">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_inst post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2218a-00008bf6" lastModified="1794253194"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="-30" ty="22.5"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_inst post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2218a-00008bf6" lastModified="1794253194">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_multi pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2219e-00008f12" lastModified="1794253214"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_multi pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2219e-00008f12" lastModified="1794253214">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_multi post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2219e-00008f12" lastModified="1794253214"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="-107.5" ty="70"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="-107.5" ty="70"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup selected="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="-107.5" ty="70"/>
+</matrix>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="192.5" ty="120"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_multi post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2219e-00008f12" lastModified="1794253214">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_obj pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2217f-00008a64" lastModified="1794253183"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_obj pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2217f-00008a64" lastModified="1794253183">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_obj post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af2217f-00008a64" lastModified="1794253183"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="-192.5" ty="115"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200S6|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape isDrawingObject="true">
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_obj post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af2217f-00008a64" lastModified="1794253183">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_scale_raw pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle0="1" fillStyle1="1" strokeStyle="1" edges="!1214.5 1400S7[1200 #547.EC 1200 1300!1200 1300[1200 1093 1434 946!1434 946[1669 800 2000 800!2000 800[#7DC.AD 800 2025 800!2025 800[#831.A7 #321.65 2165.5 809.5!2165.5 809.5[#886.DE #32B.E4 2200 814.5"/>
+<Edge fillStyle0="1" strokeStyle="1" edges="!2200 814.5S5|2200 400!2200 400|200 400!200 400|200 1400!200 1400|1214.5 1400"/>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 814.5S6[#965.24 #34E.42 2565 946!2565 946[2800 1093 2800 1300!2800 1300[2800 1507 2565 1653!2565 1653[2331 1800 2000 1800!2000 1800[1669 1800 1434 1653!1434 1653[#597.62 #673.5E 1429 1649.5!1429 1649.5[#593.AA #670.A8 1426.5 1648
+!1426.5 1648[#58B.6C #66B.7D 1412.5 1639!1412.5 1639[#582.EA #665.F1 1409.5 1637!1409.5 1637[#4E7.76 #5FD.2 1214.5 1400"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_scale_raw post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isFloating="true">
+<matrix>
+<Matrix a="1.5" d="0.5" tx="-37.5" ty="27.5"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="4" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 814.5S6[#965.24 #34E.42 2565 946!2565 946[2800 1093 2800 1300!2800 1300[2800 1507 2565 1653!2565 1653[2331 1800 2000 1800!2000 1800[1669 1800 1434 1653!1434 1653[#597.62 #673.5E 1429 1649.5!1429 1649.5[#593.AA #670.A8 1426.5 1648
+!1426.5 1648[#58B.6C #66B.7D 1412.5 1639!1412.5 1639[#582.EA #665.F1 1409.5 1637!1409.5 1637[#4E7.76 #5FD.2 1214.5 1400!1214.5 1400|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 814.5"/>
+<Edge fillStyle0="1" fillStyle1="1" strokeStyle="1" edges="
+!1214.5 1400S7[1200 #547.EC 1200 1300!1200 1300[1200 1093 1434 946!1434 946[1669 800 2000 800!2000 800[#7DC.AD 800 2025 800!2025 800[#831.A7 #321.65 2165.5 809.5!2165.5 809.5[#886.DE #32B.E4 2200 814.5"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_tp_inst pre DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221a5-00009016" lastModified="1794253221"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<transformationPoint>
+<Point/>
+</transformationPoint>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_tp_inst pre LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221a5-00009016" lastModified="1794253221">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>
+@@ tr_tp_inst post DOMDocument.xml
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" currentTimeline="1" xflVersion="2.1" creatorInfo="Adobe Flash Professional CS5.5" platform="Macintosh" versionInfo="Saved by Adobe Flash Macintosh 11.5 build 325" majorVersion="11" minorVersion="5" buildNumber="325" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false">
+<symbols>
+<Include href="Sym.xml" loadImmediate="false" itemID="6af221a5-00009016" lastModified="1794253221"/>
+</symbols>
+<timelines>
+<DOMTimeline name="Scene 1">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#00FF00"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!8400 5200|7000 5200!7000 5200|7000 4000!7000 4000|8400 4000!8400 4000|8400 5200"/>
+</edges>
+</DOMShape>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix a="0" b="1" c="-1" d="0"/>
+</matrix>
+<transformationPoint>
+<Point/>
+</transformationPoint>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#FF0000"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="10" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!2200 1400S6|200 1400!200 1400|200 400!200 400|2200 400!2200 400|2200 1400"/>
+</edges>
+</DOMShape>
+<DOMGroup>
+<members>
+<DOMSymbolInstance libraryItemName="Sym" selected="true">
+<matrix>
+<Matrix tx="200" ty="100"/>
+</matrix>
+<transformationPoint>
+<Point x="50" y="30"/>
+</transformationPoint>
+</DOMSymbolInstance>
+</members>
+</DOMGroup>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timelines>
+</DOMDocument>
+@@ tr_tp_inst post LIBRARY/Sym.xml
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Sym" itemID="6af221a5-00009016" lastModified="1794253221">
+<timeline>
+<DOMTimeline name="Sym">
+<layers>
+<DOMLayer name="Layer 1" color="#4FFF4F" current="true" isSelected="true">
+<frames>
+<DOMFrame index="0" keyMode="9728">
+<elements>
+<DOMShape selected="true" isDrawingObject="true">
+<matrix>
+<Matrix tx="-200" ty="-100"/>
+</matrix>
+<fills>
+<FillStyle index="1">
+<SolidColor color="#0000FF"/>
+</FillStyle>
+</fills>
+<strokes>
+<StrokeStyle index="1">
+<SolidStroke scaleMode="normal" weight="2" sharpCorners="true">
+<fill>
+<SolidColor/>
+</fill>
+</SolidStroke>
+</StrokeStyle>
+</strokes>
+<edges>
+<Edge fillStyle1="1" strokeStyle="1" edges="!4000 2600[4000 2351 4293 2175!4293 2175[4586 2000 5000 2000!5000 2000[5414 2000 5707 2175!5707 2175[6000 2351 6000 2600!6000 2600[6000 2849 5707 3024!5707 3024[5414 3200 5000 3200!5000 3200[4586 3200 4293 3024!4293 3024[4000 2849 4000
+2600"/>
+</edges>
+</DOMShape>
+</elements>
+</DOMFrame>
+</frames>
+</DOMLayer>
+</layers>
+</DOMTimeline>
+</timeline>
+</DOMSymbolItem>

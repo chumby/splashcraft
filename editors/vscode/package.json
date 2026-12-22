@@ -1,0 +1,69 @@
+{
+  "name": "splashcraft-actionscript",
+  "displayName": "SplashCraft ActionScript",
+  "description": "ActionScript 2.0/3.0 files checked by SplashCraft's language server (syntax errors, outline).",
+  "publisher": "splashcraft",
+  "version": "0.1.1",
+  "license": "MIT OR Apache-2.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:actionscript"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": false
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "actionscript",
+        "aliases": [
+          "ActionScript",
+          "actionscript"
+        ],
+        "extensions": [
+          ".as",
+          ".asc"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "actionscript",
+        "scopeName": "source.actionscript",
+        "path": "./syntaxes/actionscript.tmLanguage.json"
+      }
+    ],
+    "configuration": {
+      "title": "SplashCraft",
+      "properties": {
+        "splashcraft.lsp.host": {
+          "type": "string",
+          "default": "127.0.0.1",
+          "description": "Where SplashCraft's language server listens."
+        },
+        "splashcraft.lsp.port": {
+          "type": "number",
+          "default": 6016,
+          "description": "The port set in SplashCraft's Edit > Preferences > Language server."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "splashcraft.reconnect",
+        "title": "SplashCraft: Reconnect to Language Server"
+      }
+    ]
+  }
+}

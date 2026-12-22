@@ -1,0 +1,20 @@
+[package]
+name = "ide-asm"
+description = "SplashCraft's ActionScript bytecode assembly: SWF, AVM1 and AVM2 (ABC) disassembly to .avm1/.avm2 text, and the assembler that reads it back."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+as2c.workspace = true
+as3c-abc.workspace = true
+swf.workspace = true
+as3c.workspace = true
+miniz_oxide.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+swf.workspace = true

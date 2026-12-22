@@ -1,0 +1,123 @@
+version 16 46
+int 1 -281780078
+int 2 -556978983
+uint 1 1526010932
+uint 2 -609906369
+double 1 Infinity
+double 2 1.0E-7
+double 3 5.318742514276622E-81
+double 4 0.0
+decimals 0
+string 1 \ufffdA\ufffd\ufffd\ufffd
+string 2 z
+string 3 \ufffd
+string 4 
+ns 1 5 z
+nsset 1 X
+nsset 2 [z,z,z]
+mn 1 7 Q(z,z)
+mn 2 17 S(CONSTANT_RTQnameL)
+mn 3 9 X
+method 0
+methodInfo(1,[0],6,173,null,null,[1])
+method 1
+methodInfo(3,[0],3,80,null,null,null)
+metadata 0
+metadataInfo(0,0,[3],[1])
+class 0
+startInstance(1,3,true,true,false,[],1,1)
+traitCount(1)
+methodTrait(66,2,4,1,null)
+endInstance()
+startClass(1,1)
+traitCount(1)
+methodTrait(33,1,5,0,null)
+endClass()
+class 1
+startInstance(2,0,false,false,false,[3],1,1)
+traitCount(4)
+methodTrait(146,1,5,0,null)
+methodTrait(83,3,3,1,null)
+slotTrait(118,1,4,3,1,10,[0,0])
+methodTrait(3,3,8,1,null)
+endInstance()
+startClass(2,1)
+traitCount(0)
+endClass()
+class 2
+startInstance(2,0,false,false,true,[3],1,0)
+traitCount(0)
+endInstance()
+startClass(2,0)
+traitCount(3)
+functionTrait(37,2,7,1,null)
+methodTrait(241,1,2,1,null)
+slotTrait(176,2,4,1,1,23,null)
+endClass()
+script 0
+startScript(1)
+traitCount(0)
+endScript()
+body 0
+startMethodBody(0,8,3,7,5,0,21)
+startOpcodes(0)
+startExceptions(1)
+exception(10,3,12,0,2)
+OP_getglobalslot(81019)
+OP_newarray(57980)
+OP_coerce_s()
+OP_si32()
+target(10)
+OP_dxns(12)
+target(12)
+OP_newobject(18)
+OP_coerce_a()
+OP_bkptline()
+OP_getlocal1()
+OP_convert_b()
+OP_urshift()
+OP_nextname()
+endOpcodes()
+endExceptions()
+traitCount(2)
+classTrait(20,3,3,2,null)
+functionTrait(213,1,5,0,[0,0])
+endMethodBody()
+body 1
+startMethodBody(1,9,6,5,4,0,6)
+startOpcodes(1)
+startExceptions(0)
+OP_pushdecimal(4)
+OP_subtract_p(8)
+OP_dxns(14)
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()
+body 2
+startMethodBody(0,0,6,5,9,0,33)
+startOpcodes(0)
+startExceptions(2)
+exception(14,14,4,2,3)
+exception(18,6,27,0,1)
+OP_esc_xelem()
+OP_inclocal(10)
+OP_getproperty(-1894048223)
+OP_multiply_i()
+OP_in()
+OP_newcatch(12)
+OP_coerce_o()
+target(14)
+OP_inclocal(19)
+OP_pushfalse()
+OP_callproplex(43028,0)
+OP_setlocal0()
+OP_jump(12,27)
+target(27)
+OP_equals()
+OP_istypelate()
+OP_ifstricteq(9,33)
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()

@@ -1,0 +1,2 @@
+E	2	1	1073	Syntax error: expecting a catch or a finally clause.
+T	(Program@8 (Stmts@0 _ 0 0 1 (Namespace@0 1 _ (Identifier@0 "CONFIG" 0) _)))

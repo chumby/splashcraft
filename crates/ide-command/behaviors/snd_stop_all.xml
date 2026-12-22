@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="snd_stop_all-dialog" category="Sound" name="Stop All Sounds">
+		<properties>
+		</properties>
+		<actionscript>
+<![CDATA[
+	//Stop All Sounds Behavior
+	stopAllSounds();
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

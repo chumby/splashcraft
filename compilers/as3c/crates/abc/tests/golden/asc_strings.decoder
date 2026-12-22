@@ -1,0 +1,48 @@
+version 16 46
+decimals 0
+string 1 x?y
+string 2 ?\ud83d\ude00
+string 3 
+string 4 T.as$1
+string 5 a
+string 6 String
+string 7 b
+string 8 c
+ns 1 5 T.as$1
+ns 2 22 
+mn 1 7 Q(T.as$1,a)
+mn 2 7 Q(,String)
+mn 3 7 Q(T.as$1,b)
+mn 4 7 Q(T.as$1,c)
+method 0
+methodInfo(0,null,3,0,null,null,null)
+script 0
+startScript(0)
+traitCount(3)
+slotTrait(0,1,1,2,0,0,null)
+slotTrait(0,3,2,2,0,0,null)
+slotTrait(0,4,3,2,0,0,null)
+endScript()
+body 0
+startMethodBody(0,2,1,1,2,0,21)
+startOpcodes(0)
+startExceptions(0)
+OP_getlocal0()
+OP_pushscope()
+OP_pushstring(1)
+OP_getglobalscope()
+OP_swap()
+OP_setslot(1)
+OP_pushstring(1)
+OP_getglobalscope()
+OP_swap()
+OP_setslot(2)
+OP_pushstring(2)
+OP_getglobalscope()
+OP_swap()
+OP_setslot(3)
+OP_returnvoid()
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()

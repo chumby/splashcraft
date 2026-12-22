@@ -1,0 +1,100 @@
+version 16 46
+int 1 844064563
+int 2 1675173746
+int 3 -742283761
+uint 1 -1962510659
+double 1 NaN
+double 2 3.790461244612261E-235
+double 3 1.0
+decimals 0
+string 1 axa$
+string 2 
+string 3 \ufffd\u0000\ufffd\ufffd
+string 4 \ufffd\ufffd\u0080\ufffd\ufffd
+string 5 
+string 6 a:
+ns 1 22 a:
+ns 2 24 a:
+ns 3 8 
+ns 4 24 null
+mn 1 9 M(\ufffd\ufffd\u0080\ufffd\ufffd,null)
+mn 2 9 M(a:,null)
+mn 3 18 S(CONSTANT_RTQnameLA)
+mn 4 9 M(a:,null)
+mn 5 16 S(axa$)
+mn 6 9 M(null,null)
+method 0
+methodInfo(1,null,6,118,null,null,null)
+metadata 0
+metadataInfo(0,4,null,null)
+metadata 1
+metadataInfo(1,0,null,null)
+metadata 2
+metadataInfo(2,1,null,null)
+script 0
+startScript(0)
+traitCount(3)
+methodTrait(130,2,9,0,null)
+methodTrait(194,2,3,0,null)
+slotTrait(240,1,3,2,0,0,null)
+endScript()
+script 1
+startScript(0)
+traitCount(1)
+slotTrait(224,5,3,3,7,21,[2,1])
+endScript()
+body 0
+startMethodBody(0,0,2,7,5,0,38)
+startOpcodes(0)
+startExceptions(1)
+exception(6,16,15,3,0)
+OP_throw()
+OP_typeof()
+OP_strictequals()
+OP_increment()
+OP_nextname()
+OP_nop()
+target(6)
+OP_convert_b()
+OP_callmethod(17,13)
+OP_getglobalscope()
+OP_pushshort(99312)
+target(15)
+OP_getproperty(73192)
+OP_returnvalue()
+OP_equals()
+OP_declocal_p(1,2)
+OP_sf64()
+OP_newarray(1)
+OP_urshift()
+OP_getlocal1()
+OP_bitor()
+OP_setlocal(2)
+OP_getsuper(19)
+OP_construct(16)
+OP_getslot(6)
+endOpcodes()
+endExceptions()
+traitCount(3)
+methodTrait(67,6,1,0,[2])
+methodTrait(241,5,5,0,null)
+methodTrait(129,2,3,0,null)
+endMethodBody()
+body 1
+startMethodBody(0,0,3,5,1,0,17)
+startOpcodes(0)
+startExceptions(1)
+exception(6,10,12,5,3)
+OP_inclocal_p(182233158,10)
+target(6)
+OP_ifeq(-39,10)
+target(10)
+OP_hasnext2(1,-853894890)
+endOpcodes()
+endExceptions()
+traitCount(4)
+methodTrait(50,6,6,0,null)
+methodTrait(242,5,5,0,null)
+slotTrait(102,5,3,3,2,13,null)
+slotTrait(16,5,4,5,2,0,null)
+endMethodBody()

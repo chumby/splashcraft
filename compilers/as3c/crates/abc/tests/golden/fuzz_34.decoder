@@ -1,0 +1,54 @@
+version 16 46
+int 1 1217363350
+int 2 -2126932272
+int 3 -1433970232
+uint 1 1884549499
+uint 2 215614495
+uint 3 1382833422
+double 1 -9.677424664224764E-200
+double 2 1.3299773348999814E259
+double 3 1.0
+double 4 0.5
+decimals 0
+string 1 \ufffd$\ufffd\ufffd\ufffd
+string 2 \ufffd$
+ns 1 22 \ufffd$
+mn 1 15 S(\ufffd$\ufffd\ufffd\ufffd)
+mn 2 7 Q(\ufffd$,\ufffd$\ufffd\ufffd\ufffd)
+mn 3 14 M(\ufffd$,null)
+mn 4 7 Q(\ufffd$,\ufffd$)
+mn 5 18 S(CONSTANT_RTQnameLA)
+mn 6 14 M(\ufffd$\ufffd\ufffd\ufffd,null)
+mn 7 9 M(\ufffd$,null)
+mn 8 7 Q(null,\ufffd$\ufffd\ufffd\ufffd)
+method 0
+methodInfo(7,null,1,80,null,null,null)
+method 1
+methodInfo(2,[7,2],2,90,[2,2],[10,15],null)
+method 2
+methodInfo(2,[0],2,211,null,null,[1])
+method 3
+methodInfo(11,[0,0],1,60,[3],[25],null)
+metadata 0
+metadataInfo(0,2,[1],[1])
+class 0
+startInstance(4,0,true,false,true,[2,1],3,0)
+traitCount(3)
+methodTrait(145,8,1,3,null)
+methodTrait(2,5,2,2,null)
+functionTrait(69,8,7,3,[0])
+endInstance()
+startClass(4,1)
+traitCount(3)
+functionTrait(101,6,4,1,[0])
+slotTrait(150,11,5,6,0,0,null)
+functionTrait(229,5,6,0,[0,0])
+endClass()
+script 0
+startScript(3)
+traitCount(4)
+methodTrait(211,4,2,0,[0])
+functionTrait(165,4,2,2,null)
+slotTrait(32,11,1,8,3,29,null)
+functionTrait(5,5,9,1,null)
+endScript()

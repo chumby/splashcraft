@@ -1,0 +1,18 @@
+# The scripts of our playerglobal.swc, as in legacy 5.5's own: each is one program of the compile
+# and one DoABC block and catalog <script> in the SWC. The compiler orders the classes it
+# compiles by their scripts' inheritance chains, so the grouping decides the order of a movie's
+# ABC blocks; it follows legacy 5.5's.
+#
+#   NAME: FILE...      a script made of these files (relative to as3/), in this order
+#   NAME deps: DEF:T...  catalog dependencies beyond the computed ones (base classes and
+#                      interfaces `i`, signature types `s`): T is i, s, e (expression) or n.
+#                      The compiler loads a script's dependencies with it.
+#
+# Every file globals.as includes and no group lists is a script of its own, named after its path
+# without ".as" (flash/display/Sprite). Toplevel.as is the Object script: Object, Class,
+# Function, Namespace, the primitive types, Array, Vector and the global functions.
+# Scripts under __ruffle__/ are compiled but not part of the SWC.
+
+Object: Toplevel.as
+Error: Error.as ArgumentError.as DefinitionError.as EvalError.as RangeError.as ReferenceError.as SecurityError.as SyntaxError.as TypeError.as URIError.as VerifyError.as UninitializedError.as flash/errors/IOError.as flash/errors/EOFError.as flash/errors/MemoryError.as
+XML: QName.as XML.as XMLList.as

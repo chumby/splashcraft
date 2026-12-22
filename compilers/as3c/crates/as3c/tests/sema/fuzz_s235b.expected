@@ -1,0 +1,4 @@
+E	fuzz_s235b.as	14	1	1011	The virtual attribute may be used only on class property definitions.
+E	fuzz_s235b.as	4	18	1000	Ambiguous reference to AS3.
+E	fuzz_s235b.as	6	8	1113	Circular type reference was detected in A.
+E	fuzz_s235b.as	7	8	1113	Circular type reference was detected in J.

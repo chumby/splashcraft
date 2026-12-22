@@ -1,0 +1,80 @@
+version 16 46
+uint 1 389765531
+uint 2 827772946
+double 1 NaN
+decimals 0
+string 1 bac
+string 2 .:.ya
+ns 1 22 bac
+ns 2 24 .:.ya
+ns 3 5 bac
+ns 4 26 null
+nsset 1 []
+nsset 2 [null]
+nsset 3 []
+mn 1 7 Q(.:.ya,.:.ya)
+mn 2 15 S(.:.ya)
+mn 3 7 Q(bac,bac)
+mn 4 9 M(bac,[])
+mn 5 9 M(null,[])
+mn 6 7 Q(bac,bac)
+mn 7 17 S(CONSTANT_RTQnameL)
+mn 8 7 Q(bac,null)
+mn 9 27 L[]
+method 0
+methodInfo(0,[8,6,7],1,36,null,null,null)
+method 1
+methodInfo(4,null,2,55,null,null,null)
+method 2
+methodInfo(2,[0,6,4],1,142,[1,1],[19,1],[2,1,1])
+method 3
+methodInfo(4,null,1,67,null,null,null)
+method 4
+methodInfo(4,[7],0,107,null,null,null)
+method 5
+methodInfo(0,[6],5,25,[2,1],[10,0],null)
+method 6
+methodInfo(4,[1,4],2,68,null,null,null)
+method 7
+methodInfo(7,[5],1,207,[1],[14],[2])
+class 0
+startInstance(7,0,false,true,true,[9],7,0)
+traitCount(0)
+endInstance()
+startClass(7,0)
+traitCount(3)
+methodTrait(129,7,8,7,null)
+slotTrait(86,2,2,7,6,18,[0,0])
+slotTrait(208,5,5,5,0,0,null)
+endClass()
+script 0
+startScript(7)
+traitCount(3)
+methodTrait(1,4,2,5,null)
+functionTrait(213,9,4,7,[2])
+methodTrait(82,5,3,5,null)
+endScript()
+script 1
+startScript(3)
+traitCount(0)
+endScript()
+body 0
+startMethodBody(6,1,6,8,9,0,12)
+startOpcodes(6)
+startExceptions(2)
+exception(12,12,3,8,3)
+exception(12,0,5,8,0)
+target(0)
+OP_deldescendants()
+OP_newobject(32860)
+target(5)
+OP_pushdouble(4)
+OP_coerce_s()
+OP_astypelate()
+OP_setslot(20)
+OP_coerce_u()
+endOpcodes()
+endExceptions()
+traitCount(1)
+slotTrait(182,1,4,9,5,9,null)
+endMethodBody()

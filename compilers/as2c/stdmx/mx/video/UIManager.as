@@ -1,0 +1,62 @@
+// Generated from legacy-published SWFs: names only.
+
+intrinsic dynamic class mx.video.UIManager
+{
+	function get bufferingBarHidesAndDisablesOthers():Object;
+	function set bufferingBarHidesAndDisablesOthers(value):Void;
+	function get bufferingDelayInterval():Object;
+	function set bufferingDelayInterval(value):Void;
+	function get controlsEnabled():Object;
+	function set controlsEnabled(value):Void;
+	function get seekBarInterval():Object;
+	function set seekBarInterval(value):Void;
+	function get seekBarScrubTolerance():Object;
+	function set seekBarScrubTolerance(value):Void;
+	function get skin():Object;
+	function set skin(value):Void;
+	function get skinAutoHide():Object;
+	function set skinAutoHide(value):Void;
+	function get skinReady():Object;
+	function get visible():Object;
+	function set visible(value):Void;
+	function get volumeBarInterval():Object;
+	function set volumeBarInterval(value):Void;
+	function get volumeBarScrubTolerance():Object;
+	function set volumeBarScrubTolerance(value):Void;
+	function addBarControl();
+	function addButtonControl();
+	function applySkinState();
+	function calcBarMargins();
+	function calcPercentageFromHandle();
+	function dispatchMessage();
+	function doBufferingDelay();
+	function downloadSkin();
+	function finishAddBarControl();
+	function finishAddBufferingBar();
+	function fixUpBar();
+	function getControl();
+	function handleEvent();
+	function handleRelease();
+	function layoutControl();
+	function layoutSkin();
+	function onLoadError();
+	function onLoadInit();
+	function positionBar();
+	function positionHandle();
+	function positionMaskedFill();
+	function removeButtonControl();
+	function removeSkin();
+	function resetPlayPause();
+	function seekBarListener();
+	function setControl();
+	function setCustomClips();
+	function setEnabledAndVisibleForState();
+	function setSkin();
+	function setupSkinAutoHide();
+	function setupSkinStates();
+	function skinAutoHideHitTest();
+	function skinButtonControl();
+	function startHandleDrag();
+	function stopHandleDrag();
+	function volumeBarListener();
+}

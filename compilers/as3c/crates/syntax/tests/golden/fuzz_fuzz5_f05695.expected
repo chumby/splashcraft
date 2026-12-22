@@ -1,0 +1,4 @@
+E	45	5	1204	/* found without matching */ .
+E	47	1	1084	Syntax error: expecting rightbrace before end of program.
+E	47	1	1084	Syntax error: expecting rightbrace before end of program.
+T	(Program@1579 (Stmts@1265 _ 0 0 0 (Namespace@0 1 _ (Identifier@0 "CONFIG" 0) _) (Import@0 _ (PackageName@0 _ (PackageIds@0 1 (Identifier@0 "__AS3__" 0) (Identifier@0 "vec" 0) (Identifier@0 "Vector" 0)))) (Use@0 _ (Member@0 _ (Get@0 <empty> 0 0 0 (Identifier@0 "AS3" 0)))) (Package@986 (PackageName@986 _ (PackageIds@986 0 (Identifier@984 "mx" 0) (Identifier@986 "olap" 0))) (Stmts@1265 _ 0 0 0 #14 (Import@0 _ (PackageName@0 _ (PackageIds@0 1 (Identifier@0 "__AS3__" 0) (Identifier@0 "vec" 0) (Identifier@0 "Vector" 0)))) (Use@0 _ (Member@0 _ (Get@0 <empty> 0 0 0 (Identifier@0 "AS3" 0)))) (Class@1265 1 (Attrs@1248 (List@1248 (Member@1248 _ (Get@1248 <empty> 0 0 0 (Identifier@1248 "public" 0))))) (QualifiedIdentifier@1265 "IOLAPElement" 0 0 #31) _ _ _) #14)) #20 #26 #30 #14))

@@ -1,0 +1,4 @@
+edition = "2024"
+# as3c's own style (it was its own repository until 2026-11-19).
+max_width = 150
+use_small_heuristics = "Max"

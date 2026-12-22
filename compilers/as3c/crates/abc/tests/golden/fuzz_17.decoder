@@ -1,0 +1,118 @@
+version 16 46
+int 1 -695135014
+uint 1 1321114897
+decimals 0
+string 1 a:y_c
+string 2 y
+string 3 \ufffd
+string 4 \ufffd:\ufffd
+string 5 \ufffd
+string 6 :a
+string 7 
+string 8 z
+string 9 A
+string 10 \ufffd\ufffd\ufffd
+string 11 .\ufffd.\ufffd
+ns 1 23 y
+nsset 1 [y,y]
+method 0
+methodInfo(0,[0],11,6,null,null,null)
+method 1
+methodInfo(0,[0,0,0],6,205,null,null,[0,10,1])
+method 2
+methodInfo(0,null,8,3,null,null,null)
+method 3
+methodInfo(0,[0,0,0],5,62,null,null,null)
+method 4
+methodInfo(0,[0,0,0],9,35,null,null,null)
+method 5
+methodInfo(0,[0],3,193,null,null,[11])
+method 6
+methodInfo(0,[0,0],8,95,null,null,null)
+method 7
+methodInfo(0,[0,0,0],3,139,[1,1],[15,9],[10,8,6])
+metadata 0
+metadataInfo(0,1,[12,11],[5,4])
+metadata 1
+metadataInfo(1,5,null,null)
+script 0
+startScript(7)
+traitCount(1)
+slotTrait(22,0,1,0,0,0,null)
+endScript()
+script 1
+startScript(1)
+traitCount(4)
+slotTrait(48,0,3,0,0,0,null)
+functionTrait(245,0,7,2,null)
+slotTrait(54,0,3,0,0,0,null)
+slotTrait(208,0,0,0,0,0,[1,0])
+endScript()
+body 0
+startMethodBody(2,3,5,3,2,0,27)
+startOpcodes(2)
+startExceptions(1)
+exception(6,13,11,0,0)
+OP_findpropstrict(12)
+OP_call(77309)
+target(6)
+OP_getlocal0()
+OP_typeof()
+OP_pushstring(1)
+OP_newfunction(5)
+OP_negate_i()
+target(13)
+OP_setlocal(1346651192)
+OP_nop()
+OP_setlocal3()
+OP_li8()
+OP_setsuper(20)
+OP_deldescendants()
+OP_instanceof()
+OP_pushundefined()
+endOpcodes()
+endExceptions()
+traitCount(1)
+functionTrait(245,0,2,4,[0,1])
+endMethodBody()
+body 1
+startMethodBody(0,9,6,3,9,0,66)
+startOpcodes(0)
+startExceptions(2)
+exception(28,19,62,0,0)
+exception(13,22,64,0,0)
+OP_findproperty(14)
+OP_callproplex(-1868327527,9)
+OP_nextvalue()
+OP_coerce_s()
+OP_ifngt(10,15)
+OP_pushstring(74018)
+target(19)
+OP_getscopeobject(105)
+OP_ifgt(35,25)
+target(25)
+OP_esc_xelem()
+OP_callpropvoid(50221,0)
+OP_setproperty(7681)
+OP_bitxor()
+OP_callsuper(10,8)
+OP_convert_m_p(-649818213)
+OP_increment_p(254932412)
+OP_getglobalscope()
+OP_ifstrictne(-24,54)
+OP_popscope()
+OP_bkpt()
+OP_declocal(15)
+OP_coerce(69969)
+target(62)
+OP_newclass(0)
+target(64)
+OP_newobject(2)
+endOpcodes()
+endExceptions()
+traitCount(4)
+slotTrait(144,0,2,0,0,0,null)
+methodTrait(195,0,9,4,null)
+slotTrait(166,0,5,0,0,0,null)
+functionTrait(213,0,5,1,[0,0])
+endMethodBody()

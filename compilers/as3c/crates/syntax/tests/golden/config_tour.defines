@@ -1,0 +1,1 @@
+CONFIG::debug=true;CONFIG::release=false;MY::level=3;CONFIG::name='abc'

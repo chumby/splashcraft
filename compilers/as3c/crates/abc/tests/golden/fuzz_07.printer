@@ -1,0 +1,5 @@
+<abc>
+<var name='ccb.:ccb.' type='ccb.:ccb.'>
+</var>
+<getter name='ccb.:ccb.' dispID='7' attr='2'>
+X java.lang.ArrayIndexOutOfBoundsException

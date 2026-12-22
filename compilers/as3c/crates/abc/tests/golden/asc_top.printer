@@ -1,0 +1,12 @@
+<abc>
+<const name='top.as$1:myns'>
+<value>http://example.com/ns</value>
+</const>
+<var name='top.as$1:g' type='int'>
+</var>
+<const name='top.as$1:PI2' type='Number'>
+<value>6.283185307179586</value>
+</const>
+<var name='top.as$1:helper'>
+</var>
+</abc>

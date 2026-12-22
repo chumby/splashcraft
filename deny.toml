@@ -1,0 +1,78 @@
+# cargo deny: shipped code is pure Rust and must also build for wasm32 (PLAN §3a).
+[graph]
+all-features = false
+# The platforms we ship (PLAN §3a). Android/Haiku glue in winit and chrono builds C, but we
+# don't ship there.
+targets = [
+    "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu",
+    "x86_64-pc-windows-msvc", "aarch64-pc-windows-msvc",
+    "x86_64-apple-darwin", "aarch64-apple-darwin",
+    "wasm32-unknown-unknown",
+]
+
+[bans]
+multiple-versions = "allow"
+wildcards = "allow"
+# Crates that compile or link C/C++ code. Thin OS-API bindings (windows-sys,
+# objc2, web-sys, js-sys) are fine and are not listed.
+deny = [
+    # wayland-backend (winit on Linux) compiles a small C shim for libwayland's logging.
+    # Desktop windowing glue only; never in the wasm build. Recorded in PLAN §3a.
+    { crate = "cc", reason = "compiles C; PLAN §3a", wrappers = ["wayland-backend"] },
+    { crate = "cmake", reason = "compiles C; PLAN §3a" },
+    { crate = "bindgen", reason = "C bindings; PLAN §3a" },
+    # wayland-sys and x11-dl (winit/wgpu on Linux) only probe for the OS's libwayland/libX11,
+    # which they dlopen; alsa-sys (cpal's Linux host, Test Movie's sound) links the OS's
+    # libasound. None compiles C, and none is in the wasm build.
+    { crate = "pkg-config", reason = "links system C libraries; PLAN §3a", wrappers = ["wayland-sys", "x11-dl", "alsa-sys"] },
+    { crate = "libz-sys", reason = "use flate2 with miniz_oxide" },
+    { crate = "libz-ng-sys", reason = "use flate2 with miniz_oxide" },
+    { crate = "zstd-sys", reason = "C library" },
+    { crate = "bzip2-sys", reason = "C library" },
+    { crate = "lzma-sys", reason = "use lzma-rs" },
+    { crate = "libdeflate-sys", reason = "C library" },
+    { crate = "freetype-sys", reason = "use ttf-parser/skrifa" },
+    { crate = "servo-fontconfig-sys", reason = "C library" },
+    { crate = "yeslogic-fontconfig-sys", reason = "C library" },
+    { crate = "openssl-sys", reason = "C library" },
+    { crate = "ring", reason = "contains C and assembly" },
+    { crate = "mozjpeg-sys", reason = "C library" },
+    { crate = "libwebp-sys", reason = "C library" },
+]
+
+[licenses]
+allow = [
+    "MIT", "Apache-2.0", "Apache-2.0 WITH LLVM-exception", "BSD-2-Clause", "BSD-3-Clause",
+    "ISC", "Zlib", "Unicode-3.0", "Unicode-DFS-2016", "CC0-1.0", "MPL-2.0", "BSL-1.0",
+    "OFL-1.1", "Ubuntu-font-1.0", "0BSD", "CDLA-Permissive-2.0", "MIT-0",
+]
+confidence-threshold = 0.9
+unused-allowed-license = "allow"
+private = { ignore = true }
+
+# The NihAV VP6 decoder's crates leave the manifest's licence out; COPYING is MIT
+# (relicensed for Ruffle).
+[[licenses.clarify]]
+crate = "nihav_core"
+expression = "MIT"
+license-files = [{ path = "../COPYING", hash = 0x1973988d }]
+
+[[licenses.clarify]]
+crate = "nihav_codec_support"
+expression = "MIT"
+license-files = [{ path = "../COPYING", hash = 0x1973988d }]
+
+[[licenses.clarify]]
+crate = "nihav_duck"
+expression = "MIT"
+license-files = [{ path = "../COPYING", hash = 0x1973988d }]
+
+[advisories]
+# Advisories need network; CI runs them, local runs may skip with `cargo deny check bans licenses`.
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+# Ruffle's video decoders (ruffle_video_software: h263-rs MIT/Apache-2.0, the NihAV VP6
+# decoder relicensed MIT for Ruffle).
+allow-git = ["https://github.com/ruffle-rs/h263-rs", "https://github.com/ruffle-rs/nihav-vp6"]

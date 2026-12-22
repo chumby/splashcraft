@@ -1,0 +1,66 @@
+version 16 46
+decimals 0
+string 1 
+string 2 int
+string 3 String
+string 4 shapes:IThing
+string 5 thing
+string 6 draw
+string 7 shapes
+string 8 IThing
+ns 1 22 
+ns 2 8 shapes:IThing
+ns 3 22 shapes
+mn 1 7 Q(,int)
+mn 2 7 Q(,String)
+mn 3 7 Q(shapes:IThing,thing)
+mn 4 7 Q(shapes:IThing,draw)
+mn 5 7 Q(shapes,IThing)
+method 0
+methodInfo(0,null,1,0,null,null,null)
+method 1
+methodInfo(1,null,1,0,null,null,null)
+method 2
+methodInfo(2,[1],1,0,null,null,null)
+method 3
+methodInfo(0,null,1,0,null,null,null)
+method 4
+methodInfo(0,null,1,0,null,null,null)
+class 0
+startInstance(5,0,false,false,true,[],3,0)
+traitCount(2)
+methodTrait(2,3,0,1,null)
+methodTrait(1,4,0,2,null)
+endInstance()
+startClass(5,0)
+traitCount(0)
+endClass()
+script 0
+startScript(4)
+traitCount(1)
+classTrait(4,5,1,0,null)
+endScript()
+body 0
+startMethodBody(0,0,1,3,3,0,1)
+startOpcodes(0)
+startExceptions(0)
+OP_returnvoid()
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()
+body 1
+startMethodBody(4,2,1,1,2,0,10)
+startOpcodes(4)
+startExceptions(0)
+OP_getlocal0()
+OP_pushscope()
+OP_getscopeobject(0)
+OP_pushnull()
+OP_newclass(0)
+OP_initproperty(5)
+OP_returnvoid()
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()

@@ -1,0 +1,42 @@
+version 15 46
+int 1 1613148912
+uint 1 1876926991
+uint 2 1398211196
+double 1 Infinity
+decimals 0
+string 1 \ufffd
+string 2 ccb.
+string 3 :
+string 4 $z
+ns 1 8 null
+ns 2 8 $z
+ns 3 24 \ufffd
+ns 4 8 ccb.
+nsset 1 [\ufffd,\ufffd]
+mn 1 7 Q(ccb.,ccb.)
+method 0
+methodInfo(1,null,2,184,null,null,null)
+method 1
+methodInfo(1,null,3,208,null,null,null)
+method 2
+methodInfo(1,null,2,114,null,null,null)
+method 3
+methodInfo(1,[1,1,2],1,95,null,null,null)
+metadata 0
+metadataInfo(0,4,[1],[7])
+metadata 1
+metadataInfo(1,0,null,null)
+metadata 2
+metadataInfo(2,2,[3],[3])
+script 0
+startScript(2)
+traitCount(4)
+slotTrait(80,1,0,1,0,0,null)
+methodTrait(34,1,7,3,null)
+slotTrait(192,1,5,1,0,0,[1,2])
+methodTrait(115,1,7,1,[2,0])
+endScript()
+script 1
+startScript(1)
+traitCount(0)
+endScript()

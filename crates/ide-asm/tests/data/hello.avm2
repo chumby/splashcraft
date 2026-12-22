@@ -1,0 +1,58 @@
+.abc minor=16 major=46
+.method m0 returns=* flags=0
+.method m1 params=(QName(PackageNamespace(""), "int")) returns=QName(PackageNamespace(""), "String") flags=0
+.method m2 returns=* flags=0
+.method m3 returns=* flags=0
+.class c0 name=QName(PackageNamespace(""), "Hello") super=QName(PackageNamespace(""), "Object") flags=sealed|protectedNs protectedns=ProtectedNamespace("Hello") iinit=m2 cinit=m0
+  trait method QName(PackageNamespace(""), "greet") disp=0 m1
+.end
+.script s0 init=m3
+  trait class QName(PackageNamespace(""), "Hello") id=1 c0
+.end
+.body m0 maxstack=1 locals=1 initscope=3 maxscope=4
+  getlocal0
+  pushscope
+  returnvoid
+.end
+.body m1 maxstack=2 locals=4 initscope=4 maxscope=5
+  getlocal0
+  pushscope
+  pushstring ""
+  setlocal2
+  pushbyte 0
+  setlocal3
+  jump L2
+L1:
+  label
+  getlocal2
+  pushstring "hi"
+  add
+  setlocal2
+  inclocal_i 3
+L2:
+  getlocal3
+  getlocal1
+  iflt L1
+  getlocal2
+  returnvalue
+.end
+.body m2 maxstack=1 locals=1 initscope=4 maxscope=5
+  getlocal0
+  pushscope
+  getlocal0
+  constructsuper 0
+  returnvoid
+.end
+.body m3 maxstack=2 locals=1 initscope=1 maxscope=3
+  getlocal0
+  pushscope
+  getscopeobject 0
+  getlex QName(PackageNamespace(""), "Object")
+  pushscope
+  getlex QName(PackageNamespace(""), "Object")
+  newclass c0
+  popscope
+  initproperty QName(PackageNamespace(""), "Hello")
+  returnvoid
+.end
+.endabc

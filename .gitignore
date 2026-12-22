@@ -1,0 +1,19 @@
+/target
+/out
+# Legacy 5.5 reference material: stays on disk, not in the repo (size and licensing).
+/reference/*.pdf
+/reference/mac-cs5.5/
+/reference/mac-fonts/
+.DS_Store
+._*
+__pycache__/
+/packaging/snap/payload/
+# snapcraft --destructive-mode work folders
+/packaging/snap/parts/
+/packaging/snap/stage/
+/packaging/snap/prime/
+/packaging/snap/overlay/
+/packaging/snap/*.snap
+
+# Vendor manuals extracted locally for reference; not redistributed.
+/docs/local-manuals/

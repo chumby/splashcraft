@@ -1,0 +1,29 @@
+[package]
+name = "ide-render"
+description = "Draws the SplashCraft document model with tiny-skia. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+ide-geom.workspace = true
+ide-model.workspace = true
+ide-tween.workspace = true
+ide-xfl.workspace = true
+tiny-skia.workspace = true
+zune-jpeg.workspace = true
+ttf-parser.workspace = true
+h263-rs.workspace = true
+h263-rs-deblock.workspace = true
+h263-rs-yuv.workspace = true
+nihav_core.workspace = true
+nihav_codec_support.workspace = true
+nihav_duck.workspace = true
+miniz_oxide.workspace = true
+
+[dev-dependencies]
+png = "0.17"
+
+[lints]
+workspace = true

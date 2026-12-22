@@ -1,0 +1,73 @@
+$TTRuffle (self-hosted)
+$DS
+Plays the movie in any modern browser with Ruffle (ruffle.rs), the open-source SWF player emulator, loaded from a ruffle folder beside the page: put the files of Ruffle's self-hosted web release (ruffle.js and the files beside it, from github.com/ruffle-rs/ruffle/releases) there. The HTML settings become Ruffle's options; Ruffle's other options are in the page's script.
+$DF
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>$TI</title>
+<style>
+html, body { margin: 0; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; background-color: $BG; }
+#movie { width: $CW; height: $CH; }
+</style>
+</head>
+<body>
+<div id="movie">
+<noscript>This page plays $TI.swf with Ruffle, which needs JavaScript.</noscript>
+</div>
+$MT
+$MU
+$BL
+<script>
+// Ruffle's options for every movie on the page; the browser extension's settings are kept
+// where these don't say otherwise. All options:
+// https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle#configuration-options
+window.RufflePlayer = window.RufflePlayer || {};
+window.RufflePlayer.config = {
+    ...window.RufflePlayer.config,
+    // "on": play at once (muted until clicked where the browser blocks sound); "off": wait
+    // for a click; "auto": play when the browser allows sound, else wait for a click.
+    autoplay: "$RP",
+    // Over the movie while the browser blocks its sound: "visible" or "hidden".
+    unmuteOverlay: "$RU",
+    // Black bars outside the stage: "fullscreen" (only then), "on", "off".
+    letterbox: "fullscreen",
+    // "on", "rightClickOnly", "off".
+    contextMenu: "on",
+    // The Ruffle logo while loading.
+    splashScreen: true,
+    // Whether the movie may call the page's JavaScript (ExternalInterface).
+    allowScriptAccess: false,
+    // Links the movie opens: "allow", "confirm", "deny".
+    openUrlMode: "allow",
+    // "all", or "internal"/"none" (no getURL, navigateToURL or ExternalInterface.call).
+    allowNetworking: "all",
+    // Full screen for the movie (Stage.displayState).
+    allowFullscreen: false,
+    // Console messages: "error", "warn", "info", "debug", "trace".
+    logLevel: "error",
+};
+window.addEventListener("load", () => {
+    const player = window.RufflePlayer.newest().createPlayer();
+    player.style.width = "100%";
+    player.style.height = "100%";
+    document.getElementById("movie").appendChild(player);
+    // Publish Settings ▸ HTML.
+    player.ruffle().load({
+        url: "$MO.swf",
+        backgroundColor: "$BG",
+        quality: "$RQ",
+        scale: "$RS",
+        salign: "$RA",
+        wmode: "$RW",
+        menu: $ME,
+    });
+});
+</script>
+<!-- Ruffle's self-hosted web release, unpacked into a "ruffle" folder beside this page. -->
+<script src="ruffle/ruffle.js"></script>
+</body>
+</html>

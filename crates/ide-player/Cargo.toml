@@ -1,0 +1,51 @@
+[package]
+name = "ide-player"
+description = "Test Movie's player: a SWF played into a wgpu texture on the app's own device (Ruffle for now)"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+egui.workspace = true
+log.workspace = true
+serde_json.workspace = true
+# Ruffle (third_party/ruffle, PLAN §2/§11; changed for SplashCraft, see SPLASHCRAFT.md there):
+# the core and its wgpu renderer only. The rest of its workspace pulls in C libraries.
+ruffle_core = { path = "../../third_party/ruffle/core", features = ["audio", "mp3", "aac", "nellymoser", "lzma", "default_font", "default_compatibility_rules"] }
+ruffle_render_wgpu = { path = "../../third_party/ruffle/render/wgpu" }
+# Video (embedded H.263, VP6, Screen Video): pure Rust decoders, MIT / Apache-2.0.
+ruffle_video_software = { path = "../../third_party/ruffle/video/software" }
+url = "2"
+# File dialogs' selections give Ruffle their dates as chrono's.
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+# Ruffle's navigator interface (socket channels).
+async-channel = "2.5"
+# Sound: ALSA/CoreAudio/WASAPI on the desktop, Web Audio in the browser (PLAN §3a allows it).
+cpal = { version = "0.16", features = ["wasm-bindgen"] }
+
+[target.'cfg(not(target_family = "wasm"))'.dependencies]
+# Test Movie's http(s) loads: a blocking client run on a thread per request, TLS by rustls
+# with the RustCrypto provider and the Mozilla roots (all pure Rust: no ring, no aws-lc).
+ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots", "gzip"] }
+rustls-rustcrypto = "0.1.0-pre.0"
+# A response's charset (Ruffle's type for it).
+encoding_rs = "0.8"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+# Ruffle needs getrandom's browser backend on wasm32 (with `.cargo/config.toml`'s cfg).
+getrandom_03 = { package = "getrandom", version = "0.3", features = ["wasm_js"] }
+getrandom_04 = { package = "getrandom", version = "0.4", features = ["wasm_js"] }
+ruffle_render_wgpu = { path = "../../third_party/ruffle/render/wgpu", features = ["webgl"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+ide-asm.workspace = true
+swf.workspace = true
+ide-command.workspace = true
+ide-model.workspace = true
+ide-publish.workspace = true
+ide-render.workspace = true
+ide-xfl.workspace = true

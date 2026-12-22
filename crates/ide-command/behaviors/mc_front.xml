@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="mc_front-dialog" category="Movieclip" name="Bring to Front" class="frame, movieclip, button">
+		<properties>
+			<property id="target" default='this'/>
+		</properties>
+		<dialog id="mc_front-dialog" title="Bring to Front" buttons="accept, cancel">
+			<vbox>
+				<label value="Movie clip to bring to the front:" control="target"/>
+				<targetlist id="target" class="movieclip"/>
+			</vbox>
+		</dialog>
+		<actionscript>
+<![CDATA[
+	//Bring to Front Behavior
+	$target$.swapDepths($target$._parent.getNextHighestDepth());
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

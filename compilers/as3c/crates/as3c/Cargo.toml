@@ -1,0 +1,15 @@
+[package]
+name = "as3c"
+description = "ActionScript 3 compiler library: source and SWC in, ABC and diagnostics out"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+as3c-abc.workspace = true
+as3c-syntax.workspace = true
+flate2.workspace = true
+
+[lints]
+workspace = true

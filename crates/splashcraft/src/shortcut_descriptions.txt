@@ -1,0 +1,493 @@
+# Keyboard Shortcuts' descriptions, as legacy 5.5's (its menus' command strings).
+# "[Group]", then the command's path, a tab, the description.
+
+[Drawing Menu Commands]
+File ▸ New...	Choose a new document to create
+File ▸ Open...	Open an existing document
+File ▸ Open Recent ▸ Recent	Open this document
+File ▸ Close	Close the active document
+File ▸ Close All	Close all documents
+File ▸ Save	Save the active document
+File ▸ Save As...	Save the active document with a new name
+File ▸ Save as Template...	Save the active document as a template
+File ▸ Save All	Save all documents
+File ▸ Revert	Revert to the last saved version of the active document
+File ▸ Import ▸ Import to Stage...	Import files created in another application
+File ▸ Import ▸ Import to Library...	Import files created in another application to the document library
+File ▸ Import ▸ Open External Library...	Open a document as a floating Library window
+File ▸ Import ▸ Import Video...	Import video files
+File ▸ Export ▸ Export Image...	Save a drawing in a format for use in another application
+File ▸ Export ▸ Export Movie...	Save the document as a movie for use in another application
+File ▸ Publish Settings...	Modify publish settings
+File ▸ Publish Preview ▸ Default	Publish and preview the document with the default format
+File ▸ Publish Preview ▸ HTML	Publish and preview the document in HTML format
+File ▸ Publish Preview ▸ GIF	Publish and preview the document as a GIF image
+File ▸ Publish Preview ▸ JPEG	Publish and preview the document as a JPEG image
+File ▸ Publish Preview ▸ PNG	Publish and preview the document as a PNG image
+File ▸ Publish Preview ▸ Projector	Publish and preview the document as a standalone projector
+File ▸ Publish	Publish document in selected formats
+File ▸ ActionScript Settings...	Open ActionScript Advanced Settings dialog
+File ▸ File Info...	View and modify XMP metadata
+File ▸ Page Setup...	Change the paper type and print margins
+File ▸ Print Margins...	Change the layout of the drawing on the printer page
+File ▸ Print...	Print the active document
+Edit ▸ Undo	Undo the last action
+Edit ▸ Redo	Redo the previously undone action
+Edit ▸ Cut	Cut the selection and put it on the Clipboard
+Edit ▸ Copy	Copy the selection and put it on the Clipboard
+Edit ▸ Paste in Center	Insert the Clipboard contents
+Edit ▸ Paste in Place	Insert the Clipboard contents without centering in the window
+Edit ▸ Clear	Delete the selection
+Edit ▸ Duplicate	Duplicate the selection
+Edit ▸ Select All	Select the entire drawing
+Edit ▸ Deselect All	Deselect all selected elements in the drawing
+Edit ▸ Find and Replace	Show or hide the Find and Replace panel
+Edit ▸ Find Next	Find the next item of the type defined initially
+Edit ▸ Timeline ▸ Remove Frames	Delete the selected frames
+Edit ▸ Timeline ▸ Cut Frames	Cut the selected frames to the frame clipboard
+Edit ▸ Timeline ▸ Copy Frames	Copy the selected frames to the frame clipboard
+Edit ▸ Timeline ▸ Paste Frames	Paste frames from the frame clipboard
+Edit ▸ Timeline ▸ Clear Frames	Delete the objects within the selected frames
+Edit ▸ Timeline ▸ Select All Frames	Select all the frames in the current scene or symbol
+Edit ▸ Timeline ▸ Copy Motion	Copy the selected frames as a motion object.
+Edit ▸ Timeline ▸ Copy Motion as ActionScript 3.0...	Copy the selected frames and convert to Action Script 3.0 code.
+Edit ▸ Timeline ▸ Paste Motion	Paste the motion object into the selected frame.
+Edit ▸ Timeline ▸ Paste Motion Special...	Paste the motion object into the selected frame.
+Edit ▸ Edit Symbols	Toggle between editing the symbol or movie scenes
+Edit ▸ Edit Selected	Edit the contents of the selected object
+Edit ▸ Edit in Place	Edit the symbol in place
+Edit ▸ Edit All	Return to editing the entire drawing
+Edit ▸ Preferences...	Change various default settings
+Edit ▸ Font Mapping...	Customize font mappings for text with missing font
+Edit ▸ Keyboard Shortcuts...	Customize keyboard shortcuts for menus and tools
+View ▸ Go to ▸ First	Go to the first scene of the movie
+View ▸ Go to ▸ Previous	Go to the previous scene of the movie
+View ▸ Go to ▸ Next	Go to the next scene of the movie
+View ▸ Go to ▸ Last	Go to the last scene of the movie
+View ▸ Go to ▸ Scenes	Go to a scene of the movie
+View ▸ Zoom In	Show a smaller area of the drawing with more detail
+View ▸ Zoom Out	Show a larger area of the drawing with less detail
+View ▸ Magnification ▸ Fit in Window	Zoom to fit the window
+View ▸ Magnification ▸ 25%	Zoom to 25%
+View ▸ Magnification ▸ 50%	Zoom to 50%
+View ▸ Magnification ▸ 100%	Zoom to 100%
+View ▸ Magnification ▸ 200%	Zoom to 200%
+View ▸ Magnification ▸ 400%	Zoom to 400%
+View ▸ Magnification ▸ 800%	Zoom to 800%
+View ▸ Magnification ▸ Show Frame	Show the entire frame in the window
+View ▸ Magnification ▸ Show All	Show the entire contents of the drawing in the window
+View ▸ Preview Mode ▸ Outlines	Show only the outlines of the document
+View ▸ Preview Mode ▸ Fast	Show the fast view of the document
+View ▸ Preview Mode ▸ Anti-Alias	Show the edges anti-aliased in the document
+View ▸ Preview Mode ▸ Anti-Alias Text	Show the edges and text anti-aliased in the document
+View ▸ Preview Mode ▸ Full	Show full preview of document
+View ▸ Pasteboard	Show or hide the pasteboard that surrounds the stage
+View ▸ Rulers	Show or hide the rulers
+View ▸ Grid ▸ Show Grid	Show or hide the drawing grid
+View ▸ Grid ▸ Edit Grid...	Open the grid properties dialog
+View ▸ Guides ▸ Show Guides	Show or hide the guides
+View ▸ Guides ▸ Lock Guides	Lock or unlock the guides
+View ▸ Guides ▸ Edit Guides...	Open the guide properties dialog
+View ▸ Guides ▸ Clear Guides	Clear all guides
+View ▸ Snapping ▸ Snap Align	Turn Snap Align on or off
+View ▸ Snapping ▸ Snap to Grid	Turn Snap to Grid on or off
+View ▸ Snapping ▸ Snap to Guides	Turn Snap to Guides on or off
+View ▸ Snapping ▸ Snap to Pixels	Turn Snap to Pixels on or off
+View ▸ Snapping ▸ Snap to Objects	Turn snap to objects and automatic connection of lines on or off
+View ▸ Snapping ▸ Edit Snapping...	Modify Snapping settings
+View ▸ Hide Edges	When turned on, suppresses highlighting of selected items
+View ▸ Show Shape Hints	Show or hide the tweening shape hints
+View ▸ Show Tab Order	Show or Hide Tab Order
+Insert ▸ New Symbol...	Create a new symbol that can be used in multiple places
+Insert ▸ Motion Tween	Set the selected frames to motion tweening
+Insert ▸ Shape Tween	Set the selected frames to shape tweening
+Insert ▸ Classic Tween	Set the selected frames to classic motion tweening
+Insert ▸ Timeline ▸ Layer	Insert a new layer in the timeline
+Insert ▸ Timeline ▸ Layer Folder	Insert a new layer folder in the timeline
+Insert ▸ Timeline ▸ Frame	Insert frames in the selected layers
+Insert ▸ Timeline ▸ Keyframe	Make keyframes with the same contents as the selected frames
+Insert ▸ Timeline ▸ Blank Keyframe	Create blank keyframes at the selected frames
+Insert ▸ Scene	Add a new scene after the current scene
+Modify ▸ Document...	Change the size and other attributes of the document
+Modify ▸ Convert to Symbol...	Create a new symbol from the selection that can be used in multiple places
+Modify ▸ Break Apart	Break apart the selected objects into their component pieces
+Modify ▸ Bitmap ▸ Swap Bitmap...	Replaces an instance with another bitmap symbol
+Modify ▸ Bitmap ▸ Trace Bitmap...	Convert a bitmap object to curves
+Modify ▸ Symbol ▸ Swap Symbol...	Replaces an instance with another symbol
+Modify ▸ Symbol ▸ Duplicate Symbol...	Replaces an instance with a copy of the selected symbol
+Modify ▸ Shape ▸ Smooth	Smooth the selected lines
+Modify ▸ Shape ▸ Straighten	Straighten the selected lines
+Modify ▸ Shape ▸ Advanced Smooth...	Smooth the selected lines
+Modify ▸ Shape ▸ Advanced Straighten...	Straighten the selected lines
+Modify ▸ Shape ▸ Optimize...	Smooth the selected curves so that they use less resources
+Modify ▸ Shape ▸ Convert Lines to Fills	Convert lines to filled areas
+Modify ▸ Shape ▸ Expand Fill...	Expand or inset the edges of the selected shapes
+Modify ▸ Shape ▸ Soften Fill Edges...	Blend the edges of the selected shapes to transparent
+Modify ▸ Shape ▸ Add Shape Hint	Add a tweening shape hint
+Modify ▸ Shape ▸ Remove All Hints	Remove all the tweening shape hints
+Modify ▸ Combine Objects ▸ Delete Envelope	Delete distort or envelope
+Modify ▸ Combine Objects ▸ Union	Create a union of shapes
+Modify ▸ Combine Objects ▸ Intersect	Create an intersect of shapes
+Modify ▸ Combine Objects ▸ Punch	Create a punch of shapes
+Modify ▸ Combine Objects ▸ Crop	Create a crop of shapes
+Modify ▸ Timeline ▸ Distribute to Layers	Move the selected objects onto their own layers
+Modify ▸ Timeline ▸ Layer Properties...	Edit the properties of the current layer
+Modify ▸ Timeline ▸ Reverse Frames	Reverse selected frames so the animation plays backwards
+Modify ▸ Timeline ▸ Synchronize Symbols	Adjust the symbol first frames to loop continuously across keyframes
+Modify ▸ Timeline ▸ Convert to Keyframes	Convert the selected frames to keyframes
+Modify ▸ Timeline ▸ Clear Keyframe	Delete the selected keyframes
+Modify ▸ Timeline ▸ Convert to Blank Keyframes	Convert selected frames to blank keyframes
+Modify ▸ Timeline ▸ Split Motion	Splits the motion span at the selected frame
+Modify ▸ Timeline ▸ Join Motions	Joins the selected motion spans into a single span
+Modify ▸ Transform ▸ Free Transform	Show handles to rotate, slant, or skew the selection
+Modify ▸ Transform ▸ Distort	Show handles to distort the selection
+Modify ▸ Transform ▸ Envelope	Show handles to envelope the selection
+Modify ▸ Transform ▸ Scale	Show handles to enlarge or shrink the selection
+Modify ▸ Transform ▸ Rotate and Skew	Show handles to rotate or slant the selection
+Modify ▸ Transform ▸ Scale and Rotate...	Scale and/or rotate the selection using numeric values
+Modify ▸ Transform ▸ Rotate 90° CW	Rotate the selection 90 degrees to the right
+Modify ▸ Transform ▸ Rotate 90° CCW	Rotate the selection 90 degrees to the left
+Modify ▸ Transform ▸ Flip Vertical	Flip the selection so it appears upside-down
+Modify ▸ Transform ▸ Flip Horizontal	Flip the selection so that the left and right sides are reversed
+Modify ▸ Transform ▸ Remove Transform	Remove any rotation or scaling from the selected objects
+Modify ▸ Arrange ▸ Bring to Front	Move the selected objects in to the front of their layer
+Modify ▸ Arrange ▸ Bring Forward	Move the selected objects ahead of any overlaping objects
+Modify ▸ Arrange ▸ Send Backward	Move the selected objects behind any overlaping objects
+Modify ▸ Arrange ▸ Send to Back	Move the selected objects to the back of their layer
+Modify ▸ Arrange ▸ Lock	Lock the selected objects so that they cannot be accidentally modified
+Modify ▸ Arrange ▸ Unlock All	Unlock all of the locked objects in the drawing
+Modify ▸ Align ▸ Left	Align selection along the left edge
+Modify ▸ Align ▸ Horizontal Center	Center and align selection horizontally
+Modify ▸ Align ▸ Right	Align selection along the right edge
+Modify ▸ Align ▸ Top	Align selection along the top edge
+Modify ▸ Align ▸ Vertical Center	Center and align selection vertically
+Modify ▸ Align ▸ Bottom	Align selection along the bottom edge
+Modify ▸ Align ▸ Distribute Widths	Distribute widths of selected items
+Modify ▸ Align ▸ Distribute Heights	Distribute heights of selected items
+Modify ▸ Align ▸ Make Same Width	Make seletected items the same width
+Modify ▸ Align ▸ Make Same Height	Make selected items the same height
+Modify ▸ Align ▸ Align to Stage	Align selection to the stage
+Modify ▸ Group	Create a new group object
+Modify ▸ Ungroup	Ungroup the selected group objects
+Text ▸ Font ▸ Font1	Select the Font to be used
+Text ▸ Size ▸ 8	Changes text to 8 point font size
+Text ▸ Size ▸ 9	Changes text to 9 point font size
+Text ▸ Size ▸ 10	Changes text to 10 point font size
+Text ▸ Size ▸ 11	Changes text to 11 point font size
+Text ▸ Size ▸ 12	Changes text to 12 point font size
+Text ▸ Size ▸ 14	Changes text to 14 point font size
+Text ▸ Size ▸ 18	Changes text to 18 point font size
+Text ▸ Size ▸ 24	Changes text to 24 point font size
+Text ▸ Size ▸ 36	Changes text to 36 point font size
+Text ▸ Size ▸ 48	Changes text to 48 point font size
+Text ▸ Size ▸ 72	Changes text to 72 point font size
+Text ▸ Size ▸ 96	Changes text to 96 point font size
+Text ▸ Size ▸ 120	Changes text to 120 point font size
+Text ▸ Style ▸ Bold	Make text bold
+Text ▸ Style ▸ Italic	Make text italic
+Text ▸ Style ▸ Faux Bold	Make text Faux Bold
+Text ▸ Style ▸ Faux Italic	Make text Faux Italic
+Text ▸ Style ▸ Subscript	Make text subscript
+Text ▸ Style ▸ Superscript	Make text superscript
+Text ▸ Align ▸ Align Left	Make text flush left
+Text ▸ Align ▸ Align Center	Make text aligned center
+Text ▸ Align ▸ Align Right	Make text flush right
+Text ▸ Align ▸ Justify	Make text align flush with left and right edges
+Text ▸ Letter Spacing ▸ Increase	Increase the space between letters
+Text ▸ Letter Spacing ▸ Decrease	Reduce the space between letters
+Text ▸ Letter Spacing ▸ Reset	Reset the space between letters to the default
+Text ▸ Scrollable	Toggle Text Field Scrollable Mode
+Text ▸ Check Spelling...	Run Spell Checker
+Text ▸ Spelling Setup...	Open Spell Checker Setup Panel
+Text ▸ Font Embedding...	Open Font Embedding dialog
+Text ▸ TLF Tab Ruler	Show or hide the TLF Tab Ruler
+Commands ▸ Manage Saved Commands...	Modify saved set of commands
+Commands ▸ Run Command...	Run the specified command
+Control ▸ Play	Play
+Control ▸ Rewind	Go to first frame
+Control ▸ Go To End	Go to last frame
+Control ▸ Step Forward One Frame	Step forward one frame
+Control ▸ Step Backward One Frame	Step back one frame
+Control ▸ Test Movie ▸ Test	Run the movie in the selected Player
+Control ▸ Test %s	Run the current scene in test mode
+Control ▸ Clear Publish Cache	Delete ActionScript object files
+Control ▸ Loop Playback	Play the animation in a continuous loop
+Control ▸ Play All Scenes	Play all movie scenes as a continous animation
+Control ▸ Enable Simple Frame Actions	Perform some frame actions when playing the animation
+Control ▸ Enable Simple Buttons	Test the action of buttons in the movie
+Control ▸ Enable Live Preview	Enable Live Preview of Components
+Control ▸ Mute Sounds	Mute the playing of sounds with the animation
+Debug ▸ Debug Movie ▸ Debug	Run the movie in the selected Player and open the debugger
+Debug ▸ Continue	Continue play
+Debug ▸ End Debug Session	Stop the debug session
+Debug ▸ Step In	Step into function
+Debug ▸ Step Over	Step over current line
+Debug ▸ Step Out	Step out of function
+Debug ▸ Remove All Breakpoints	Remove All Breakpoints
+Debug ▸ Begin Remote Debug Session ▸ ActionScript 3.0	Begin remote debug session for AS 3.0
+Debug ▸ Begin Remote Debug Session ▸ ActionScript 2.0	Begin remote debug session for AS 2.0
+Window ▸ Duplicate Window	Open another window for the active document
+Window ▸ Toolbars ▸ Controller	Show or hide the movie playback controller
+Window ▸ Toolbars ▸ Edit Bar	Show or hide the edit bar
+Window ▸ Timeline	Show or hide the animation timeline and layers controls
+Window ▸ Motion Editor	Show or hide the Motion Editor
+Window ▸ Tools	Show or hide the drawing toolbar
+Window ▸ Properties	Show or hide the Property Inspector
+Window ▸ Library	Show the floating library window for this document
+Window ▸ Common Libraries ▸ libraries libraries	Open a library window
+Window ▸ Motion Presets	Show the Motion Presets Panel
+Window ▸ Project	Show or hide the Project panel
+Window ▸ Actions	Show or hide the Actions panel
+Window ▸ Code Snippets	Show or hide the Code Snippets panel
+Window ▸ Behaviors	Reload Behaviors
+Window ▸ Compiler Errors	Show or hide Compiler Errors
+Window ▸ Debug Panels ▸ Debug Console	Show or hide the Debug Console
+Window ▸ Debug Panels ▸ Variables	Show or hide the Variables panel
+Window ▸ Debug Panels ▸ ActionScript 2.0 Debugger	Show or hide the Debugger
+Window ▸ Movie Explorer	Show or hide the Movie Explorer
+Window ▸ Output	Show or hide the Output panel
+Window ▸ Align	Align selected objects to each other or the stage
+Window ▸ Color	Change the current color using RGB, HSB or HEX values
+Window ▸ Info	Show or change the properties and position of the selected object
+Window ▸ Swatches	Select colors from swatches and manage swatches
+Window ▸ Transform	Scale and/or rotate the selection using numeric values
+Window ▸ Component Inspector	Show or change the parameters, bindings, schema of the selected component
+Window ▸ Other Panels ▸ Accessibility	Apply accessibility information to selected objects on the stage
+Window ▸ Other Panels ▸ History	Show or hide the History panel
+Window ▸ Other Panels ▸ Scene	Show or change a list of the scenes in the current movie
+Window ▸ Other Panels ▸ Strings	Show or hide the Strings panel
+Window ▸ Other Panels ▸ Web Services	Show or hide the Web Services panel
+Window ▸ Hide Panels	Show or hide all the panels
+[Test Movie]
+File ▸ New...	Choose a new document to create
+File ▸ Open...	Open an existing document
+File ▸ Open Recent ▸ Recent	Open this document
+File ▸ Close	Close the active document
+File ▸ Close All	Close all documents
+File ▸ Save	Save the active document
+File ▸ Save As...	Save the active document with a new name
+File ▸ Save as Template...	Save the active document as a template
+File ▸ Save All	Save all documents
+File ▸ Page Setup...	Change the paper type and print margins
+File ▸ Print...	Print the active document
+File ▸ Send...	Send a mail message with an attached document
+Edit ▸ Undo	Undo the last action
+Edit ▸ Redo	Redo the previously undone action
+Edit ▸ Cut	Cut the selection and put it on the Clipboard
+Edit ▸ Copy	Copy the selection and put it on the Clipboard
+Edit ▸ Paste	Insert the Clipboard contents
+Edit ▸ Clear	Delete the selection
+Edit ▸ Select All	Select the entire drawing
+Edit ▸ Preferences...	Change various default settings
+Edit ▸ Keyboard Shortcuts...	Customize keyboard shortcuts for menus and tools
+View ▸ Zoom In	Show a smaller area of the drawing with more detail
+View ▸ Zoom Out	Show a larger area of the drawing with less detail
+View ▸ Magnification ▸ 25%	Zoom to 25%
+View ▸ Magnification ▸ 50%	Zoom to 50%
+View ▸ Magnification ▸ 100%	Zoom to 100%
+View ▸ Magnification ▸ 200%	Zoom to 200%
+View ▸ Magnification ▸ 400%	Zoom to 400%
+View ▸ Magnification ▸ 800%	Zoom to 800%
+View ▸ Magnification ▸ Show Frame	Show the entire frame in the window
+View ▸ Magnification ▸ Show All	Show the entire contents of the drawing in the window
+View ▸ Bandwidth Profiler	Show or hide the bandwidth profiler
+View ▸ Streaming Graph	Displays the streaming graph
+View ▸ Frame By Frame Graph	Displays the frame by frame graph
+View ▸ Simulate Download	Simulating streaming while playing the movie
+View ▸ Download Settings ▸ User setting 1	User setting for modem speed
+View ▸ Download Settings ▸ User setting 2	User setting for modem speed
+View ▸ Download Settings ▸ User setting 3	User setting for modem speed
+View ▸ Download Settings ▸ User setting 4	User setting for modem speed
+View ▸ Download Settings ▸ User setting 5	User setting for modem speed
+View ▸ Download Settings ▸ User setting 6	User setting for modem speed
+View ▸ Download Settings ▸ User setting 7	User setting for modem speed
+View ▸ Download Settings ▸ User setting 8	User setting for modem speed
+View ▸ Download Settings ▸ Customize...	Customize dialog for modem speeds
+View ▸ Quality ▸ Low	Set the quality of the playback to low
+View ▸ Quality ▸ Medium	Set the quality of the playback to medium
+View ▸ Quality ▸ High	Set the quality of the playback to high
+View ▸ Show Redraw Regions	Show redraw regions in the movie
+Control ▸ Play	Play
+Control ▸ Rewind	Go to first frame
+Control ▸ Loop	Loop the movie
+Control ▸ Step Forward One Frame	Step forward one frame
+Control ▸ Step Backward One Frame	Step back one frame
+Control ▸ Disable Keyboard Shortcuts	Disable keyboard shortcuts while playing movie
+Debug ▸ Continue	Continue play
+Debug ▸ End Debug Session	Stop the debug session
+Debug ▸ Step In	Step into function
+Debug ▸ Step Over	Step over current line
+Debug ▸ Step Out	Step out of function
+Debug ▸ Toggle Breakpoint	Toggle Breakpoint
+Debug ▸ Remove All Breakpoints	Remove All Breakpoints
+Debug ▸ Begin Remote Debug Session ▸ ActionScript 3.0	Begin remote debug session for AS 3.0
+Debug ▸ Begin Remote Debug Session ▸ ActionScript 2.0	Begin remote debug session for AS 2.0
+Debug ▸ List Objects	Display the objects on the current frame in the Output Panel
+Debug ▸ List Variables	Display the variables currently defined in the Output Panel
+Window ▸ Controller	Show or hide the movie playback controller
+Window ▸ ActionScript 2.0 Debugger	Show or hide the Debugger
+Window ▸ Output	Show or hide the Output panel
+Window ▸ Combine as Tabs	Combine all documents into a single window
+[Script Edit]
+File ▸ New...	Choose a new document to create
+File ▸ Open...	Open an existing document
+File ▸ Open Recent ▸ Recent	Open this document
+File ▸ Close	Close the active document
+File ▸ Close All	Close all documents
+File ▸ Save	Save the active document
+File ▸ Save As...	Save the active document with a new name
+File ▸ Save All	Save all documents
+File ▸ Revert	Revert to the last saved version of the active document
+File ▸ Import Script...	Import a script from a text file
+File ▸ Print...	Print the active document
+File ▸ Exit	Quit the application; prompts to save documents
+Edit ▸ Undo	Undo the last action
+Edit ▸ Redo	Redo the previously undone action
+Edit ▸ Cut	Cut the selection and put it on the Clipboard
+Edit ▸ Copy	Copy the selection and put it on the Clipboard
+Edit ▸ Paste	Insert the Clipboard contents
+Edit ▸ Delete	Delete the selection
+Edit ▸ Select All	Select all text
+Edit ▸ Find and Replace...	Find the specified text in the script
+Edit ▸ Find Again	Repeat the last Find command
+Edit ▸ Go to Line...	Go to a specified line number in the script
+Edit ▸ Indent Code	Indent the selected text
+Edit ▸ Outdent Code	Outdent the selected text
+Edit ▸ Balance Braces	Select the text between surrounding braces
+Edit ▸ Code Collapse ▸ Collapse Between Braces	Collapse the text between surrounding braces
+Edit ▸ Code Collapse ▸ Collapse Selection	Collapse the selected text
+Edit ▸ Code Collapse ▸ Collapse Outside Selection	Collapse the text outside of the selection
+Edit ▸ Code Collapse ▸ Expand Selection	Expand the collapsed selection
+Edit ▸ Code Collapse ▸ Expand All	Expand all
+Edit ▸ Apply /**/ Comment	Apply /* */ Comment
+Edit ▸ Apply // Comment	Apply // Comment
+Edit ▸ Remove Comment	Remove Comment
+Edit ▸ Preferences...	Change various default settings
+Edit ▸ Keyboard Shortcuts...	Customize keyboard shortcuts for menus and tools
+View ▸ Esc Shortcut Keys	Toggle the display of Esc shortcut keys
+View ▸ Hidden Characters	Toggle the display of hidden characters
+View ▸ Line Numbers	Toggle the display of line numbers
+View ▸ Word Wrap	Toggle word wrap
+View ▸ Hide Panels	Show or hide all the panels
+Tools ▸ Auto Format	Reformat the script automatically
+Tools ▸ Check Syntax	Determine whether the script contains syntax errors
+Tools ▸ Show Code Hint	Display a Code Hint applicable to the selection
+Control ▸ Test Movie ▸ Test	Run the movie in the selected Player
+Control ▸ Clear Publish Cache	Delete ActionScript object files
+Debug ▸ Debug Movie ▸ Debug	Run the movie in the selected Player and open the debugger
+Debug ▸ Continue	Continue play
+Debug ▸ End Debug Session	Stop the debug session
+Debug ▸ Step In	Step into function
+Debug ▸ Step Over	Step over current line
+Debug ▸ Step Out	Step out of function
+Debug ▸ Toggle Breakpoint	Toggle Breakpoint
+Debug ▸ Remove Breakpoints in This File	Remove All Breakpoints
+Debug ▸ Remove Breakpoints in All AS Files	Remove Breakpoints in All AS Files
+Debug ▸ Begin Remote Debug Session ▸ ActionScript 3.0	Begin remote debug session for AS 3.0
+Debug ▸ Begin Remote Debug Session ▸ ActionScript 2.0	Begin remote debug session for AS 2.0
+Window ▸ Toolbars ▸ Controller	Show or hide the movie playback controller
+Window ▸ Toolbars ▸ Edit Bar	Show or hide the edit bar
+Window ▸ Timeline	Show or hide the animation timeline and layers controls
+Window ▸ Tools	Show or hide the drawing toolbar
+Window ▸ Properties	Show or hide the Property Inspector
+Window ▸ Library	Show the floating library window for this document
+Window ▸ Common Libraries ▸ libraries	Open a library window
+Window ▸ Motion Presets	Show the Motion Presets Panel
+Window ▸ Project	Show or hide the Project panel
+Window ▸ Actions	Show or hide the Actions panel
+Window ▸ Code Snippets	Show or hide the Code Snippets panel
+Window ▸ Behaviors	Reload Behaviors
+Window ▸ Compiler Errors	Show or hide Compiler Errors
+Window ▸ Debug Panels ▸ Debug Console	Show or hide the Debug Console
+Window ▸ Debug Panels ▸ Variables	Show or hide the Variables panel
+Window ▸ Debug Panels ▸ ActionScript 2.0 Debugger	Show or hide the Debugger
+Window ▸ Movie Explorer	Show or hide the Movie Explorer
+Window ▸ Output	Show or hide the Output panel
+Window ▸ Align	Align selected objects to each other or the stage
+Window ▸ Color	Change the current color using RGB, HSB or HEX values
+Window ▸ Info	Show or change the properties and position of the selected object
+Window ▸ Swatches	Select colors from swatches and manage swatches
+Window ▸ Transform	Scale and/or rotate the selection using numeric values
+Window ▸ Component Inspector	Show or change the parameters, bindings, schema of the selected component
+Window ▸ Other Panels ▸ Accessibility	Apply accessibility information to selected objects on the stage
+Window ▸ Other Panels ▸ History	Show or hide the History panel
+Window ▸ Other Panels ▸ Scene	Show or change a list of the scenes in the current movie
+Window ▸ Other Panels ▸ Strings	Show or hide the Strings panel
+Window ▸ Other Panels ▸ Web Services	Show or hide the Web Services panel
+Window ▸ Hide Panels	Show or hide all the panels
+[Debug Movie]
+File ▸ New...	Choose a new document to create
+File ▸ Open...	Open an existing document
+File ▸ Open Recent ▸ Recent	Open this document
+File ▸ Close	Close the active document
+File ▸ Close All	Close all documents
+File ▸ Exit	Quit the application; prompts to save documents
+Edit ▸ Copy	Copy the selection and put it on the Clipboard
+Edit ▸ Select All	Select all text
+Edit ▸ Find...	Find the specified text in the script
+Edit ▸ Find Again	Repeat the last Find command
+Edit ▸ Go to Line...	Go to a specified line number in the script
+Edit ▸ Preferences...	Change various default settings
+Edit ▸ Keyboard Shortcuts...	Customize keyboard shortcuts for menus and tools
+View ▸ Hidden Characters	Toggle the display of hidden characters
+View ▸ Word Wrap	Toggle word wrap
+View ▸ Hide Panels	Show or hide all the panels
+Debug ▸ Continue	Continue play
+Debug ▸ End Debug Session	Stop the debug session
+Debug ▸ Step In	Step into function
+Debug ▸ Step Over	Step over current line
+Debug ▸ Step Out	Step out of function
+Debug ▸ Toggle Breakpoint	Toggle Breakpoint
+Debug ▸ Remove All Breakpoints	Remove All Breakpoints
+Debug ▸ Begin Remote Debug Session ▸ ActionScript 3.0	Begin remote debug session for AS 3.0
+Debug ▸ Begin Remote Debug Session ▸ ActionScript 2.0	Begin remote debug session for AS 2.0
+Window ▸ Toolbars ▸ Controller	Show or hide the movie playback controller
+Window ▸ Toolbars ▸ Edit Bar	Show or hide the edit bar
+Window ▸ Timeline	Show or hide the animation timeline and layers controls
+Window ▸ Tools	Show or hide the drawing toolbar
+Window ▸ Properties	Show or hide the Property Inspector
+Window ▸ Library	Show the floating library window for this document
+Window ▸ Common Libraries ▸ libraries	Open a library window
+Window ▸ Motion Presets	Show the Motion Presets Panel
+Window ▸ Project	Show or hide the Project panel
+Window ▸ Actions	Show or hide the Actions panel
+Window ▸ Code Snippets	Show or hide the Code Snippets panel
+Window ▸ Behaviors	Reload Behaviors
+Window ▸ Compiler Errors	Show or hide Compiler Errors
+Window ▸ Debug Panels ▸ Debug Console	Show or hide the Debug Console
+Window ▸ Debug Panels ▸ Variables	Show or hide the Variables panel
+Window ▸ Debug Panels ▸ ActionScript 2.0 Debugger	Show or hide the Debugger
+Window ▸ Movie Explorer	Show or hide the Movie Explorer
+Window ▸ Output	Show or hide the Output panel
+Window ▸ Align	Align selected objects to each other or the stage
+Window ▸ Color	Change the current color using RGB, HSB or HEX values
+Window ▸ Info	Show or change the properties and position of the selected object
+Window ▸ Swatches	Select colors from swatches and manage swatches
+Window ▸ Transform	Scale and/or rotate the selection using numeric values
+Window ▸ Component Inspector	Show or change the parameters, bindings, schema of the selected component
+Window ▸ Other Panels ▸ Accessibility	Apply accessibility information to selected objects on the stage
+Window ▸ Other Panels ▸ History	Show or hide the History panel
+Window ▸ Other Panels ▸ Scene	Show or change a list of the scenes in the current movie
+Window ▸ Other Panels ▸ Strings	Show or hide the Strings panel
+Window ▸ Other Panels ▸ Web Services	Show or hide the Web Services panel
+Window ▸ Hide Panels	Show or hide all the panels
+[Actions Panel]
+Reload Code Hints	Reload Code Hints and Script Assist UI Files
+Pin Script	Pin Script
+Close Script	Close Script
+Close All Scripts	Close All Scripts
+Go to Line...	Go to a specified line number in the script
+Find and Replace...	Find the specified text in the script
+Find Again	Repeat the last Find command
+Auto Format	Reformat the script automatically
+Check Syntax	Determine whether the script contains syntax errors
+Show Code Hint	Display a Code Hint applicable to the selection
+Import Script...	Import an ActionScript file to the Script pane
+Export Script...	Export the current script to a text file
+Print...	Print the current script
+Script Assist	Script Assist
+Esc Shortcut Keys	Toggle the display of Esc shortcut keys
+Hidden Characters	Toggle the display of hidden characters
+Line Numbers	Toggle the display of line numbers
+Word Wrap	Toggle word wrap
+Preferences...	Change various default settings

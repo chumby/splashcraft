@@ -1,0 +1,15 @@
+<abc>
+<const name='null'>
+</const>
+</abc>
+<abc>
+<var name='null'>
+</var>
+<function name='null'>
+<info name='z' paramTypes='' paramNames=''/>
+</function>
+<const name='null'>
+</const>
+<var name='null'>
+<metadata/>
+X java.lang.ArrayIndexOutOfBoundsException

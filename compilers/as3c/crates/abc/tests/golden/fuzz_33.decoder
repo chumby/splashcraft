@@ -1,0 +1,107 @@
+version 17 46
+uint 1 -1340507231
+double 1 2.722849207952667E266
+double 2 -0.0
+decimals 0
+ns 1 5 null
+ns 2 8 null
+ns 3 8 null
+ns 4 8 null
+ns 5 24 null
+nsset 1 [null]
+mn 1 27 L[null]
+mn 2 7 Q(null,null)
+mn 3 29 X
+mn 4 7 Q(null,null)
+mn 5 9 M(null,[null])
+method 0
+methodInfo(5,[8],0,80,null,null,null)
+method 1
+methodInfo(0,[1,4,5],0,111,[1],[19],null)
+method 2
+methodInfo(0,[5],0,180,null,null,[0])
+method 3
+methodInfo(2,[4,3,1],0,55,null,null,null)
+method 4
+methodInfo(4,[2,3,0],0,212,null,null,[0,0,0])
+method 5
+methodInfo(5,[3,3,5],0,172,null,null,[0,0,0])
+method 6
+methodInfo(1,null,0,143,null,null,null)
+metadata 0
+metadataInfo(0,0,[0],[0])
+metadata 1
+metadataInfo(1,0,null,null)
+class 0
+startInstance(1,1,true,true,true,[],6,5)
+traitCount(0)
+endInstance()
+startClass(1,6)
+traitCount(3)
+methodTrait(49,1,1,2,null)
+methodTrait(66,0,0,0,null)
+methodTrait(51,1,0,0,null)
+endClass()
+script 0
+startScript(6)
+traitCount(3)
+slotTrait(0,0,0,0,2,7,null)
+classTrait(132,5,2,0,null)
+slotTrait(118,6,0,2,0,0,null)
+endScript()
+script 1
+startScript(2)
+traitCount(4)
+classTrait(196,3,5,0,[1,1])
+classTrait(68,4,1,0,null)
+functionTrait(37,5,2,1,null)
+methodTrait(35,5,0,2,null)
+endScript()
+body 0
+startMethodBody(0,7,4,6,6,0,40)
+startOpcodes(0)
+startExceptions(2)
+exception(26,27,24,8,4)
+exception(12,12,4,5,2)
+target(0)
+OP_label()
+OP_bkpt()
+OP_sxi8()
+OP_subtract()
+target(4)
+OP_coerce_d()
+OP_bitand()
+OP_sxi8()
+OP_sxi16()
+OP_inclocal(3)
+OP_pushconstant(7)
+target(12)
+OP_newclass(17)
+OP_ifgt(24,18)
+OP_inclocal_i(9)
+OP_setlocal2()
+OP_nextname()
+OP_setproperty(-1102510323)
+OP_inclocal_p(74639,36772)
+OP_ifne(-6,39)
+OP_convert_d()
+endOpcodes()
+endExceptions()
+traitCount(3)
+slotTrait(22,1,3,1,4,5,null)
+methodTrait(19,4,4,6,null)
+methodTrait(131,3,5,2,null)
+endMethodBody()
+body 1
+startMethodBody(8,3,9,2,6,0,52)
+startOpcodes(8)
+startExceptions(1)
+exception(33,42,31,4,5)
+OP_pushwith()
+OP_getslot(-161101904)
+OP_setproperty(42095)
+OP_pushfalse()
+OP_declocal(5)
+OP_li8()
+OP_lshift()
+X macromedia.abc.DecoderException

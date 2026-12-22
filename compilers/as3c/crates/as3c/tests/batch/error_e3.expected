@@ -1,0 +1,4 @@
+E /tmp/as3c-golden/error_e3/p/B.as:1:42: [1084] Syntax error: expecting identifier before leftbrace.
+E /tmp/as3c-golden/error_e3/p/B.as:1:42: [1084] Syntax error: expecting rightparen before leftbrace.
+E /tmp/as3c-golden/error_e3/p/B.as:2:1: [1084] Syntax error: expecting rightbrace before end of program.
+DONE false

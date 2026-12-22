@@ -1,0 +1,2 @@
+E	basic_a.as	4	37	1067	Implicit coercion of a value of type String to an unrelated type int.
+E	basic_a.as	4	68	1180	Call to a possibly undefined method Foo.

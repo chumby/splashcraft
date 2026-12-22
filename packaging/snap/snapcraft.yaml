@@ -1,0 +1,77 @@
+# SplashCraft as a snap (Linux). Built from a release binary made on the host: run ./build.sh, which builds the binary, assembles payload/ and runs snapcraft.
+# See packaging/README.md.
+name: splashcraft
+title: SplashCraft
+summary: Authoring tool for SWF animations
+description: |
+  SplashCraft is an authoring tool for SWF animations that reads and writes
+  FLA documents (XFL and binary): drawing, symbols, timelines and tweens,
+  ActionScript 2.0 and 3.0, and publishing to SWF and HTML.
+
+  The settings folder is ~/snap/splashcraft/current/.config/splashcraft (Help >
+  SplashCraft Help shows it and what goes there). splashcraft.mcp is its Model Context
+  Protocol server.
+license: MIT OR Apache-2.0
+adopt-info: splashcraft
+icon: payload/usr/share/icons/hicolor/256x256/apps/splashcraft.png
+base: core24
+grade: devel
+confinement: strict
+
+# Each is packed on its own architecture (build.sh --arch=arm64 --remote=HOST for arm64).
+platforms:
+  amd64:
+  arm64:
+
+apps:
+  splashcraft:
+    command: bin/splashcraft
+    command-chain: [bin/launcher]
+    desktop: usr/share/applications/splashcraft.desktop
+    extensions: [gnome]
+    plugs:
+      - home
+      - removable-media
+      - audio-playback
+      # What a tested movie loads, and the script server (on this computer only).
+      - network
+      - network-bind
+  # The MCP server (`splashcraft mcp`), for MCP clients: JSON-RPC on stdin/stdout. No
+  # desktop launcher, so nothing else writes to stdout.
+  mcp:
+    command: bin/splashcraft mcp
+    plugs:
+      - home
+      - removable-media
+      - desktop
+
+layout:
+  # ALSA (Ruffle's sound in Test Movie) finds its configuration and the PulseAudio plugin
+  # in the snap.
+  /usr/share/alsa:
+    bind: $SNAP/usr/share/alsa
+  /usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/alsa-lib:
+    bind: $SNAP/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/alsa-lib
+
+parts:
+  splashcraft:
+    plugin: dump
+    source: payload
+    stage-packages:
+      - libasound2t64
+      - libasound2-plugins
+    override-build: |
+      craftctl default
+      craftctl set version="$(cat "$CRAFT_PART_SRC/VERSION")"
+    # Only the ALSA -> PulseAudio bridge from libasound2-plugins (its other plugins pull in
+    # FFmpeg, JACK and video codecs, 140 MB); libasound and libpulse come from the GNOME
+    # runtime too. Fonts are the host's (/usr/share/fonts, through the desktop interface).
+    prime:
+      - bin
+      - usr/share/applications
+      - usr/share/icons
+      - usr/share/alsa
+      - usr/lib/*/libasound.so*
+      - usr/lib/*/alsa-lib/libasound_module_pcm_pulse.so
+      - usr/lib/*/alsa-lib/libasound_module_ctl_pulse.so
+      - usr/lib/*/alsa-lib/libasound_module_conf_pulse.so

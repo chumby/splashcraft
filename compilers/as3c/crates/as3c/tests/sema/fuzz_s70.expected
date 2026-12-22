@@ -1,0 +1,4 @@
+E	fuzz_s70.as	5	19	1165	Interface attribute dynamic is invalid.
+E	fuzz_s70.as	7	17	1129	Duplicate interface definition: D.
+E	fuzz_s70.as	7	17	1165	Interface attribute final is invalid.
+E	fuzz_s70.as	6	8	1113	Circular type reference was detected in D.

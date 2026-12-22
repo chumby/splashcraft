@@ -1,0 +1,9 @@
+E /tmp/as3c-golden/flexmeta_errors/Root.as:4:2: IconFile metadata should not be set more than once in a file. Set to both 'a.png' and 'b.png' within /tmp/as3c-golden/flexmeta_errors/Root.as.
+E /tmp/as3c-golden/flexmeta_errors/Root.as:6:2: Duplicate declaration of SkinState 'up'.
+E /tmp/as3c-golden/flexmeta_errors/Root.as:7:2: [HostComponent] must specify a type name.
+E /tmp/as3c-golden/flexmeta_errors/Root.as:10:3: [ArrayElementType] must specify a type name.
+E /tmp/as3c-golden/flexmeta_errors/Root.as:13:7: Skin parts must be public.
+W /tmp/as3c-golden/flexmeta_errors/Root.as:14:3: Variable level ResourceBundle metadata is deprecated.  Please use class level ResourceBundle metadata.
+E /tmp/as3c-golden/flexmeta_errors/Root.as:14:3: A ResourceBundle variable must be typed to mx.resources.ResourceBundle.
+E /tmp/as3c-golden/flexmeta_errors/Root.as:19:23: Multiple constructor definitions found. Constructor may not be defined in <Script/> code.
+DONE false

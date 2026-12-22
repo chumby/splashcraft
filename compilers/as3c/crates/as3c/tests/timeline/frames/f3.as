@@ -1,0 +1,3 @@
+count++;
+gotoAndPlay(1);
+

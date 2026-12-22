@@ -1,0 +1,17 @@
+[package]
+name = "playerglobal"
+description = "SplashCraft's own playerglobal.swc files (SWF Player API declarations for the AS3 compiler), built from Ruffle's AVM2 globals. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+as3c.workspace = true
+as3c-abc.workspace = true
+as3c-syntax.workspace = true
+ide-xfl.workspace = true
+regex.workspace = true
+
+[lints]
+workspace = true

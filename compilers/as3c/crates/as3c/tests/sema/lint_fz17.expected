@@ -1,0 +1,8 @@
+W	lint_fz17.as	1	1	1084	var 's' will be scoped to the default namespace: C0: internal.  It will not be visible outside of this package.
+W	lint_fz17.as	1	1	1106	Empty statement found where block of code expected. Did you type ';' accidentally?
+W	lint_fz17.as	1	1	1110	The constant was not initialized.
+W	lint_fz17.as	1	150	1114	The super() statement will be executed prior to entering this constructor.  Add a call to super() within the constructor if you want to explicitly control when it is executed.
+W	lint_fz17.as	3	114	1008	variable 'x' has no type declaration.
+W	lint_fz17.as	3	127	1086	Migration issue: ActionScript 3.0 iterates over an object's properties within a "for x in target" statement in random order.
+W	lint_fz17.as	3	44	1114	The super() statement will be executed prior to entering this constructor.  Add a call to super() within the constructor if you want to explicitly control when it is executed.
+W	lint_fz17.as	3	84	1084	function 'm2' will be scoped to the default namespace: C1: internal.  It will not be visible outside of this package.

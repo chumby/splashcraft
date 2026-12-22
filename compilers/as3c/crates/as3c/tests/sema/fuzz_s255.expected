@@ -1,0 +1,10 @@
+E	fuzz_s255.as	3	1	1010	The override attribute may be used only on class property definitions.
+E	fuzz_s255.as	4	18	1133	The native attribute can only be used with function definitions.
+E	fuzz_s255.as	4	18	1165	Interface attribute native is invalid.
+E	fuzz_s255.as	7	26	1145	Native methods cannot have a body.
+E	fuzz_s255.as	7	90	1006	A super expression can be used only inside class instance methods.
+E	fuzz_s255.as	7	26	1145	Native methods cannot have a body.
+E	fuzz_s255.as	3	30	1045	Interface IEventDispatcher was not found.
+E	fuzz_s255.as	3	48	1045	Interface K was not found.
+E	fuzz_s255.as	3	77	1132	The attribute final can only be used on a method defined in a class.
+E	fuzz_s255.as	3	77	1157	Interface members cannot be declared public, private, protected, or internal.

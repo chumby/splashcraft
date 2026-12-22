@@ -1,0 +1,4 @@
+E	3	9	1094	Syntax error: A string literal must be terminated before the line break.
+E	7	1	1084	Syntax error: expecting rightbrace before end of program.
+E	7	1	1084	Syntax error: expecting rightbrace before end of program.
+T	(Program@47 (Stmts@6 _ 0 0 0 (Namespace@0 1 _ (Identifier@0 "CONFIG" 0) _) (Import@0 _ (PackageName@0 _ (PackageIds@0 1 (Identifier@0 "__AS3__" 0) (Identifier@0 "vec" 0) (Identifier@0 "Vector" 0)))) (Use@0 _ (Member@0 _ (Get@0 <empty> 0 0 0 (Identifier@0 "AS3" 0)))) (Class@6 0 _ (QualifiedIdentifier@6 "A" 0 0 _) _ _ (Stmts@19 _ 0 0 0 (FunDef@19 _ (FunName@19 <empty> (QualifiedIdentifier@19 "f" 0 0 _)) (FunctionCommon@19 "f$0" #19 (Sig@23 _ _ 1 0) (Stmts@0 _ 0 0 0 (Return@47 _)) 1 0 1 _))))))

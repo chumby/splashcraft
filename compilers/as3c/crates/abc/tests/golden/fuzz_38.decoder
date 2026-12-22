@@ -1,0 +1,124 @@
+version 16 46
+int 1 -960359389
+int 2 522102764
+uint 1 1622986504
+double 1 0.5
+double 2 1.979781323204094E69
+double 3 Infinity
+double 4 NaN
+decimals 0
+string 1 a:b_b
+string 2 \u0000\ufffd
+string 3 :\ufffd\ufffd.\u007f
+string 4 \u007f\u0000$\ufffd
+string 5 .\ufffd\ufffd.\ufffd
+string 6 
+ns 1 8 :\ufffd\ufffd.\u007f
+ns 2 5 .\ufffd\ufffd.\ufffd
+ns 3 8 .\ufffd\ufffd.\ufffd
+ns 4 26 \u0000\ufffd
+ns 5 25 .\ufffd\ufffd.\ufffd
+ns 6 8 
+nsset 1 []
+mn 1 17 S(CONSTANT_RTQnameL)
+mn 2 27 L[]
+mn 3 14 M(:\ufffd\ufffd.\u007f,[])
+mn 4 17 S(CONSTANT_RTQnameL)
+mn 5 29 X
+mn 6 7 Q(.\ufffd\ufffd.\ufffd,:\ufffd\ufffd.\u007f)
+mn 7 7 Q(:\ufffd\ufffd.\u007f,\u0000\ufffd)
+mn 8 9 M(null,[])
+mn 9 7 Q(.\ufffd\ufffd.\ufffd,)
+mn 10 9 M(\u0000\ufffd,[])
+mn 11 7 Q(.\ufffd\ufffd.\ufffd,null)
+method 0
+methodInfo(5,[10,4,3],4,173,[7,12],[25,25],[1,0,6])
+method 1
+methodInfo(0,[7],3,51,null,null,null)
+metadata 0
+metadataInfo(0,6,null,null)
+metadata 1
+metadataInfo(1,2,[0],[3])
+metadata 2
+metadataInfo(2,5,[6,2],[8,2])
+class 0
+startInstance(3,11,true,false,true,[10,3],1,0)
+traitCount(2)
+methodTrait(194,10,5,0,null)
+functionTrait(197,5,9,1,[1])
+endInstance()
+startClass(3,0)
+traitCount(4)
+methodTrait(178,10,5,1,null)
+methodTrait(34,8,1,1,null)
+slotTrait(86,1,5,0,2,11,null)
+methodTrait(35,5,5,0,null)
+endClass()
+class 1
+startInstance(8,0,true,true,false,[9,2],1,4)
+traitCount(3)
+slotTrait(112,11,4,5,2,28,null)
+methodTrait(242,8,2,1,null)
+methodTrait(67,5,3,0,null)
+endInstance()
+startClass(8,0)
+traitCount(2)
+slotTrait(118,2,4,12,0,0,null)
+methodTrait(130,9,9,1,null)
+endClass()
+class 2
+startInstance(8,11,true,false,true,[],0,3)
+traitCount(4)
+methodTrait(115,9,7,1,[2])
+methodTrait(243,6,2,0,[0,1])
+functionTrait(213,12,4,0,[2])
+methodTrait(35,8,3,1,null)
+endInstance()
+startClass(8,0)
+traitCount(0)
+endClass()
+script 0
+startScript(0)
+traitCount(0)
+endScript()
+script 1
+startScript(0)
+traitCount(1)
+classTrait(36,13,2,2,null)
+endScript()
+body 0
+startMethodBody(0,4,8,6,0,0,23)
+startOpcodes(0)
+startExceptions(1)
+exception(10,10,14,5,9)
+OP_initproperty(80285)
+OP_decrement_i()
+OP_getlex(14)
+OP_pushundefined()
+OP_greaterequals()
+OP_kill(10)
+OP_decrement()
+OP_modulo()
+OP_typeof()
+target(14)
+OP_ifstrictne(33,18)
+OP_convert_m()
+OP_sxi1()
+OP_bitxor()
+OP_increment_p(11)
+endOpcodes()
+endExceptions()
+traitCount(2)
+functionTrait(21,14,8,0,null)
+methodTrait(178,3,5,1,null)
+endMethodBody()
+body 1
+startMethodBody(0,9,8,9,6,0,59)
+startOpcodes(0)
+startExceptions(1)
+exception(24,32,29,14,5)
+OP_sxi1()
+OP_lshift()
+OP_callstatic(17601,92712)
+OP_multiply()
+X macromedia.abc.DecoderException

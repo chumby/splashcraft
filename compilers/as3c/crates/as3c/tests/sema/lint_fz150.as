@@ -1,0 +1,5 @@
+package { import flash.display.*; import flash.text.*; import flash.media.*; import flash.events.*; import flash.system.System; import flash.display.*; import flash.utils.*; class C0 { function C0(r:Error, p:Array) { b.addEventListener('x', f); if (mc) { for (var c in 0) ; } return getTimer(this - _level0, flash); } static function onSoundComplete(q:Number):Function {  } } }
+import flash.display.*; import flash.text.*; import flash.media.*; import flash.events.*; import flash.events.*; import flash.utils.*; import flash.system.System;
+class C1 extends MovieClip { public function C1() { try { if ([1,2] != int(arr--)) ; } catch (e:Class) { try { _level0.foo = c--; } catch (e) { eval; } } return; function m4(p:Function, p:Class):void { h; } } private var flash:Boolean = (new RegExp() ? typeof flash * new Object(g, [1,2]) : this._rotation); static function m3() {  } function m1(r:Class, ...rest):Boolean {  } public var b:Array = NaN is c + a.foo < g.split in [1,2]; }
+try { if (x = f) ; } catch (e:Number) { for (var _level0 in Date(eval(b.play))) ; }
+if (f) { s.onLoad = s++; }

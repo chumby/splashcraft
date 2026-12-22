@@ -1,0 +1,143 @@
+version 16 46
+int 1 904277178
+int 2 161677263
+int 3 -2019431446
+uint 1 1758155214
+uint 2 947259916
+uint 3 -158572807
+double 1 0.5
+double 2 -1.6394427788914627E-271
+decimals 0
+string 1 y.$$_
+string 2 y
+string 3 $aa$zb
+string 4 \ufffd\ufffd.\u007f\ufffd
+string 5 .A\ufffd\ufffd\ufffd\ufffd
+string 6 \ufffd
+string 7 b:zayx
+string 8 ab
+string 9 :ycyxz
+string 10 A
+nsset 1 [null,null,null]
+mn 1 14 M(y.$$_,null)
+method 0
+methodInfo(1,[0,1],10,206,[0],[21],[3,6])
+method 1
+methodInfo(1,null,9,244,null,null,null)
+method 2
+methodInfo(0,[1],11,253,[0,0],[22,29],[0])
+method 3
+methodInfo(1,[1,1,1],12,182,null,null,[0,8,0])
+method 4
+methodInfo(1,[0,1,1],11,0,null,null,null)
+method 5
+methodInfo(1,[1],0,23,null,null,null)
+metadata 0
+metadataInfo(0,9,null,null)
+class 0
+startInstance(1,1,false,false,false,[0,1],3,0)
+traitCount(3)
+methodTrait(17,4,4,2,null)
+classTrait(84,1,1,2,[0,0])
+methodTrait(2,1,6,5,null)
+endInstance()
+startClass(1,5)
+traitCount(1)
+slotTrait(64,1,0,1,0,0,[0])
+endClass()
+class 1
+startInstance(1,4,true,false,true,[0],4,0)
+traitCount(0)
+endInstance()
+startClass(1,3)
+traitCount(3)
+methodTrait(162,1,1,1,null)
+slotTrait(160,0,2,1,2,27,null)
+classTrait(148,1,5,2,null)
+endClass()
+class 2
+startInstance(1,1,true,true,true,[],2,0)
+traitCount(4)
+methodTrait(178,1,9,5,null)
+functionTrait(133,1,1,2,null)
+slotTrait(128,1,5,1,3,13,null)
+slotTrait(54,2,0,0,1,25,null)
+endInstance()
+startClass(1,0)
+traitCount(2)
+functionTrait(245,1,4,3,null)
+functionTrait(149,1,6,5,null)
+endClass()
+script 0
+startScript(3)
+traitCount(0)
+endScript()
+script 1
+startScript(3)
+traitCount(3)
+slotTrait(86,1,1,1,3,9,[0])
+classTrait(180,1,4,2,null)
+methodTrait(163,1,7,5,null)
+endScript()
+body 0
+startMethodBody(0,6,6,3,2,0,23)
+startOpcodes(0)
+startExceptions(0)
+OP_ifeq(34,4)
+OP_setlocal1()
+OP_urshift()
+OP_newcatch(15)
+OP_ifle(39,12)
+OP_bitand()
+OP_dup()
+OP_decrement_i()
+OP_iflt(-4,19)
+OP_decrement()
+OP_in()
+OP_esc_xattr()
+OP_subtract()
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()
+body 1
+startMethodBody(4,0,2,1,2,0,9)
+startOpcodes(4)
+startExceptions(2)
+exception(7,6,1,1,1)
+exception(0,4,7,0,1)
+target(0)
+OP_getsuper(28821)
+target(4)
+OP_kill(9)
+target(6)
+OP_returnvoid()
+target(7)
+OP_bitxor()
+OP_greaterthan()
+endOpcodes()
+endExceptions()
+traitCount(2)
+methodTrait(225,1,8,5,null)
+methodTrait(241,1,5,3,null)
+endMethodBody()
+body 2
+startMethodBody(3,4,6,8,1,0,19)
+startOpcodes(3)
+startExceptions(1)
+exception(14,17,16,1,0)
+OP_lshift()
+OP_pushbyte(11)
+OP_newcatch(3185)
+OP_setslot(51001)
+OP_inclocal_i(12)
+OP_coerce_u()
+OP_hasnext()
+target(14)
+OP_findproperty(41838)
+OP_throw()
+endOpcodes()
+endExceptions()
+traitCount(1)
+methodTrait(194,1,1,0,[0,0])
+endMethodBody()

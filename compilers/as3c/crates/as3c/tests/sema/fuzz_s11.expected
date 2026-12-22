@@ -1,0 +1,4 @@
+E	fuzz_s11.as	12	17	1129	Duplicate interface definition: I.
+E	fuzz_s11.as	12	17	1165	Interface attribute final is invalid.
+E	fuzz_s11.as	3	12	1113	Circular type reference was detected in I.
+E	fuzz_s11.as	12	17	1113	Circular type reference was detected in I.

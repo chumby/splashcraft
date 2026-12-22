@@ -1,0 +1,127 @@
+version 16 46
+int 1 2060988278
+int 2 -131975185
+int 3 -992290091
+uint 1 -1180425623
+double 1 1.0
+double 2 Infinity
+double 3 -1.7392374074435506E244
+double 4 1.0
+decimals 0
+string 1 $xba_
+ns 1 8 $xba_
+ns 2 25 null
+ns 3 23 $xba_
+mn 1 15 S($xba_)
+mn 2 7 Q(null,$xba_)
+mn 3 15 S($xba_)
+mn 4 7 Q($xba_,$xba_)
+mn 5 7 X
+mn 6 13 Q($xba_,$xba_)
+method 0
+methodInfo(3,[1,3,0],1,138,[1,1],[11,13],[2,0,1])
+method 1
+methodInfo(2,null,1,198,null,null,null)
+method 2
+methodInfo(9,[4,2,7],1,235,[1],[11],[4,1,1])
+method 3
+methodInfo(5,[5],1,97,null,null,null)
+method 4
+methodInfo(2,[1,2],3,229,null,null,[2,2])
+metadata 0
+metadataInfo(0,1,null,null)
+metadata 1
+metadataInfo(1,1,[4],[1])
+metadata 2
+metadataInfo(2,1,[1,1],[0,1])
+script 0
+startScript(2)
+traitCount(4)
+slotTrait(112,4,5,4,0,0,[1,1])
+slotTrait(208,1,4,5,4,0,[1,2])
+slotTrait(208,4,2,2,0,0,null)
+slotTrait(214,3,5,1,0,0,null)
+endScript()
+script 1
+startScript(4)
+traitCount(4)
+slotTrait(112,4,5,4,1,4,[2])
+methodTrait(17,2,5,2,null)
+methodTrait(145,2,9,4,null)
+slotTrait(86,5,5,6,1,18,[0])
+endScript()
+body 0
+startMethodBody(0,6,4,1,6,0,21)
+startOpcodes(0)
+startExceptions(2)
+exception(5,4,1,6,1)
+exception(5,13,10,0,5)
+OP_nextvalue()
+target(1)
+OP_newcatch(13)
+OP_hasnext()
+target(4)
+OP_debug(1,7,202,4)
+OP_ifngt(4,13)
+target(13)
+OP_call(61117)
+target(17)
+OP_newactivation()
+OP_convert_o()
+OP_bitxor()
+OP_throw()
+endOpcodes()
+endExceptions()
+traitCount(2)
+slotTrait(0,2,4,6,0,0,null)
+methodTrait(33,3,4,2,null)
+endMethodBody()
+body 1
+startMethodBody(4,2,7,7,5,0,66)
+startOpcodes(4)
+startExceptions(1)
+exception(12,56,55,3,5)
+OP_nextvalue()
+OP_finddef(2018168686)
+OP_ifle(1,11)
+OP_negate_i()
+target(12)
+OP_iffalse(-31,16)
+OP_getlocal(3)
+OP_pushundefined()
+OP_newarray(-1945397780)
+OP_getslot(7077)
+OP_bkptline()
+OP_ifstrictne(5,34)
+OP_istype(86673)
+OP_sxi1()
+target(39)
+OP_greaterthan()
+OP_pushtrue()
+OP_deleteproperty(15186)
+OP_bitnot()
+OP_getlocal0()
+OP_negate()
+OP_setslot(-2059839609)
+OP_callsuper(9,4)
+target(56)
+OP_pushbyte(172)
+OP_pushdouble(1427163995)
+OP_esc_xelem()
+OP_setlocal2()
+endOpcodes()
+endExceptions()
+traitCount(0)
+endMethodBody()
+body 2
+startMethodBody(0,3,5,2,0,0,0)
+startOpcodes(0)
+startExceptions(0)
+endOpcodes()
+endExceptions()
+traitCount(4)
+slotTrait(160,4,5,5,0,0,null)
+methodTrait(113,2,4,0,null)
+slotTrait(16,2,0,1,3,5,null)
+slotTrait(176,2,1,0,2,29,null)
+endMethodBody()

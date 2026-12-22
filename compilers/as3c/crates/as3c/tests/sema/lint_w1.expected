@@ -1,0 +1,36 @@
+W	lint_w1.as	6	13	1008	variable 'a' has no type declaration.
+W	lint_w1.as	6	13	1084	var 'a' will be scoped to the default namespace: W1: internal.  It will not be visible outside of this package.
+W	lint_w1.as	7	13	1084	var 'b' will be scoped to the default namespace: W1: internal.  It will not be visible outside of this package.
+W	lint_w1.as	8	18	1084	function 'f' will be scoped to the default namespace: W1: internal.  It will not be visible outside of this package.
+W	lint_w1.as	8	20	1008	parameter 'x' has no type declaration.
+W	lint_w1.as	8	28	1008	return value for function 'f' has no type declaration.
+W	lint_w1.as	9	25	1114	The super() statement will be executed prior to entering this constructor.  Add a call to super() within the constructor if you want to explicitly control when it is executed.
+W	lint_w1.as	10	17	1092	Negative value used where a uint (non-negative) value is expected.
+W	lint_w1.as	11	17	1008	variable 'o' has no type declaration.
+W	lint_w1.as	14	17	1096	Illogical comparison with null.  Variables of type Number cannot be null.
+W	lint_w1.as	15	17	1098	Illogical comparison with NaN.  This statement always evaluates to false.
+W	lint_w1.as	16	22	1008	variable 'k' has no type declaration.
+W	lint_w1.as	16	28	1086	Migration issue: ActionScript 3.0 iterates over an object's properties within a "for x in target" statement in random order.
+W	lint_w1.as	18	16	3551	Appending text to a TextField using += is many times slower than using the TextField.appendText() method.
+W	lint_w1.as	20	17	1008	variable 'd' has no type declaration.
+W	lint_w1.as	20	21	3575	Date(x) behaves the same as new Date().toString(). To cast a value to type Date use "x as Date" instead of Date(x).
+W	lint_w1.as	21	17	1008	variable 'arr' has no type declaration.
+W	lint_w1.as	21	23	1112	Array(x) behaves the same as new Array(x).  To cast a value to type Array use the expression x as Array instead of Array(x).
+W	lint_w1.as	22	17	1008	variable 's' has no type declaration.
+W	lint_w1.as	22	21	1044	Migration issue: Array.toString() handling of null and undefined elements has changed.
+W	lint_w1.as	23	17	1100	Assignment within conditional.  Did you mean == instead of =?
+W	lint_w1.as	24	20	1106	Empty statement found where block of code expected. Did you type ';' accidentally?
+W	lint_w1.as	25	13	1082	Migration issue: Method f will behave differently in ActionScript 3.0 due to the change in scoping for the this keyword. See the entry for warning 1083 for additional information.
+W	lint_w1.as	25	13	3553	Function value used where type void was expected.  Possibly the parentheses () are missing after this function reference.
+W	lint_w1.as	27	16	1058	Migration issue: The property _x is no longer supported.  Use the DisplayObject.x property instead..
+W	lint_w1.as	29	17	1008	variable 'q' has no type declaration.
+W	lint_w1.as	29	25	3573	Migration issue: The ActionScript 2.0 XML class has been renamed XMLDocument.
+W	lint_w1.as	30	24	1008	return value for function 'g' has no type declaration.
+W	lint_w1.as	31	17	1008	variable 'gg' has no type declaration.
+W	lint_w1.as	32	19	3555	The instanceof operator is deprecated, use the is operator instead.
+W	lint_w1.as	34	55	3590	Null used where a Boolean value was expected.  The expression will be type coerced to Boolean.
+W	lint_w1.as	35	25	1090	Migration issue: The onLoad event handler is not triggered automatically by Flash Player at run time in ActionScript 3.0.  You must first register this handler for the event using addEventListener ( 'load', callback_handler).
+W	lint_w1.as	38	14	1008	parameter 'a' has no type declaration.
+W	lint_w1.as	38	17	1008	parameter 'a' has no type declaration.
+W	lint_w1.as	38	17	3583	More than one argument named 'a' specified.  References to that argument will always resolve to the last one.
+W	lint_w1.as	38	18	1008	return value for function 'top' has no type declaration.

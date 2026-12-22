@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!-- A SplashCraft built-in behavior (Behaviors panel), used when the settings folder has no
+     Behaviors folder. -->
+<flash_behavior version="1.0">
+	<behavior_definition dialogID="mc_load-dialog" category="Movieclip" name="Load External Movie Clip" class="frame, movieclip, button">
+		<properties>
+			<property id="url" default='movie.swf'/>
+			<property id="target" default='this'/>
+		</properties>
+		<dialog id="mc_load-dialog" title="Load External Movie Clip" buttons="accept, cancel">
+			<vbox>
+				<label value="URL of the SWF or JPEG file:" control="url"/>
+				<textbox id="url" literal="true" size="40" required="true"/>
+				<label value="Movie clip to load it into:" control="target"/>
+				<targetlist id="target" class="movieclip"/>
+			</vbox>
+		</dialog>
+		<actionscript>
+<![CDATA[
+	//Load External Movie Clip Behavior
+	$target$.loadMovie($url$);
+	//End Behavior
+]]>
+		</actionscript>
+	</behavior_definition>
+</flash_behavior>

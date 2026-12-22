@@ -1,0 +1,3 @@
+E /tmp/as3c-golden/embed/app/Main.as:12:3: unable to resolve 'missing.png' for transcoding
+E /tmp/as3c-golden/embed/app/Main.as:12:3: Unable to transcode missing.png.
+DONE false

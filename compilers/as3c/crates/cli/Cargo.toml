@@ -1,0 +1,19 @@
+[package]
+name = "as3c-cli"
+description = "Command line for the as3c ActionScript 3 compiler"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "as3c"
+path = "src/main.rs"
+
+[dependencies]
+as3c.workspace = true
+as3c-abc.workspace = true
+as3c-syntax.workspace = true
+
+[lints]
+workspace = true

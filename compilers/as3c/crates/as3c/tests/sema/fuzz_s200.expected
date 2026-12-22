@@ -1,0 +1,12 @@
+E	fuzz_s200.as	4	19	1165	Interface attribute dynamic is invalid.
+E	fuzz_s200.as	2	18	1017	The definition of base class MovieClip was not found.
+E	fuzz_s200.as	2	126	1007	A super statement can be used only inside class instance constructors.
+E	fuzz_s200.as	4	30	1045	Interface J was not found.
+E	fuzz_s200.as	4	34	1192	The static attribute is not allowed on namespace definitions.
+E	fuzz_s200.as	4	51	1166	Namespace declarations are not permitted in interfaces.
+E	fuzz_s200.as	4	236	1166	Namespace declarations are not permitted in interfaces.
+E	fuzz_s200.as	4	84	1160	The native attribute cannot be used in interface definitions.
+E	fuzz_s200.as	4	127	1125	Methods defined in an interface must not have a body.
+E	fuzz_s200.as	4	127	1023	Incompatible override.
+E	fuzz_s200.as	4	127	1021	Duplicate function definition.
+E	fuzz_s200.as	4	182	1139	Variable declarations are not permitted in interfaces.
