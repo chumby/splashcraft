@@ -22,6 +22,9 @@ version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)
 work="$root/target/flatpak"
 out="$root/target/packages"
 mkdir -p "$work" "$out"
+# A repository without its config is what CI's Rust cache leaves of an earlier run's (it drops
+# files from target/ and keeps the folders); flatpak can't export into it, so start a new one.
+[ -f "$work/repo/config" ] || rm -rf "$work/repo"
 # flatpak-builder keeps its cache (.flatpak-builder) in the current folder.
 cd "$work"
 for arch in "$@"; do
