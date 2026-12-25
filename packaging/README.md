@@ -117,6 +117,23 @@ in the computer's own programs through the portal; a program named in Preference
 started. The settings folder is `~/.var/app/com.blueocty.SplashCraft/config/splashcraft`;
 the MCP server is `flatpak run com.blueocty.SplashCraft mcp`.
 
+### AppImage
+
+```sh
+sudo apt install squashfs-tools              # once
+packaging/appimage/build.sh                  # target/packages/splashcraft-<version>-<arch>.AppImage
+chmod +x splashcraft-0.1.0-x86_64.AppImage && ./splashcraft-0.1.0-x86_64.AppImage
+```
+
+One file that runs without being installed: the binary from `build-binaries.sh` with its
+desktop file, icons, file types and AppStream metainfo in a squashfs, behind the AppImage
+project's static runtime (a pinned release, checked against its hash; both architectures are
+made on either). It isn't confined: the settings folder, the fonts and the computer's programs
+are those of the .deb. As there, libasound is the computer's own, and sound needs
+`pipewire-alsa` or `libasound2-plugins`. The runtime mounts the file with FUSE; where there is
+none (a container), `--appimage-extract-and-run` as the first argument runs it all the same.
+The MCP server is `splashcraft-<version>-<arch>.AppImage mcp`.
+
 ### Snap
 
 `packaging/snap/` packs a strict-confinement snap (`core24`, GNOME extension) for amd64 and

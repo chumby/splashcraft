@@ -33,8 +33,8 @@ On Linux, the window needs the Wayland and xkbcommon development files
 (`sudo apt install libxkbcommon-dev libwayland-dev` on Debian and Ubuntu) and sound needs
 ALSA's (`libasound2-dev`). Everything else is Rust.
 
-Packages (deb, rpm, Flatpak, snap, the Windows installer, the macOS app) are built by the
-scripts in [`packaging/`](packaging/README.md).
+Packages (deb, rpm, AppImage, Flatpak, snap, the Windows installer, the macOS app) are built
+by the scripts in [`packaging/`](packaging/README.md).
 
 ## Checks
 

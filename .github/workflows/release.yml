@@ -25,10 +25,12 @@ jobs:
         with: { toolchain: "${{ env.RUST }}", targets: "aarch64-unknown-linux-gnu, x86_64-pc-windows-gnu" }
       - uses: Swatinem/rust-cache@v2
       - uses: mlugg/setup-zig@v2
-      - run: sudo apt-get update && sudo apt-get install -y wixl zip
+      - run: sudo apt-get update && sudo apt-get install -y wixl zip squashfs-tools
       - run: cargo install --locked cargo-zigbuild cargo-deb cargo-generate-rpm
       - name: Linux binaries, .deb and .rpm (x86_64 and arm64)
         run: packaging/linux/build-binaries.sh && packaging/linux/build-packages.sh
+      - name: AppImages (x86_64 and arm64)
+        run: packaging/appimage/build.sh
       - name: Windows .zip and .msi
         env:
           JSIGN_STORETYPE: ${{ secrets.JSIGN_STORETYPE }}
@@ -48,6 +50,7 @@ jobs:
           path: |
             target/packages/*.deb
             target/packages/*.rpm
+            target/packages/*.AppImage
             target/packages/*.zip
             target/packages/*.msi
 

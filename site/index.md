@@ -14,6 +14,6 @@ AVM1 and AVM2 bytecode, and decompiles scripts back into ActionScript.
 ![SplashCraft editing a clock movie: the stage, the timeline, the Scripts panel and the Properties panel](screenshot.png)
 
 - [Download]({{ site.github.repository_url }}/releases/latest): Windows installer, macOS app,
-  Linux packages (deb, rpm)
+  Linux packages (deb, rpm, AppImage, Flatpak, snap)
 - [User guide]({{ "/guide/" | relative_url }})
 - [Source code]({{ site.github.repository_url }}), licensed under MIT or Apache 2.0

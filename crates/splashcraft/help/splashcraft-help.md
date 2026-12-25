@@ -1472,7 +1472,8 @@ how much video data it holds.
 On Linux, SplashCraft plays sound through ALSA's default device. If every movie is silent
 (Raspberry Pi OS, for one, sends that device straight to the sound card, which the sound server
 holds), install `pipewire-alsa` (or `libasound2-plugins` with PulseAudio). The .deb and .rpm
-packages recommend it, so a normal install brings it in; the snap and Flatpak need nothing.
+packages recommend it, so a normal install brings it in; with the AppImage, install it yourself. The snap and Flatpak
+need nothing.
 
 ## Edit Envelope
 
@@ -2763,6 +2764,8 @@ starts it as a local ("stdio") server.
 ```
 claude mcp add splashcraft -- /path/to/splashcraft mcp
 ```
+
+With the AppImage, give its full path in place of `/path/to/splashcraft`.
 
 With the snap installed, the server is its own command, `splashcraft.mcp`:
 
