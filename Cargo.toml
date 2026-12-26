@@ -38,7 +38,7 @@ exclude = ["third_party/ruffle"]
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.88"
-version = "0.2.0"
+version = "0.2.1"
 
 [workspace.dependencies]
 # The clocks, which panic in a browser when they are the standard library's.

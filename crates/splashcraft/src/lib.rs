@@ -191,7 +191,7 @@ fn outside_clip(ctx: &egui::Context, system: bool, ours: bool) -> Option<session
 /// The product name shown to users (PLAN, naming note).
 pub const PRODUCT: &str = "SplashCraft";
 
-/// The window title's product part: the name and version, e.g. "SplashCraft 0.2.0".
+/// The window title's product part: the name and version, e.g. "SplashCraft 0.2.1".
 pub const PRODUCT_TITLE: &str = concat!("SplashCraft ", env!("CARGO_PKG_VERSION"));
 
 /// A document a command carries (Library ▸ Paste's source), equal when it is the same one.

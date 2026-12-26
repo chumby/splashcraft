@@ -6,6 +6,7 @@ use crate::string::{Integer, SwfStrExt as _, Units, WStr, WString};
 use crate::tag_utils::SwfMovie;
 use gc_arena::Collect;
 use quick_xml::{Reader, escape::escape, events::Event};
+use ruffle_common::xml::{TextRuns, XmlPiece};
 use ruffle_wstr::utils::{swf_is_ascii_hexdigit, swf_is_newline, swf_is_whitespace};
 use std::borrow::Cow;
 use std::cmp::{Ordering, min};
@@ -775,6 +776,8 @@ impl FormatSpans {
         reader_config.expand_empty_elements = true;
         reader_config.check_end_names = false;
         reader_config.allow_unmatched_ends = true;
+        reader_config.allow_dangling_amp = true;
+        let mut runs = TextRuns::default();
 
         fn class_name_to_selector(class: &WStr) -> WString {
             let mut selector = WString::from_utf8(".");
@@ -799,8 +802,8 @@ impl FormatSpans {
         }
 
         loop {
-            match reader.read_event() {
-                Ok(Event::Start(ref e)) => {
+            match runs.next(|| reader.read_event()) {
+                Ok(XmlPiece::Event(Event::Start(ref e))) => {
                     let tag_name = &e.name().into_inner().to_ascii_lowercase()[..];
                     let attributes: Result<Vec<_>, _> = e.attributes().with_checks(false).collect();
                     let attributes = match attributes {
@@ -1080,8 +1083,8 @@ impl FormatSpans {
                     opened_buffer.extend(tag_name);
                     format_stack.push(format);
                 }
-                Ok(Event::Text(e)) if !e.is_empty() => 'text: {
-                    let e = decode_to_wstr(&e.into_inner());
+                Ok(XmlPiece::Text(e)) if !e.is_empty() => 'text: {
+                    let e = decode_to_wstr(&e);
                     let e = process_html_entity(&e).unwrap_or(e);
                     let format = format_stack.last().unwrap().clone();
                     if let Some(TextDisplay::None) = format.display {
@@ -1102,7 +1105,7 @@ impl FormatSpans {
                     text.push_str(&e);
                     spans.push(TextSpan::with_length_and_format(e.len(), &format));
                 }
-                Ok(Event::End(e)) => {
+                Ok(XmlPiece::Event(Event::End(e))) => {
                     let tag_name = &e.name().into_inner().to_ascii_lowercase()[..];
                     // Check for a mismatch.
                     match opened_starts.last() {
@@ -1171,7 +1174,7 @@ impl FormatSpans {
                     }
                     format_stack.pop();
                 }
-                Ok(Event::Eof) => break,
+                Ok(XmlPiece::Event(Event::Eof)) => break,
                 Err(e) => {
                     tracing::warn!("Error while parsing HTML: {}", e);
                     break;
