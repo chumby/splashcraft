@@ -383,16 +383,25 @@ impl<'gc> Avm2<'gc> {
     /// SplashCraft: an error event the player dispatched that nothing listened to, traced in
     /// debug mode as the authoring tool's player does ("Error #2044: Unhandled ioError:.
     /// text=…"), with where its dispatcher was made.
-    fn splashcraft_unhandled(
+    pub fn splashcraft_unhandled(
         activation: &mut Activation<'_, 'gc>,
         event: EventObject<'gc>,
         target: Object<'gc>,
     ) {
-        if activation.context.player_mode != PlayerMode::Debug {
+        let errorevent = activation.avm2().classes().errorevent;
+        let uncaught = activation.avm2().classes().uncaughterrorevent;
+        let is =
+            |class: ClassObject<'gc>| Value::from(event).is_of_type(class.inner_class_definition());
+        if !is(errorevent) || is(uncaught) {
             return;
         }
-        let errorevent = activation.avm2().classes().errorevent;
-        if !Value::from(event).is_of_type(errorevent.inner_class_definition()) {
+        // To the movie of what sent it, as an error.
+        let sender = (target.as_loader_info_object()).and_then(|info| info.loader());
+        let sender = sender.map_or(target, Object::from).as_display_object();
+        let movie = sender.map_or(*activation.context.root_swf, |object| object.movie());
+        if events::dispatch_uncaught_error(activation, movie, event.into())
+            || activation.context.player_mode != PlayerMode::Debug
+        {
             return;
         }
         // A Loader's or Sound's missing file: what legacy 5.5's Test Movie prints for it, with a
@@ -415,10 +424,11 @@ impl<'gc> Avm2<'gc> {
         ));
         let list = target
             .get_slot(crate::avm2::globals::slots::flash_events_event_dispatcher::DISPATCH_LIST);
-        if let Some(origin) = list
-            .as_object()
-            .and_then(|o| o.as_dispatch_object())
-            .and_then(|d| d.origin())
+        if target.as_display_object().is_none()
+            && let Some(origin) = list
+                .as_object()
+                .and_then(|o| o.as_dispatch_object())
+                .and_then(|d| d.origin())
         {
             origin.display(&mut out);
         }
@@ -744,10 +754,28 @@ impl<'gc> Avm2<'gc> {
     #[inline(never)]
     pub fn uncaught_error(
         activation: &mut Activation<'_, 'gc>,
-        _display_object: Option<DisplayObject<'gc>>,
+        display_object: Option<DisplayObject<'gc>>,
         error: Error<'gc>,
         extra_info: &str,
     ) {
+        let movie = display_object.map(|object| object.movie());
+        Self::uncaught_error_in(activation, movie, error, extra_info);
+    }
+
+    /// SplashCraft: the same for an error in code of `movie`, the root movie if none.
+    pub fn uncaught_error_in(
+        activation: &mut Activation<'_, 'gc>,
+        movie: Option<SwfMovie<'gc>>,
+        error: Error<'gc>,
+        extra_info: &str,
+    ) {
+        let movie = movie.unwrap_or(*activation.context.root_swf);
+        if let Some(thrown) = error.as_avm_error()
+            && events::dispatch_uncaught_error(activation, movie, thrown)
+        {
+            return;
+        }
+
         // Flash Player traces uncaught errors, but when trace is disabled
         // (e.g. release mode), FP doesn't stringify the error for the second
         // time, which is observable.
@@ -759,8 +787,6 @@ impl<'gc> Avm2<'gc> {
         // This will print the properly formatted error
         let stringified = error.to_string(activation);
         tracing::error!("{}: {}", extra_info, stringified);
-
-        // TODO: push the error onto `loaderInfo.uncaughtErrorEvents`
     }
 }
 

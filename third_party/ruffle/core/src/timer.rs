@@ -161,9 +161,9 @@ impl<'gc> Timers<'gc> {
                     match run_closure() {
                         Ok(v) => v.coerce_to_boolean(),
                         Err(err) => {
-                            Avm2::uncaught_error(
+                            Avm2::uncaught_error_in(
                                 &mut avm2_activation,
-                                None, // TODO do we need to set this?
+                                closure.map(|f| f.executable().as_method().owner_movie()),
                                 err,
                                 "Error in AVM2 timer callback",
                             );

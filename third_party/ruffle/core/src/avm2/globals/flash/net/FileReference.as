@@ -80,6 +80,7 @@ package flash.net {
             uploadDataFieldName:String = "Filedata",
             testUpload:Boolean = false
         ):void {
+            this.name; // an error if no file was chosen
             stub_method("flash.net.FileReference", "upload");
         }
 

@@ -1,34 +1,53 @@
 package flash.net {
     public final class NetStreamInfo {
-        private var _audioBufferByteLength:Number;
-        private var _audioBufferLength:Number;
-        private var _audioByteCount:Number;
-        private var _audioBytesPerSecond:Number;
-        private var _audioLossRate:Number;
-        private var _byteCount:Number;
-        private var _currentBytesPerSecond:Number;
-        private var _dataBufferByteLength:Number;
-        private var _dataBufferLength:Number;
-        private var _dataByteCount:Number;
-        private var _dataBytesPerSecond:Number;
-        private var _droppedFrames:Number;
+        private var _audioBufferByteLength:Number = 0;
+        private var _audioBufferLength:Number = 0;
+        private var _audioByteCount:Number = 0;
+        private var _audioBytesPerSecond:Number = 0;
+        private var _audioLossRate:Number = 0;
+        private var _byteCount:Number = 0;
+        private var _currentBytesPerSecond:Number = 0;
+        private var _dataBufferByteLength:Number = 0;
+        private var _dataBufferLength:Number = 0;
+        private var _dataByteCount:Number = 0;
+        private var _dataBytesPerSecond:Number = 0;
+        private var _droppedFrames:Number = 0;
         private var _isLive:Boolean;
-        private var _maxBytesPerSecond:Number;
+        private var _maxBytesPerSecond:Number = 0;
         private var _metaData:Object;
-        private var _playbackBytesPerSecond:Number;
+        private var _playbackBytesPerSecond:Number = 0;
         private var _resourceName:String;
-        private var _SRTT:Number;
+        private var _SRTT:Number = 0;
         private var _uri:String;
-        private var _videoBufferByteLength:Number;
-        private var _videoBufferLength:Number;
-        private var _videoByteCount:Number;
-        private var _videoBytesPerSecond:Number;
-        private var _videoLossRate:Number;
+        private var _videoBufferByteLength:Number = 0;
+        private var _videoBufferLength:Number = 0;
+        private var _videoByteCount:Number = 0;
+        private var _videoBytesPerSecond:Number = 0;
+        private var _videoLossRate:Number = 0;
         private var _xmpData:Object;
 
         public function toString():String {
-            __ruffle__.stub_method("flash.net.NetStreamInfo", "toString")
-            return super.toString();
+            // SplashCraft: as in the legacy player.
+            return "currentBytesPerSecond=" + this._currentBytesPerSecond +
+                " byteCount=" + this._byteCount +
+                " maxBytesPerSecond=" + this._maxBytesPerSecond +
+                " audioBytesPerSecond=" + this._audioBytesPerSecond +
+                " audioByteCount=" + this._audioByteCount +
+                " videoBytesPerSecond=" + this._videoBytesPerSecond +
+                " videoByteCount=" + this._videoByteCount +
+                " dataBytesPerSecond=" + this._dataBytesPerSecond +
+                " dataByteCount=" + this._dataByteCount +
+                " playbackBytesPerSecond=" + this._playbackBytesPerSecond +
+                " droppedFrames=" + this._droppedFrames +
+                " audioBufferLength=" + this._audioBufferLength +
+                " videoBufferLength=" + this._videoBufferLength +
+                " dataBufferLength=" + this._dataBufferLength +
+                " audioBufferByteLength=" + this._audioBufferByteLength +
+                " videoBufferByteLength=" + this._videoBufferByteLength +
+                " dataBufferByteLength=" + this._dataBufferByteLength +
+                " srtt=" + this._SRTT +
+                " audioLossRate=" + this._audioLossRate +
+                " videoLossRate=" + this._videoLossRate;
         }
 
         public function get audioBufferByteLength():Number {

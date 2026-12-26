@@ -1,6 +1,7 @@
 use crate::backend::ShapeHandle;
 use crate::bitmap::{BitmapHandle, PixelRegion, PixelSnapping};
 use crate::matrix::Matrix;
+use crate::matrix3d::Matrix3D;
 use crate::pixel_bender::PixelBenderShaderHandle;
 use crate::transform::Transform;
 use swf::{BlendMode, Color};
@@ -26,6 +27,10 @@ pub trait CommandHandler {
     fn pop_mask(&mut self);
 
     fn blend(&mut self, commands: CommandList, blend_mode: RenderBlendMode);
+
+    /// SplashCraft: draws commands whose coordinates are those of an object in space.
+    /// `projection` is all that comes after them: one inside another isn't added to it.
+    fn project(&mut self, commands: CommandList, projection: Matrix3D);
 }
 
 /// Holds either a normal BlendMode, or the shader for BlendMode.SHADER.
@@ -81,11 +86,20 @@ impl CommandList {
                 Command::DeactivateMask => handler.deactivate_mask(),
                 Command::PopMask => handler.pop_mask(),
                 Command::Blend(commands, blend_mode) => handler.blend(commands, blend_mode),
+                Command::Project(commands, projection) => handler.project(commands, projection),
                 Command::RenderAlphaMask {
                     maskee_commands,
                     mask_commands,
                 } => handler.render_alpha_mask(maskee_commands, mask_commands),
             }
+        }
+    }
+
+    /// SplashCraft: an empty list for commands that come back into this one: in the same mask.
+    pub fn nested(&self) -> Self {
+        Self {
+            commands: Vec::new(),
+            maskers_in_progress: self.maskers_in_progress,
         }
     }
 
@@ -199,6 +213,12 @@ impl CommandHandler for CommandList {
             self.commands.push(Command::Blend(commands, blend_mode));
         }
     }
+
+    fn project(&mut self, commands: CommandList, projection: Matrix3D) {
+        if !commands.is_empty() {
+            self.commands.push(Command::Project(commands, projection));
+        }
+    }
 }
 
 #[derive(Debug, Clone)]
@@ -239,4 +259,5 @@ pub enum Command {
     DeactivateMask,
     PopMask,
     Blend(CommandList, RenderBlendMode),
+    Project(CommandList, Matrix3D),
 }

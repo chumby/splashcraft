@@ -17,7 +17,7 @@ fn root() -> &'static Path {
 /// SplashCraft's own crates (not third-party): the workspace's, the CFL player's, the
 /// compilers'.
 fn own(name: &str) -> bool {
-    ["splashcraft", "playerglobal", "aslibs"].contains(&name)
+    ["splashcraft", "playerglobal", "aslibs", "manuals"].contains(&name)
         || ["ide-", "fl-", "as2c", "as3c"]
             .iter()
             .any(|p| name.starts_with(p))

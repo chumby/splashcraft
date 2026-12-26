@@ -582,12 +582,14 @@ impl<'a> Gen<'a> {
     }
 
     fn for_in(&mut self, out: &mut Vec<Ins>, v: &ForInVar, o: &Expr, b: &Stmt) {
-        self.expr(out, o);
-        out.push(Ins::Op(if self.cfg.version < 6 {
-            op::ENUMERATE
+        if self.cfg.version < 6 {
+            // SWF 5's action takes the object's name, not the object.
+            self.enumerate_name(out, o);
+            out.push(Ins::Op(op::ENUMERATE));
         } else {
-            op::ENUMERATE2
-        }));
+            self.expr(out, o);
+            out.push(Ins::Op(op::ENUMERATE2));
+        }
         let top = self.label();
         let end = self.label();
         let brk = self.label();
@@ -633,6 +635,66 @@ impl<'a> Gen<'a> {
             out.push(Ins::If(brk));
         }
         out.push(Ins::Label(end));
+    }
+
+    /// Pushes the name of an object for SWF 5's Enumerate: `o.p` is "o.p", `o[n].p` is
+    /// "o." add n add "." add "p". What has no name (a call, a literal) is pushed as it is, as
+    /// legacy 5.5 does; the loop then does nothing.
+    fn enumerate_name(&mut self, out: &mut Vec<Ins>, o: &Expr) {
+        if let Some(name) = self.name_parts(out, o) {
+            out.push(Ins::Push(vec![Val::Str(name)]));
+        }
+    }
+
+    /// The name of `e` if it is known now; else pushes it.
+    fn name_parts(&mut self, out: &mut Vec<Ins>, e: &Expr) -> Option<String> {
+        let (base, index) = match &e.kind {
+            ExprKind::This => return Some("this".into()),
+            ExprKind::Ident(n) => return Some(n.clone()),
+            ExprKind::Path(p) => return Some(p.clone()),
+            ExprKind::Call(f, args) => {
+                if let (ExprKind::Ident(n), [name]) = (&f.kind, &args[..])
+                    && n.eq_ignore_ascii_case("eval")
+                {
+                    if let ExprKind::Str(s) = &name.kind {
+                        return Some(s.clone());
+                    }
+                    self.expr(out, name);
+                } else {
+                    self.expr(out, e);
+                }
+                return None;
+            }
+            ExprKind::Member(base, name) => (base, Ok(name.clone())),
+            ExprKind::Index(base, i) => match &i.kind {
+                ExprKind::Str(s) => (base, Ok(s.clone())),
+                ExprKind::Num(n, _) if n.fract() == 0.0 && n.abs() < 1e9 => {
+                    (base, Ok(format!("{}", *n as i64)))
+                }
+                _ => (base, Err(i)),
+            },
+            _ => {
+                self.expr(out, e);
+                return None;
+            }
+        };
+        match (self.name_parts(out, base), index) {
+            (Some(b), Ok(name)) => return Some(format!("{b}.{name}")),
+            (Some(b), Err(i)) => {
+                out.push(Ins::Push(vec![Val::Str(format!("{b}."))]));
+                self.expr(out, i);
+            }
+            (None, index) => {
+                out.push(Ins::Push(vec![Val::Str(".".into())]));
+                out.push(Ins::Op(op::STRING_ADD));
+                match index {
+                    Ok(name) => out.push(Ins::Push(vec![Val::Str(name)])),
+                    Err(i) => self.expr(out, i),
+                }
+            }
+        }
+        out.push(Ins::Op(op::STRING_ADD));
+        None
     }
 
     fn switch(&mut self, out: &mut Vec<Ins>, v: &Expr, cases: &[Case]) {

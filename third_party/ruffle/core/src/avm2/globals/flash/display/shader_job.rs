@@ -1,4 +1,5 @@
 use crate::avm2::bytearray::Endian;
+use crate::avm2::error::make_error_2171;
 use crate::avm2::error::{Error2004Type, make_error_2004, make_error_2162, make_error_2165};
 use crate::avm2::function::FunctionArgs;
 use crate::avm2::globals::slots::{
@@ -65,19 +66,17 @@ pub fn get_shader_args<'gc>(
     ),
     Error<'gc>,
 > {
-    // FIXME - determine what errors Flash Player throws here
-    // instead of using `expect`
     let shader_data = shader_obj
         .get_slot(shader_slots::_DATA)
         .as_object()
-        .expect("Missing ShaderData object")
+        .ok_or_else(|| make_error_2171(activation))?
         .as_shader_data()
         .expect("ShaderData object is not a ShaderData instance");
 
     let shader_handle = shader_data.pixel_bender_shader();
     let shader_handle = shader_handle
         .as_ref()
-        .expect("ShaderData object has no shader");
+        .ok_or_else(|| make_error_2171(activation))?;
     let shader = shader_handle.0.parsed_shader();
 
     let args = shader

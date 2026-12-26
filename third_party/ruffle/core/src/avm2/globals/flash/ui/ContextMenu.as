@@ -1,6 +1,5 @@
 package flash.ui {
-    import __ruffle__.stub_getter;
-
+    import flash.net.URLRequest;
     import flash.display.NativeMenu;
 
     public final class ContextMenu extends NativeMenu {
@@ -64,10 +63,34 @@ package flash.ui {
             this._clipboardMenu = value;
         }
 
+        // SplashCraft: kept only.
+        private var _link:URLRequest;
+
+        [API("667")]
+        public function get link():URLRequest {
+            return this._link;
+        }
+
+        [API("667")]
+        public function set link(value:URLRequest):void {
+            this._link = value;
+        }
+
+        // SplashCraft: with copies of the items, as in the legacy player.
+        public function clone():ContextMenu {
+            var menu:ContextMenu = new ContextMenu();
+            for each (var item:ContextMenuItem in this._customItems) {
+                menu._customItems.push(item.clone());
+            }
+            menu._builtInItems = this._builtInItems.clone();
+            menu._clipboardItems = this._clipboardItems.clone();
+            menu._clipboardMenu = this._clipboardMenu;
+            menu._link = this._link;
+            return menu;
+        }
+
         public static function get isSupported():Boolean {
-            // TODO: return true when implementation actually affects the context menu
-            stub_getter("flash.ui.ContextMenu", "isSupported");
-            return false;
+            return true;
         }
     }
 }

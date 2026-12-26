@@ -1220,7 +1220,13 @@ pub fn load_data_into_url_loader<'gc>(
     target: Avm2ScriptObject<'gc>,
     request: Request,
 ) -> OwnedFuture<(), Error> {
+    use crate::avm2::globals::slots::flash_net_url_loader as url_loader_slots;
+
     let player = uc.player_handle();
+    // SplashCraft: the number of this loading; `close()` and another `load()` count on.
+    let loading = Avm2Object::from(target)
+        .get_slot(url_loader_slots::_LOADING)
+        .as_i32();
     let target = Avm2ScriptObjectHandle::stash(uc, target);
 
     Box::pin(async move {
@@ -1232,6 +1238,9 @@ pub fn load_data_into_url_loader<'gc>(
 
         player.lock().unwrap().update(|uc| {
             let target = Avm2Object::from(target.fetch(uc));
+            if target.get_slot(url_loader_slots::_LOADING).as_i32() != loading {
+                return Ok(());
+            }
 
             let mut activation = Avm2Activation::from_nothing(uc);
 
@@ -1240,18 +1249,6 @@ pub fn load_data_into_url_loader<'gc>(
                 activation: &mut Avm2Activation<'a, 'gc>,
                 target: Avm2Object<'gc>,
             ) {
-                use crate::avm2::globals::slots::flash_net_url_loader as url_loader_slots;
-
-                let body_len = Avm2Value::from_usize_lossy(body.len());
-
-                // TODO - update these as the download progresses
-                target
-                    .set_slot(url_loader_slots::BYTES_LOADED, body_len, activation)
-                    .unwrap();
-                target
-                    .set_slot(url_loader_slots::BYTES_TOTAL, body_len, activation)
-                    .unwrap();
-
                 let data_format = target
                     .get_slot(url_loader_slots::DATA_FORMAT)
                     .coerce_to_string(activation)
@@ -1305,6 +1302,15 @@ pub fn load_data_into_url_loader<'gc>(
                     // the Flash behavior w.r.t when an event is fired vs not fired.
                     let open_evt = Avm2EventObject::bare_default_event(activation.context, "open");
                     Avm2::dispatch_event(activation.context, open_evt, target);
+
+                    // TODO - update these as the download progresses
+                    let body_len = Avm2Value::from_usize_lossy(body.len());
+                    for slot in [
+                        url_loader_slots::BYTES_LOADED,
+                        url_loader_slots::BYTES_TOTAL,
+                    ] {
+                        target.set_slot(slot, body_len, &mut activation).unwrap();
+                    }
                     set_data(body, &mut activation, target);
 
                     // FIXME - we should fire "progress" events as we receive data, not
@@ -1570,6 +1576,8 @@ pub fn load_netstream<'gc>(
     request: Request,
 ) -> OwnedFuture<(), Error> {
     let player = uc.player_handle();
+    // SplashCraft: `close()` and another `play()` end this one.
+    let loading = stream.loading();
     let stream = NetStreamHandle::stash(uc, stream);
 
     Box::pin(async move {
@@ -1580,9 +1588,13 @@ pub fn load_netstream<'gc>(
 
                 player.lock().unwrap().update(|uc| -> Result<(), Error> {
                     let stream = stream.fetch(uc);
+                    if stream.loading() != loading {
+                        return Err(Error::Cancelled);
+                    }
                     if let Ok(Some(len)) = expected_length {
                         stream.set_expected_length(len as usize);
                     }
+                    stream.report_start(uc);
 
                     Ok(())
                 })?;
@@ -1592,6 +1604,9 @@ pub fn load_netstream<'gc>(
                     let is_end = matches!(chunk, Ok(None));
                     player.lock().unwrap().update(|uc| -> Result<(), Error> {
                         let stream = stream.fetch(uc);
+                        if stream.loading() != loading {
+                            return Err(Error::Cancelled);
+                        }
 
                         match chunk {
                             Ok(Some(mut data)) => stream.load_buffer(uc, &mut data),
@@ -1618,7 +1633,10 @@ pub fn load_netstream<'gc>(
                 player.lock().unwrap().update(|uc| {
                     let stream = stream.fetch(uc);
 
-                    stream.report_error(response.error);
+                    if stream.loading() == loading {
+                        stream.report_error(response.error);
+                        stream.report_not_found(uc);
+                    }
                     Ok(())
                 })
             }

@@ -265,3 +265,69 @@ fn library_item_timelines_are_live() {
         ]
     );
 }
+
+/// `flash` is `fl`, and closing a document that isn't there doesn't close the one in front.
+#[test]
+fn the_older_name_and_closing_nothing() {
+    let out = run("flash.createDocument(); fl.trace(flash === fl);
+         try { fl.closeDocument(fl.documents[1], false); } catch (e) { fl.trace(e); }
+         fl.trace(fl.documents.length);
+         fl.trace(fl.closeDocument(fl.documents[0], false));
+         fl.trace(fl.documents.length);");
+    assert_eq!(
+        lines(&out),
+        [
+            "true",
+            "Error: closeDocument: Argument number 1 is invalid.",
+            "1",
+            "true",
+            "0"
+        ]
+    );
+}
+
+/// Results the documentation promises: the new symbol's item, and whether shapes were combined;
+/// a library path's missing folders are made.
+#[test]
+fn new_symbols_folders_and_combined_shapes() {
+    let out = run("var d = fl.createDocument(), L = d.library;
+         function two() {
+           d.selectAll(); if (d.selection.length) d.deleteSelection();
+           fl.objectDrawingMode = true;
+           d.addNewRectangle({left: 0, top: 0, right: 50, bottom: 50}, 0);
+           d.addNewRectangle({left: 20, top: 20, right: 70, bottom: 70}, 0);
+           d.selectAll();
+         }
+         ['union', 'intersect', 'punch', 'crop'].forEach(function (op) {
+           two(); fl.trace(op + ' ' + d[op]()); });
+         d.selectNone(); fl.trace(d.union());
+         two();
+         var i = d.convertToSymbol('movie clip', 'Box', 'center');
+         fl.trace(i.name + ' ' + (i === L.items[L.findItemIndex('Box')]));
+         i.linkageExportForAS = true; i.linkageClassName = 'Box';
+         fl.trace(L.items[0].linkageClassName);
+         d.selectAll(); fl.trace(d.convertToSymbol('graphic', '', 'center').itemType);
+         fl.trace(L.newFolder('a/b/c') + ' ' + L.itemExists('a') + L.itemExists('a/b') + L.itemExists('a/b/c'));
+         fl.trace(L.addNewItem('movie clip', 'x/y/z') + ' ' + L.getItemType('x/y') + ' ' + L.getItemType('x/y/z'));
+         ['folder', 'video', 'font', 'graphic'].forEach(function (k) {
+           fl.trace(L.addNewItem(k, 'n' + k + '/i') + ' ' + L.itemExists('n' + k + '/i')); });");
+    assert_eq!(
+        lines(&out),
+        [
+            "union true",
+            "intersect true",
+            "punch true",
+            "crop true",
+            "false",
+            "Box true",
+            "Box",
+            "graphic",
+            "true truetruetrue",
+            "true folder movie clip",
+            "true true",
+            "true true",
+            "true true",
+            "true true"
+        ]
+    );
+}

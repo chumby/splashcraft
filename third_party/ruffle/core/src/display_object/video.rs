@@ -79,6 +79,13 @@ pub struct VideoData<'gc> {
 
     /// The self bounds for this movie.
     size: Cell<(i32, i32)>,
+
+    /// SplashCraft: what a script set `smoothing` and `deblocking` to.
+    smoothing: Cell<Option<bool>>,
+    deblocking: Cell<i32>,
+
+    /// SplashCraft: the stream's picture that `clear()` took away.
+    cleared: Cell<Option<u32>>,
 }
 
 /// An optionally-instantiated video stream.
@@ -155,6 +162,9 @@ impl<'gc> Video<'gc> {
                 movie,
                 size: Cell::new(size),
                 decoded_frame: RefCell::new(None),
+                smoothing: Cell::new(None),
+                deblocking: Cell::new(0),
+                cleared: Cell::new(None),
             },
         ))
     }
@@ -178,6 +188,9 @@ impl<'gc> Video<'gc> {
                 movie,
                 size: Cell::new((width, height)),
                 decoded_frame: RefCell::new(None),
+                smoothing: Cell::new(None),
+                deblocking: Cell::new(0),
+                cleared: Cell::new(None),
             },
         ))
     }
@@ -216,6 +229,55 @@ impl<'gc> Video<'gc> {
         self.set_source(context, VideoSource::NetStream { stream });
         self.0.stream.set(VideoStream::Uninstantiated(0));
         self.0.keyframes.replace(BTreeSet::new());
+    }
+
+    /// SplashCraft: `attachNetStream(null)`; the last picture stays in the legacy player, too.
+    pub fn detach(self, context: &mut UpdateContext<'gc>) {
+        if let VideoSource::NetStream { .. } = self.0.source.get() {
+            self.set_source(context, VideoSource::Unconnected);
+        }
+    }
+
+    /// SplashCraft: the size of the video itself, 0 while it isn't known.
+    pub fn video_size(self) -> (u32, u32) {
+        match self.0.source.get() {
+            VideoSource::Swf(source) => (
+                source.streamdef.width.into(),
+                source.streamdef.height.into(),
+            ),
+            VideoSource::NetStream { stream } => stream
+                .last_decoded_bitmap()
+                .map_or((0, 0), |b| (b.width, b.height)),
+            VideoSource::Unconnected => (0, 0),
+        }
+    }
+
+    /// SplashCraft: takes away the picture, until the next one comes.
+    pub fn clear(self) {
+        if let VideoSource::NetStream { stream } = self.0.source.get() {
+            self.0.cleared.set(Some(stream.pictures()));
+            self.invalidate_cached_bitmap();
+        }
+    }
+
+    pub fn smoothing(self) -> bool {
+        self.0.smoothing.get().unwrap_or(match self.0.source.get() {
+            VideoSource::Swf(source) => source.streamdef.is_smoothed,
+            _ => false,
+        })
+    }
+
+    pub fn set_smoothing(self, smoothing: bool) {
+        self.0.smoothing.set(Some(smoothing));
+        self.invalidate_cached_bitmap();
+    }
+
+    pub fn deblocking(self) -> i32 {
+        self.0.deblocking.get()
+    }
+
+    pub fn set_deblocking(self, deblocking: i32) {
+        self.0.deblocking.set(deblocking);
     }
 
     /// Preload frame data from an SWF.
@@ -527,17 +589,21 @@ impl<'gc> TDisplayObject<'gc> for Video<'gc> {
         let mut transform = context.transform_stack.transform();
         let bounds = self.self_bounds(BoundsMode::Engine);
 
-        // TODO: smoothing flag should be a video property
         let (smoothed_flag, num_frames, version, decoded_frame, codec) = match self.0.source.get() {
             VideoSource::Swf(swf_source) => (
-                swf_source.streamdef.is_smoothed,
+                self.smoothing(),
                 Some(swf_source.frames.borrow().len()),
                 self.0.movie.version(),
                 self.0.decoded_frame.borrow().clone().map(|df| df.1),
                 Some(swf_source.streamdef.codec),
             ),
+            VideoSource::NetStream { stream, .. }
+                if self.0.cleared.get() == Some(stream.pictures()) =>
+            {
+                return context.transform_stack.pop();
+            }
             VideoSource::NetStream { stream, .. } => (
-                false,
+                self.smoothing(),
                 None,
                 self.0.movie.version(),
                 stream.last_decoded_bitmap(),

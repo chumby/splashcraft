@@ -54,8 +54,12 @@ pub struct TextFormatObjectData<'gc> {
 impl<'gc> TextFormatObject<'gc> {
     pub fn from_text_format(
         activation: &mut Activation<'_, 'gc>,
-        text_format: TextFormat,
+        mut text_format: TextFormat,
     ) -> Result<Object<'gc>, Error<'gc>> {
+        // SplashCraft: a field's colour comes without alpha.
+        if let Some(color) = &mut text_format.color {
+            color.a = 0;
+        }
         let class = activation.avm2().classes().textformat;
 
         let this: Object<'gc> = Self(Gc::new(

@@ -14,7 +14,7 @@ use crate::backend::audio::{
 };
 use crate::backend::navigator::Request;
 use crate::context::UpdateContext;
-use crate::display_object::{MovieClip, TDisplayObject};
+use crate::display_object::{MovieClip, SoundTransform, TDisplayObject};
 use crate::loader::Error;
 use crate::string::AvmString;
 use flv_rs::{
@@ -34,6 +34,7 @@ use ruffle_video::VideoStreamHandle;
 use ruffle_video::frame::EncodedFrame;
 use std::cell::{Cell, RefCell};
 use std::cmp::max;
+use std::collections::VecDeque;
 use std::io::{Seek, SeekFrom};
 use swf::{AudioCompression, SoundFormat, VideoCodec, VideoDeblocking};
 use thiserror::Error;
@@ -245,6 +246,17 @@ pub struct NetStreamSource {
 
     /// The currently playing sound stream
     sound_instance: Cell<Option<SoundInstanceHandle>>,
+
+    /// SplashCraft: whether scripts were told that there is data.
+    full: Cell<bool>,
+
+    /// The codecs of the video and sound data, as numbered in an FLV.
+    video_codec: Cell<u8>,
+    audio_codec: Cell<u8>,
+
+    /// How many frames were decoded, and the times of those in the last second.
+    decoded_frames: Cell<u32>,
+    recent_frames: RefCell<VecDeque<f64>>,
 }
 
 #[derive(Clone, Debug, Collect)]
@@ -277,6 +289,16 @@ pub struct NetStreamData<'gc> {
 
     /// True if the stream should play when ticked.
     playing: Cell<bool>,
+
+    /// SplashCraft: which file is being loaded; data of an earlier one is dropped.
+    loading: Cell<u32>,
+
+    /// How many pictures were decoded, from any file; see `Video::clear`.
+    pictures: Cell<u32>,
+
+    /// `NetStream.soundTransform`.
+    #[collect(require_static)]
+    sound_transform: Cell<SoundTransform>,
 }
 
 impl Default for NetStreamSource {
@@ -291,6 +313,11 @@ impl Default for NetStreamSource {
             queued_seek_time: Cell::new(None),
             audio_stream: RefCell::new(None),
             sound_instance: Cell::new(None),
+            full: Cell::new(false),
+            video_codec: Cell::new(0),
+            audio_codec: Cell::new(0),
+            decoded_frames: Cell::new(0),
+            recent_frames: RefCell::new(VecDeque::new()),
         }
     }
 }
@@ -304,7 +331,9 @@ impl<'gc> NetStream<'gc> {
     /// Create a `NetStream` for use in AVM2. The caller is expected to initialize
     /// the AVM side of the `NetStream` later, by using `set_avm2_object`.
     pub fn new_avm2(gc_context: &Mutation<'gc>) -> Self {
-        Self::new(gc_context, None)
+        let stream = Self::new(gc_context, None);
+        stream.set_buffer_time(0.0);
+        stream
     }
 
     fn new(gc_context: &Mutation<'gc>, avm_object: Option<NetStreamKind<'gc>>) -> Self {
@@ -321,6 +350,9 @@ impl<'gc> NetStream<'gc> {
                 url: RefCell::new(None),
                 attached_to: Lock::new(None),
                 playing: Cell::new(false),
+                loading: Cell::new(0),
+                pictures: Cell::new(0),
+                sound_transform: Cell::new(SoundTransform::default()),
             },
         ))
     }
@@ -397,10 +429,113 @@ impl<'gc> NetStream<'gc> {
         StreamManager::activate(context, self);
 
         // NOTE: The onMetaData event triggers before this event in Flash due to its streaming behavior.
+        // SplashCraft: once, not for each part that arrives.
+        if !self.source().full.replace(true) {
+            self.trigger_status_event(
+                context,
+                [("code", "NetStream.Buffer.Full"), ("level", "status")],
+            );
+        }
+    }
+
+    /// SplashCraft: the number of the loading under way.
+    pub fn loading(self) -> u32 {
+        self.0.loading.get()
+    }
+
+    /// SplashCraft: `NetStream.close()`. A video keeps the last picture.
+    pub fn close(self, context: &mut UpdateContext<'gc>) {
+        self.0.loading.set(self.loading().wrapping_add(1));
+        self.0.playing.set(false);
+        self.0.url.replace(None);
+        self.reset_buffer(context);
+    }
+
+    /// SplashCraft: the file isn't there.
+    pub fn report_not_found(self, context: &mut UpdateContext<'gc>) {
+        self.0.playing.set(false);
         self.trigger_status_event(
             context,
-            [("code", "NetStream.Buffer.Full"), ("level", "status")],
+            [
+                ("level", "error"),
+                ("code", "NetStream.Play.StreamNotFound"),
+            ],
         );
+    }
+
+    fn frame_decoded(self, picture: BitmapInfo) {
+        self.0.last_decoded_bitmap.replace(Some(picture));
+        self.0.pictures.set(self.pictures().wrapping_add(1));
+
+        let source = self.source();
+        source.decoded_frames.set(source.decoded_frames.get() + 1);
+        let now = source.stream_time.get();
+        let mut recent = source.recent_frames.borrow_mut();
+        recent.push_back(now);
+        while recent
+            .front()
+            .is_some_and(|t| now - t >= 1000.0 || *t > now)
+        {
+            recent.pop_front();
+        }
+    }
+
+    pub fn pictures(self) -> u32 {
+        self.0.pictures.get()
+    }
+
+    pub fn decoded_frames(self) -> u32 {
+        self.source().decoded_frames.get()
+    }
+
+    pub fn current_fps(self) -> f64 {
+        if self.0.playing.get() {
+            self.source().recent_frames.borrow().len() as f64
+        } else {
+            0.0
+        }
+    }
+
+    pub fn video_codec(self) -> u8 {
+        self.source().video_codec.get()
+    }
+
+    pub fn audio_codec(self) -> u8 {
+        self.source().audio_codec.get()
+    }
+
+    /// SplashCraft: how many seconds are loaded beyond the present place.
+    pub fn buffer_length(self) -> f64 {
+        let source = self.source();
+        if source.stream_type.borrow().is_none() {
+            return 0.0;
+        }
+        let slice = source.buffer.borrow().to_full_slice();
+        let data = slice.data();
+        // Before each tag stand four bytes with the size of the one before.
+        let mut at = source.offset.get() + 4;
+        let mut last = 0;
+        while let Some(&[_, s0, s1, s2, t0, t1, t2, t3, ..]) = data.get(at..at + 11) {
+            at += 11 + u32::from_be_bytes([0, s0, s1, s2]) as usize + 4;
+            if at - 4 > data.len() {
+                break;
+            }
+            last = u32::from_be_bytes([t3, t0, t1, t2]);
+        }
+        ((f64::from(last) - source.stream_time.get()) / 1000.0).max(0.0)
+    }
+
+    pub fn sound_transform(self) -> SoundTransform {
+        self.0.sound_transform.get()
+    }
+
+    pub fn set_sound_transform(self, context: &mut UpdateContext<'gc>, transform: SoundTransform) {
+        self.0.sound_transform.set(transform);
+        if let Some(sound) = self.source().sound_instance.get() {
+            context
+                .audio_manager
+                .set_local_sound_transform(sound, transform);
+        }
     }
 
     /// Indicate that the buffer has finished loading and that no further data
@@ -602,6 +737,7 @@ impl<'gc> NetStream<'gc> {
             self.0.url.replace(Some(request.url().to_string()));
             self.source().preload_offset.set(0);
             self.reset_buffer(context);
+            self.0.loading.set(self.loading().wrapping_add(1));
 
             let future = crate::loader::load_netstream(context, self, request);
 
@@ -611,6 +747,13 @@ impl<'gc> NetStream<'gc> {
         self.0.playing.set(true);
         StreamManager::activate(context, self);
 
+        // SplashCraft: a file's start is told when it is there; see `load_netstream`.
+        if self.0.url.borrow().is_none() {
+            self.report_start(context);
+        }
+    }
+
+    pub fn report_start(self, context: &mut UpdateContext<'gc>) {
         self.trigger_status_event(
             context,
             [("code", "NetStream.Play.Start"), ("level", "status")],
@@ -698,6 +841,7 @@ impl<'gc> NetStream<'gc> {
             | FlvAudioDataType::AacRaw(data) => slice.to_subslice(data),
         };
         let source = self.source();
+        source.audio_codec.set(audio_data.format as u8);
         let audio_stream = &mut *source.audio_stream.borrow_mut();
         let (substream, sound_stream_info) = match audio_stream {
             Some(audio_stream) => audio_stream,
@@ -824,18 +968,14 @@ impl<'gc> NetStream<'gc> {
         if !Self::sound_currently_playing(context, source.sound_instance.get())
             && let Some((substream, sound_stream_head)) = &mut *source.audio_stream.borrow_mut()
         {
-            let sound_instance = if let Some(mc) = self.0.attached_to.get() {
-                context.audio_manager.start_substream(
-                    context.audio,
-                    substream.clone(),
-                    mc,
-                    sound_stream_head,
-                )?
-            } else {
-                context
-                    .audio
-                    .start_substream(substream.clone(), sound_stream_head)?
-            };
+            // SplashCraft: also a stream without a clip, for `soundTransform` and `SoundMixer`.
+            let sound_instance = context.audio_manager.start_substream(
+                context.audio,
+                substream.clone(),
+                self.0.attached_to.get(),
+                self.sound_transform(),
+                sound_stream_head,
+            )?;
             source.sound_instance.set(Some(sound_instance));
         }
 
@@ -934,6 +1074,7 @@ impl<'gc> NetStream<'gc> {
             }) => (video_stream, frame_id),
             _ => unreachable!(),
         };
+        source.video_codec.set(video_data.codec_id as u8);
         let codec = VideoCodec::from_u8(video_data.codec_id as u8);
         let buffer = slice.data();
 
@@ -1020,7 +1161,7 @@ impl<'gc> NetStream<'gc> {
                     context.renderer,
                 ) {
                     Ok(bitmap_info) => {
-                        self.0.last_decoded_bitmap.replace(Some(bitmap_info));
+                        self.frame_decoded(bitmap_info);
                         if let Some(mc) = self.0.attached_to.get() {
                             mc.invalidate_cached_bitmap();
                             *context.needs_render = true;
@@ -1065,7 +1206,7 @@ impl<'gc> NetStream<'gc> {
                     context.renderer,
                 ) {
                     Ok(bitmap_info) => {
-                        self.0.last_decoded_bitmap.replace(Some(bitmap_info));
+                        self.frame_decoded(bitmap_info);
                         if let Some(mc) = self.0.attached_to.get() {
                             mc.invalidate_cached_bitmap();
                             *context.needs_render = true;
@@ -1187,8 +1328,11 @@ impl<'gc> NetStream<'gc> {
     /// `dt` is the elapsed time since the last tick.
     pub fn tick(self, context: &mut UpdateContext<'gc>, dt: FloatDuration) {
         let source = self.source();
-        let seek_offset = source.queued_seek_time.take();
-        if let Some(offset) = seek_offset {
+        // SplashCraft: a seek waits for the file.
+        let ready = source.stream_type.borrow().is_some()
+            || self.0.url.borrow().is_none()
+            || self.sniff_stream_type(context);
+        if ready && let Some(offset) = source.queued_seek_time.take() {
             self.execute_seek(context, offset);
         }
 

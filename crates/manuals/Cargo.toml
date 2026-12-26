@@ -1,0 +1,18 @@
+[package]
+name = "manuals"
+description = "SplashCraft's reference manuals (manuals/): their order, and the web pages made of them."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "manuals-site"
+path = "src/main.rs"
+
+[dependencies]
+pulldown-cmark = { version = "0.13", default-features = false }
+
+[lints]
+workspace = true

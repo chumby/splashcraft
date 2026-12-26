@@ -14,7 +14,7 @@ pub fn get_dynamic_property_writer<'gc>(
         "flash.net.ObjectEncoding",
         "dynamicPropertyWriter"
     );
-    Ok(Value::Undefined)
+    Ok(Value::Null)
 }
 
 pub fn set_dynamic_property_writer<'gc>(

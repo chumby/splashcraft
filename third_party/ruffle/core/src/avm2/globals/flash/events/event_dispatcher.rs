@@ -155,7 +155,10 @@ pub fn dispatch_event_function<'gc>(
     // AS3-side typing guarantees that the event is actually an Event
     let event = event.as_event_object().unwrap();
 
-    events::dispatch_event(activation, this, event, false);
+    if !events::dispatch_event(activation, this, event, false) {
+        // SplashCraft: as for the player's own events.
+        Avm2::splashcraft_unhandled(activation, event, this);
+    }
 
     let not_canceled = !event.event().is_cancelled();
     Ok(not_canceled.into())

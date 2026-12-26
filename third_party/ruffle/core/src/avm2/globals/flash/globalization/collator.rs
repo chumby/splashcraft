@@ -274,13 +274,6 @@ pub fn compare<'gc>(
     this: Value<'gc>,
     args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_method!(
-        activation,
-        "flash.globalization.Collator",
-        "compare",
-        "diacritics and locale-specific rules"
-    );
-
     let this = this.as_object().unwrap();
     let collator = this.as_collator().unwrap();
 
@@ -295,13 +288,6 @@ pub fn equals<'gc>(
     this: Value<'gc>,
     args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_method!(
-        activation,
-        "flash.globalization.Collator",
-        "equals",
-        "diacritics and locale-specific rules"
-    );
-
     let this = this.as_object().unwrap();
     let collator = this.as_collator().unwrap();
 
@@ -311,33 +297,88 @@ pub fn equals<'gc>(
     Ok((collate(collator.options(), &string1, &string2) == Ordering::Equal).into())
 }
 
-/// Compares two strings case-insensitively first, and then, unless case is
-/// ignored, puts lowercase letters before uppercase ones.
+/// The letters U+00C0 to U+017F without their marks; a dot for those that aren't one letter.
+const PLAIN: &[u8; 192] = b"aaaaaa.ceeeeiiiidnooooo.ouuuuyt.aaaaaa.ceeeeiiiidnooooo.ouuuuyty\
+    aaaaaaccccccccddddeeeeeeeeeegggggggghhhhiiiiiiiiii..jjkkklllllll\
+    lllnnnnnnnnnoooooo..rrrrrrssssssssttttttuuuuuuuuuuuuwwyyyzzzzzzs";
+
+/// SplashCraft: a letter for comparing: no marks, lowercase; symbols before digits before letters.
+fn plain_letters(c: u16, out: &mut Vec<(u8, u32)>) {
+    let letters: &[u8] = match c {
+        0xC6 | 0xE6 => b"ae",
+        0xDF => b"ss",
+        0x132 | 0x133 => b"ij",
+        0x152 | 0x153 => b"oe",
+        0xD7 | 0xF7 => b"",
+        0xC0..=0x17F => std::slice::from_ref(&PLAIN[usize::from(c - 0xC0)]),
+        _ => b"",
+    };
+    if !letters.is_empty() {
+        out.extend(letters.iter().map(|&l| (2, u32::from(l))));
+        return;
+    }
+    let lower = swf_to_lowercase(c);
+    let class = match char::from_u32(u32::from(lower)) {
+        Some(l) if l.is_ascii_digit() => 1,
+        Some(l) if !l.is_alphanumeric() => 0,
+        _ => 2,
+    };
+    out.push((class, u32::from(lower)));
+}
+
+/// The string's plain letters, with numbers as one item if `numeric`.
+fn plain(string: &WStr, numeric: bool) -> Vec<(u8, u32)> {
+    let mut letters = Vec::new();
+    for c in string.iter() {
+        plain_letters(c, &mut letters);
+    }
+    if !numeric {
+        return letters;
+    }
+    let mut result: Vec<(u8, u32)> = Vec::new();
+    let mut in_number = false;
+    for (class, c) in letters {
+        match result.last_mut() {
+            Some((_, number)) if class == 1 && in_number => {
+                *number = number.saturating_mul(10).saturating_add(c - 0x30)
+            }
+            _ if class == 1 => result.push((1, c - 0x30)),
+            _ => result.push((class, c)),
+        }
+        in_number = class == 1;
+    }
+    result
+}
+
+/// SplashCraft: compares the plain letters first, then the marks on them, then puts lowercase
+/// letters before uppercase ones; the last two unless they are ignored.
 ///
-/// TODO: This should use some form of a platform-supplied collator.
+/// TODO: rules of single languages.
 fn collate(options: CollatorOptions, string1: &WStr, string2: &WStr) -> Ordering {
-    let ordering = string1
-        .iter()
-        .map(swf_to_lowercase)
-        .cmp(string2.iter().map(swf_to_lowercase));
-    if ordering != Ordering::Equal || options.contains(CollatorOptions::IGNORE_CASE) {
+    let numeric = options.contains(CollatorOptions::NUMERIC_COMPARISON);
+    let ordering = plain(string1, numeric).cmp(&plain(string2, numeric));
+    if ordering != Ordering::Equal {
         return ordering;
     }
-
-    string1
-        .iter()
-        .zip(string2.iter())
-        .find(|(c1, c2)| c1 != c2)
-        .map_or(Ordering::Equal, |(c1, c2)| {
-            let is_lowercase = |c| swf_to_lowercase(c) == c;
-            match (is_lowercase(c1), is_lowercase(c2)) {
-                (true, false) => Ordering::Less,
-                (false, true) => Ordering::Greater,
-                // Different characters with the same lowercase form, where
-                // neither is lowercase (e.g. "I" and "İ").
-                _ => c1.cmp(&c2),
-            }
-        })
+    if !options.contains(CollatorOptions::IGNORE_DIACRITICS) {
+        let ordering = string1
+            .iter()
+            .map(swf_to_lowercase)
+            .cmp(string2.iter().map(swf_to_lowercase));
+        if ordering != Ordering::Equal {
+            return ordering;
+        }
+    }
+    if options.contains(CollatorOptions::IGNORE_CASE) {
+        return Ordering::Equal;
+    }
+    // Uppercase is after lowercase.
+    let upper = |s: &WStr| {
+        s.iter()
+            .map(|c| swf_to_lowercase(c) != c)
+            .collect::<Vec<_>>()
+    };
+    upper(string1).cmp(&upper(string2))
 }
 
 pub fn get_available_locale_id_names<'gc>(

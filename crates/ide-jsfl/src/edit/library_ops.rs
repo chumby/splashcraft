@@ -518,6 +518,7 @@ pub(super) fn op(
         }
         "selectNoneItems" => st.library_selection.clear(),
         "addNewItem" if a.str(0).as_deref() == Some("font") => {
+            make_folders(doc, a.str(1).as_deref())?;
             let name = a.str(1).filter(|n| !n.is_empty());
             let (c, made) =
                 ide_command::fonts::new_item(doc, name.as_deref(), now()).map_err(err)?;
@@ -526,6 +527,7 @@ pub(super) fn op(
             return Ok(Some(json!(true)));
         }
         "addNewItem" if a.str(0).as_deref() == Some("video") => {
+            make_folders(doc, a.str(1).as_deref())?;
             let name = a.str(1).filter(|n| !n.is_empty());
             let (c, made) = lib::new_video(doc, name.as_deref(), now()).map_err(err)?;
             apply(doc, &c)?;
@@ -534,6 +536,7 @@ pub(super) fn op(
         }
         // A folder of the name already: nothing is added.
         "addNewItem" if a.str(0).as_deref() == Some("folder") => {
+            make_folders(doc, a.str(1).as_deref())?;
             let name = a.str(1).filter(|n| !n.is_empty());
             let there = (doc.dom.folders.iter().flat_map(List::iter))
                 .any(|f| f.name.is_some() && f.name == name);
@@ -547,6 +550,7 @@ pub(super) fn op(
         "addNewItem" => {
             let kind = SymbolKind::of(&a.str(0).unwrap_or_default());
             let name = a.str(1).filter(|n| !n.is_empty());
+            make_folders(doc, name.as_deref())?;
             let (c, made) = lib::new_symbol(doc, name.as_deref(), kind, now()).map_err(err)?;
             apply(doc, &c)?;
             st.library_selection = vec![made];
@@ -618,6 +622,7 @@ pub(super) fn op(
         }
         "newFolder" => {
             let name = a.str(0).filter(|n| !n.is_empty());
+            make_folders(doc, name.as_deref())?;
             let (c, made) = lib::new_folder(doc, name.as_deref(), now()).map_err(err)?;
             apply(doc, &c)?;
             st.library_selection = vec![made];
@@ -823,7 +828,10 @@ pub(super) fn op(
                 make_current(doc, st, low)?;
             }
             st.selection = vec![at];
-            st.library_selection = vec![name.trim().to_owned()];
+            let made = name.trim().to_owned();
+            st.library_selection = vec![made.clone()];
+            // The prelude gives the script that item.
+            return Ok(Some(json!(made)));
         }
         "swapElement" => {
             swap_item(doc, &st.selection, &a.str(0).unwrap_or_default())?;
@@ -831,6 +839,18 @@ pub(super) fn op(
         _ => return Ok(None),
     }
     Ok(Some(Value::Null))
+}
+
+/// The folders of the library path `name` that aren't there yet.
+fn make_folders(doc: &mut Document, name: Option<&str>) -> Result<(), String> {
+    let name = ide_command::symbol::clean_name(name.unwrap_or_default());
+    for (i, _) in name.match_indices('/') {
+        if !name[..i].is_empty() && !lib::is_folder(doc, &name[..i]) {
+            let (c, _) = lib::new_folder(doc, Some(&name[..i]), now()).map_err(err)?;
+            apply(doc, &c)?;
+        }
+    }
+    Ok(())
 }
 
 /// Swap Symbol, Bitmap or Video: the instances at `paths` show library item `name`.

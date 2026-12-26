@@ -155,7 +155,7 @@ impl<'gc> TDisplayObject<'gc> for MorphShape<'gc> {
                 };
                 return ruffle_render::shape_utils::shape_hit_test(
                     &frame.shape,
-                    local_matrix * point,
+                    self.global_to_local(point).unwrap_or(point),
                     &local_matrix,
                 );
             } else {

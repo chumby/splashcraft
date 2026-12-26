@@ -315,6 +315,16 @@ impl<'gc> Stage<'gc> {
         self.0.stage_size.get()
     }
 
+    /// SplashCraft: the width the focal length of a perspective is for; the movie's own before
+    /// the player has a window.
+    pub fn perspective_width(self) -> u32 {
+        match (self.stage_size().0, self.movie_size().0) {
+            (0, 0) => 500,
+            (0, movie) => movie,
+            (stage, _) => stage,
+        }
+    }
+
     /// Get the stage mode.
     /// This controls how the content scales to fill the viewport.
     pub fn scale_mode(self) -> StageScaleMode {
@@ -621,12 +631,11 @@ impl<'gc> Stage<'gc> {
     /// You can easily observe the difference between render_viewport and render
     /// in FP by checking which stuff can be rendered using `BitmapData.draw`.
     pub fn render_viewport(self, context: &mut RenderContext<'_, 'gc>) {
+        (context.transform_stack).set_stage_width(self.perspective_width() as f32);
         context.transform_stack.push(&Transform {
             matrix: self.0.viewport_matrix.get(),
-            color_transform: Default::default(),
-            // TODO: Verify perspective_projection when its rendering is implemented.
             perspective_projection: self.as_displayobject().base().perspective_projection(),
-            tz: 0.0,
+            ..Default::default()
         });
 
         // All of our Stage3D instances get rendered *underneath* the main stage.

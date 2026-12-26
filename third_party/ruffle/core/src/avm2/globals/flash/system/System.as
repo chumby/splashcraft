@@ -36,5 +36,33 @@ package flash.system {
         public static function get totalMemory():uint {
             return totalMemoryNumber as uint;
         }
+
+        // SplashCraft: the rest of the class.
+        private static var _ime:IME;
+        private static var _useCodePage:Boolean = false;
+
+        public static function get ime():IME {
+            if (!_ime) {
+                _ime = IME.instance();
+            }
+            return _ime;
+        }
+
+        public static function get useCodePage():Boolean {
+            return _useCodePage;
+        }
+
+        public static function set useCodePage(value:Boolean):void {
+            stub_method("flash.system.System", "useCodePage");
+            _useCodePage = value;
+        }
+
+        public static function get vmVersion():String {
+            return "1.4 cyclone";
+        }
+
+        // For the debugger.
+        public static function pause():void {}
+        public static function resume():void {}
     }
 }

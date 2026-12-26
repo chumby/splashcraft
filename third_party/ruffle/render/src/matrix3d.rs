@@ -200,10 +200,64 @@ impl Matrix3D {
         Self { raw_data: result }
     }
 
-    pub fn tz(&self) -> f32 {
-        self.raw_data[14]
+    /// SplashCraft: where a point is seen, for a matrix that ends in a perspective. What is
+    /// behind the eye is far out.
+    pub fn project(&self, x: f64, y: f64, z: f64) -> (f64, f64) {
+        let m = self.raw_data.map(f64::from);
+        let row = |i: usize| m[i] * x + m[4 + i] * y + m[8 + i] * z + m[12 + i];
+        let w = row(3).max(1e-3);
+        (row(0) / w, row(1) / w)
     }
-    pub fn set_tz(&mut self, tz: f32) {
-        self.raw_data[14] = tz;
+
+    /// SplashCraft: the point with `z` = 0 that is seen there; none if the plane is seen from
+    /// its edge.
+    pub fn unproject(&self, x: f64, y: f64) -> Option<(f64, f64)> {
+        let m = self.raw_data.map(f64::from);
+        let (a, b, c) = (m[0] - x * m[3], m[4] - x * m[7], x * m[15] - m[12]);
+        let (d, e, f) = (m[1] - y * m[3], m[5] - y * m[7], y * m[15] - m[13]);
+        let det = a * e - b * d;
+        (det.abs() > 1e-9).then(|| ((c * e - b * f) / det, (a * f - c * d) / det))
+    }
+
+    /// SplashCraft: scaled, then turned around the x, y and z axes, then moved; in degrees.
+    pub fn compose(place: [f64; 3], turn: [f64; 3], scale: [f64; 3]) -> Self {
+        let [(sx, cx), (sy, cy), (sz, cz)] = turn.map(|t| t.to_radians().sin_cos());
+        let columns = [
+            [cy * cz, cy * sz, -sy],
+            [sx * sy * cz - cx * sz, sx * sy * sz + cx * cz, sx * cy],
+            [cx * sy * cz + sx * sz, cx * sy * sz - sx * cz, cx * cy],
+            place,
+        ];
+        let mut raw_data = [0.0; 16];
+        for (i, column) in columns.iter().enumerate() {
+            let by = scale.get(i).copied().unwrap_or(1.0);
+            for (row, value) in column.iter().enumerate() {
+                raw_data[i * 4 + row] = (value * by) as f32;
+            }
+        }
+        raw_data[15] = 1.0;
+        Self { raw_data }
+    }
+
+    /// SplashCraft: the turns (in degrees) and scales `compose` would make this from.
+    pub fn turn_and_scale(&self) -> ([f64; 3], [f64; 3]) {
+        let m = self.raw_data.map(f64::from);
+        let long = |i: usize| (m[i] * m[i] + m[i + 1] * m[i + 1] + m[i + 2] * m[i + 2]).sqrt();
+        let mut scale = [long(0), long(4), long(8)];
+        if self.determinant() < 0.0 {
+            scale[2] = -scale[2];
+        }
+        let r = |column: usize, row: usize| match scale[column] {
+            0.0 => f64::from(u8::from(column == row)),
+            by => m[column * 4 + row] / by,
+        };
+        let y = (-r(0, 2)).clamp(-1.0, 1.0).asin();
+        let (x, z) = if y.cos().abs() > 1e-6 {
+            (r(1, 2).atan2(r(2, 2)), r(0, 1).atan2(r(0, 0)))
+        } else {
+            // Turned by a right angle around y, the other two are the same turn.
+            ((-r(2, 1)).atan2(r(1, 1)), 0.0)
+        };
+        ([x, y, z].map(f64::to_degrees), scale)
     }
 }

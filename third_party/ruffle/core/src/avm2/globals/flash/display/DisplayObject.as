@@ -129,14 +129,15 @@ package flash.display {
 
         [API("662")]
         public function local3DToGlobal(point3d:Vector3D):Point {
-            stub_method("flash.display.DisplayObject", "local3DToGlobal");
-            return new Point(0, 0);
+            return space_to_global(point3d.x, point3d.y, point3d.z);
         }
+
+        private native function space_to_global(x:Number, y:Number, z:Number):Point;
 
         [API("662")]
         public function globalToLocal3D(point:Point):Vector3D {
-            stub_method("flash.display.DisplayObject", "globalToLocal3D");
-            return new Vector3D(0, 0, 0);
+            var local:Point = this.globalToLocal(point);
+            return new Vector3D(local.x, local.y, 0);
         }
 
         public native function getBounds(targetCoordinateSpace:DisplayObject):Rectangle;

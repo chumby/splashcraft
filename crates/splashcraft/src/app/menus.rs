@@ -332,6 +332,7 @@ pub(crate) const MENUS: &[(&str, &[&str])] = &[
             "Component Inspector",
             "Other Panels ▸ Accessibility",
             "Other Panels ▸ History",
+            "Other Panels ▸ Manuals",
             "Other Panels ▸ Scene",
             "Other Panels ▸ Strings",
             "Other Panels ▸ *",
@@ -340,7 +341,10 @@ pub(crate) const MENUS: &[(&str, &[&str])] = &[
             "Hide Panels",
         ],
     ),
-    ("Help", &["SplashCraft Help", "About SplashCraft"]),
+    (
+        "Help",
+        &["SplashCraft Help", "Manuals", "About SplashCraft"],
+    ),
 ];
 
 /// The menu items' keyboard shortcuts (legacy 5.5's), shown beside them in each platform's style
@@ -877,6 +881,9 @@ impl App {
         if (title, item) == ("Window", "SWF Contents") {
             return self.pane_showing(&dock::Pane::Panel(PANEL_TABS[SWF_TAB].0.into()));
         }
+        if (title, item) == ("Window", "Other Panels ▸ Manuals") {
+            return self.pane_showing(&dock::Pane::Panel(PANEL_TABS[MANUALS_TAB].0.into()));
+        }
         let Some(s) = &self.session else {
             return false;
         };
@@ -1007,6 +1014,7 @@ impl App {
             ("Edit", "Customize Tools Panel…") => Command::CustomizeTools,
             ("Edit", "Font Mapping…") => Command::FontMapping,
             ("Help", "SplashCraft Help") => Command::Help,
+            ("Help", "Manuals") => Command::ShowPanel(MANUALS_TAB),
             ("Modify", "Timeline ▸ Split Motion") => Command::Frames(FrameAction::SplitMotion),
             ("Modify", "Timeline ▸ Join Motions") => Command::Frames(FrameAction::JoinMotions),
             ("Frame", "Save as Motion Preset…") => Command::SaveSpanPreset,

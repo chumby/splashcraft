@@ -22,6 +22,7 @@ members = [
     "crates/ide-cff",
     "crates/ide-lsp",
     "crates/ide-asm",
+    "crates/manuals",
     # The ActionScript compilers, merged from their own repositories on 2026-11-19 with their
     # history (PLAN §11, §11a).
     "compilers/as2c",
@@ -37,7 +38,7 @@ exclude = ["third_party/ruffle"]
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.88"
-version = "0.1.0"
+version = "0.2.0"
 
 [workspace.dependencies]
 # The clocks, which panic in a browser when they are the standard library's.
@@ -65,6 +66,8 @@ ide-cff = { path = "crates/ide-cff" }
 ide-lsp = { path = "crates/ide-lsp" }
 # ActionScript bytecode as .avm1/.avm2 assembly text, and back (crates/ide-asm).
 ide-asm = { path = "crates/ide-asm" }
+# The reference manuals (manuals/): their order, and the web pages made of them.
+manuals = { path = "crates/manuals" }
 # The ActionScript 2 compiler (compilers/as2c, PLAN §11): a clean-room compiler, MIT OR
 # Apache-2.0, that replaced the GPL MTASC port in ~/as2c (2026-11-14). Merged from ~/as2c1.
 as2c = { path = "compilers/as2c" }

@@ -1,5 +1,6 @@
-//! Plays a SWF in Test Movie's player, headless, to a frame and writes the picture as a PPM:
-//! `play_frame <swf> <frame> <out.ppm>` (development aid: checks embedded video plays).
+//! Plays a SWF in Test Movie's player, headless, to a frame and prints what it
+//! traced and writes the picture as a PPM:
+//! `play_frame <swf> <frame> <out.ppm> [<width> <height>]` (development aid: checks embedded video plays).
 use ide_player::{Gpu, RufflePlayer, TestPlayer, wgpu};
 use ruffle_render_wgpu::backend::{create_wgpu_instance, request_adapter_and_device};
 
@@ -17,8 +18,8 @@ fn block_on<F: std::future::Future>(f: F) -> F::Output {
 
 fn main() {
     let args: Vec<String> = std::env::args().collect();
-    let [_, swf, frame, out] = &args[..] else {
-        eprintln!("usage: play_frame <swf> <frame> <out.ppm>");
+    let [_, swf, frame, out, size @ ..] = &args[..] else {
+        eprintln!("usage: play_frame <swf> <frame> <out.ppm> [<width> <height>]");
         std::process::exit(2);
     };
     let frame: u32 = frame.parse().expect("frame");
@@ -41,13 +42,26 @@ fn main() {
         queue,
     };
     let bytes = std::fs::read(swf).expect("the SWF");
-    let (w, h) = (400, 300);
+    let (w, h) = match size {
+        [w, h] => (w.parse().expect("width"), h.parse().expect("height")),
+        _ => (400, 300),
+    };
+    // Files the movie loads are read from beside it.
+    let folder = std::path::Path::new(swf).parent();
     let mut p =
-        RufflePlayer::new(&gpu, &bytes, "movie.swf", None, None, (w, h), 1.0).expect("a movie");
-    let fps = 24.0;
+        RufflePlayer::new(&gpu, &bytes, "movie.swf", folder, None, (w, h), 1.0).expect("a movie");
+    let fps = std::env::var("FPS")
+        .ok()
+        .and_then(|f| f.parse().ok())
+        .unwrap_or(24.0);
     for _ in 0..=frame {
         p.tick(1.0 / fps);
+        // Movies that go by the clock (`getTimer()`) need the time to pass.
+        if std::env::var_os("REAL_TIME").is_some() {
+            std::thread::sleep(std::time::Duration::from_secs_f64(1.0 / fps));
+        }
     }
+    print!("{}", p.take_output());
     p.render();
     // Read the texture back.
     let t = p.texture().clone();

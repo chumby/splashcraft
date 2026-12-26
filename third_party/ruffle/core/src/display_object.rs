@@ -18,6 +18,7 @@ use gc_arena::barrier::{Write, unlock};
 use gc_arena::lock::Lock;
 use gc_arena::{Collect, Gc, Mutation};
 use ruffle_macros::{enum_trait_object, istr};
+use ruffle_render::matrix3d::Matrix3D;
 use ruffle_render::perspective_projection::PerspectiveProjection;
 use ruffle_render::pixel_bender::PixelBenderShaderHandle;
 use ruffle_render::transform::{Transform, TransformStack};
@@ -253,6 +254,16 @@ pub enum RenderMask<'gc> {
     Alpha(DisplayObject<'gc>),
 }
 
+/// SplashCraft: how an object lies in space, besides what its flat matrix has.
+#[derive(Clone, Copy, Debug)]
+pub struct Space {
+    /// All of it.
+    matrix: Matrix3D,
+    /// `rotationX` and `rotationY`, in degrees.
+    turn: [f64; 2],
+    scale_z: f64,
+}
+
 #[derive(Clone, Collect)]
 #[collect(no_drop)]
 // Ensure this always has the same alignment as its subclasses (needed for `Gc` casts).
@@ -271,7 +282,9 @@ pub struct DisplayObjectBase<'gc> {
     matrix: Cell<Matrix>,
     color_transform: Cell<ColorTransform>,
     perspective_projection: Cell<Option<PerspectiveProjection>>,
-    tz: Cell<f64>,
+    /// SplashCraft: set for an object in space. `matrix` is what is left of it without the
+    /// turns around x and y.
+    space: Cell<Option<Space>>,
 
     // Cached transform properties `_xscale`, `_yscale`, `_rotation`.
     // These are expensive to calculate, so they will be calculated and cached
@@ -348,7 +361,7 @@ impl Default for DisplayObjectBase<'_> {
             matrix: Default::default(),
             color_transform: Default::default(),
             perspective_projection: Default::default(),
-            tz: Cell::new(0.0),
+            space: Cell::new(None),
             rotation: Cell::new(Degrees::from_radians(0.0)),
             scale_x: Cell::new(Percent::from_unit(1.0)),
             scale_y: Cell::new(Percent::from_unit(1.0)),
@@ -408,8 +421,8 @@ impl<'gc> DisplayObjectBase<'gc> {
                 Matrix::IDENTITY
             },
             color_transform: self.color_transform.get(),
+            matrix3d: self.matrix3d().filter(|_| apply_matrix),
             perspective_projection: self.perspective_projection.get(),
-            tz: self.tz.get(),
         }
     }
 
@@ -420,6 +433,87 @@ impl<'gc> DisplayObjectBase<'gc> {
     pub fn set_matrix(&self, matrix: Matrix) {
         self.matrix.set(matrix);
         self.set_scale_rotation_cached(false);
+        self.space.set(None);
+    }
+
+    /// SplashCraft: `transform.matrix3D`.
+    pub fn matrix3d(&self) -> Option<Matrix3D> {
+        self.space.get().map(|space| space.matrix)
+    }
+
+    pub fn set_matrix3d(&self, matrix: Matrix3D) {
+        let (turn, scale) = matrix.turn_and_scale();
+        let raw = matrix.raw_data;
+        let flat = Matrix3D::compose(
+            [raw[12].into(), raw[13].into(), 0.0],
+            [0.0, 0.0, turn[2]],
+            scale,
+        );
+        self.set_matrix(flat.to_matrix());
+        self.space.set(Some(Space {
+            matrix,
+            turn: [turn[0], turn[1]],
+            scale_z: scale[2],
+        }));
+    }
+
+    /// Puts it in space where it is.
+    pub fn enter_space(&self) -> Space {
+        self.space.get().unwrap_or_else(|| {
+            let space = Space {
+                matrix: Matrix3D::from_matrix(self.matrix.get()),
+                turn: [0.0; 2],
+                scale_z: 1.0,
+            };
+            self.space.set(Some(space));
+            space
+        })
+    }
+
+    /// `matrix` was moved, or turned and scaled: what is in space goes along.
+    fn flat_changed(&self, turned: bool) {
+        let Some(mut space) = self.space.get() else {
+            return;
+        };
+        let matrix = self.matrix.get();
+        let place = [
+            matrix.tx.to_pixels(),
+            matrix.ty.to_pixels(),
+            space.matrix.raw_data[14].into(),
+        ];
+        if turned {
+            space.matrix = Matrix3D::compose(
+                place,
+                [
+                    space.turn[0],
+                    space.turn[1],
+                    self.rotation().into_radians().to_degrees(),
+                ],
+                [self.scale_x().unit(), self.scale_y().unit(), space.scale_z],
+            );
+        } else {
+            space.matrix.raw_data[12] = place[0] as f32;
+            space.matrix.raw_data[13] = place[1] as f32;
+        }
+        self.space.set(Some(space));
+    }
+
+    /// The turns around x and y, in degrees, and the scale along z.
+    pub fn turns_and_scale_z(&self) -> [f64; 3] {
+        self.space
+            .get()
+            .map_or([0.0, 0.0, 1.0], |s| [s.turn[0], s.turn[1], s.scale_z])
+    }
+
+    pub fn set_turns_and_scale_z(&self, [x, y, scale_z]: [f64; 3]) {
+        let space = self.enter_space();
+        self.space.set(Some(Space {
+            turn: [x, y],
+            scale_z,
+            ..space
+        }));
+        self.set_transformed_by_script(true);
+        self.flat_changed(true);
     }
 
     pub fn color_transform(&self) -> ColorTransform {
@@ -451,6 +545,7 @@ impl<'gc> DisplayObjectBase<'gc> {
         let changed = matrix.tx != x;
         matrix.tx = x;
         self.matrix.set(matrix);
+        self.flat_changed(false);
         self.set_transformed_by_script(true);
         changed
     }
@@ -464,19 +559,21 @@ impl<'gc> DisplayObjectBase<'gc> {
         let changed = matrix.ty != y;
         matrix.ty = y;
         self.matrix.set(matrix);
+        self.flat_changed(false);
         self.set_transformed_by_script(true);
         changed
     }
 
     fn z(&self) -> f64 {
-        self.tz.get()
+        self.matrix3d().map_or(0.0, |m| m.raw_data[14].into())
     }
 
     fn set_z(&self, tz: f64) -> bool {
-        let changed = self.tz.get() != tz;
+        let mut space = self.enter_space();
         self.set_transformed_by_script(true);
-        self.tz.set(tz);
-        changed
+        space.matrix.raw_data[14] = tz as f32;
+        self.space.set(Some(space));
+        true
     }
 
     /// Caches the scale and rotation factors for this display object, if necessary.
@@ -552,6 +649,7 @@ impl<'gc> DisplayObjectBase<'gc> {
         matrix.c = (scale_y * -sin_y) as f32;
         matrix.d = (scale_y * cos_y) as f32;
         self.matrix.set(matrix);
+        self.flat_changed(true);
 
         changed
     }
@@ -587,6 +685,7 @@ impl<'gc> DisplayObjectBase<'gc> {
         matrix.a = (cos * value.unit()) as f32;
         matrix.b = (sin * value.unit()) as f32;
         self.matrix.set(matrix);
+        self.flat_changed(true);
 
         changed
     }
@@ -623,6 +722,7 @@ impl<'gc> DisplayObjectBase<'gc> {
         matrix.c = (-sin * value.unit()) as f32;
         matrix.d = (cos * value.unit()) as f32;
         self.matrix.set(matrix);
+        self.flat_changed(true);
 
         changed
     }
@@ -920,13 +1020,35 @@ impl<'gc> DisplayObjectBase<'gc> {
         unlock!(this, Self, meta_data).set(Some(value));
     }
 
-    pub fn has_matrix3d_stub(&self) -> bool {
-        self.contains_flag(DisplayObjectFlags::HAS_MATRIX3D_STUB)
+    /// SplashCraft: whether it is in space (`transform.matrix` is `null`).
+    pub fn in_space(&self) -> bool {
+        self.space.get().is_some()
     }
+}
 
-    pub fn set_has_matrix3d_stub(&self, value: bool) {
-        self.set_flag(DisplayObjectFlags::HAS_MATRIX3D_STUB, value)
+/// SplashCraft: the bounds of a rectangle's corners, each moved by `to` (in pixels), in whole
+/// pixels as in the real player.
+fn quad_bounds(
+    from: Rectangle<Twips>,
+    to: impl Fn(f64, f64) -> Option<(f64, f64)>,
+) -> Option<Rectangle<Twips>> {
+    if !from.is_valid() {
+        return None;
     }
+    let mut bounds = Rectangle::<Twips>::default();
+    for x in [from.x_min, from.x_max] {
+        for y in [from.y_min, from.y_max] {
+            let (x, y) = to(x.to_pixels(), y.to_pixels())?;
+            bounds = bounds.encompass(Point::from_pixels(x, y));
+        }
+    }
+    let whole = |edge: Twips, round: fn(f64) -> f64| Twips::from_pixels(round(edge.to_pixels()));
+    Some(Rectangle {
+        x_min: whole(bounds.x_min, f64::floor),
+        x_max: whole(bounds.x_max, f64::ceil),
+        y_min: whole(bounds.y_min, f64::floor),
+        y_max: whole(bounds.y_max, f64::ceil),
+    })
 }
 
 /// Indicates which kind of bounds should be returned by `self_bounds`.
@@ -975,9 +1097,13 @@ pub fn render_base<'gc>(
         return;
     }
 
+    let mut projection = None;
     if options.apply_transform {
         let transform = this.base().transform(options.apply_matrix);
         context.transform_stack.push(&transform);
+        if transform.matrix3d.is_some() {
+            projection = context.transform_stack.projection();
+        }
     }
 
     let blend_mode = this.blend_mode();
@@ -986,6 +1112,12 @@ pub fn render_base<'gc>(
     } else {
         None
     };
+
+    // SplashCraft: all of an object in space is projected together.
+    let projected = projection.map(|projection| {
+        let nested = context.commands.nested();
+        (std::mem::replace(&mut context.commands, nested), projection)
+    });
 
     let cache_info = if context.use_bitmap_cache && this.is_bitmap_cached() {
         let mut cache_info: Option<DrawCacheInfo> = None;
@@ -1082,17 +1214,9 @@ pub fn render_base<'gc>(
             + Twips::from_pixels_i32(cache_info.draw_offset.y);
 
         if cache_info.dirty {
-            let mut transform_stack = TransformStack::new();
-            transform_stack.push(&Transform {
-                color_transform: Default::default(),
-                matrix: Matrix {
-                    tx: -offset_x,
-                    ty: -offset_y,
-                    ..cache_info.base_transform.matrix
-                },
-                perspective_projection: cache_info.base_transform.perspective_projection,
-                tz: Default::default(),
-            });
+            let Matrix { tx, ty, .. } = cache_info.base_transform.matrix;
+            let mut transform_stack = (context.transform_stack)
+                .offscreen(Matrix::translate(-offset_x - tx, -offset_y - ty));
             let mut offscreen_context = RenderContext {
                 renderer: context.renderer,
                 commands: CommandList::new(),
@@ -1129,8 +1253,7 @@ pub fn render_base<'gc>(
                             ..Default::default()
                         },
                         color_transform: cache_info.base_transform.color_transform,
-                        perspective_projection: cache_info.base_transform.perspective_projection,
-                        tz: cache_info.base_transform.tz,
+                        ..Default::default()
                     },
                     true,
                     PixelSnapping::Always, // cacheAsBitmap forces pixel snapping
@@ -1158,6 +1281,11 @@ pub fn render_base<'gc>(
             |context| this.render_self(context),
             &options,
         );
+    }
+
+    if let Some((outer, projection)) = projected {
+        let commands = std::mem::replace(&mut context.commands, outer);
+        context.commands.project(commands, projection);
     }
 
     if let Some(original_commands) = original_commands {
@@ -1197,7 +1325,9 @@ pub fn apply_standard_mask_and_scroll<'gc, F>(
 ) where
     F: FnOnce(&mut RenderContext<'_, 'gc>),
 {
-    let scroll_rect_matrix = if let Some(rect) = this.scroll_rect() {
+    // SplashCraft: the real player doesn't cut an object in space.
+    let scroll_rect = this.scroll_rect().filter(|_| !this.base().in_space());
+    let scroll_rect_matrix = if let Some(rect) = &scroll_rect {
         let cur_transform = context.transform_stack.transform();
         // The matrix we use for actually drawing a rectangle for cropping purposes
         // Note that we do *not* apply the translation yet
@@ -1212,13 +1342,11 @@ pub fn apply_standard_mask_and_scroll<'gc, F>(
         None
     };
 
-    if let Some(rect) = this.scroll_rect() {
+    if let Some(rect) = &scroll_rect {
         // Translate everything that we render (including DisplayObject.mask)
         context.transform_stack.push(&Transform {
             matrix: Matrix::translate(-rect.x_min, -rect.y_min),
-            color_transform: Default::default(),
-            perspective_projection: None,
-            tz: 0.0,
+            ..Default::default()
         });
     }
 
@@ -1380,7 +1508,7 @@ pub trait TDisplayObject<'gc>:
     /// The local bounding box of this object including children, in its parent's coordinate system.
     #[no_dynamic]
     fn local_bounds(self, mode: BoundsMode) -> Rectangle<Twips> {
-        self.bounds_with_transform(&self.base().matrix(), mode)
+        self.bounds_in_parent(&Matrix::IDENTITY, mode)
     }
 
     /// The world bounding box of this object including children, relative to the stage.
@@ -1391,6 +1519,10 @@ pub trait TDisplayObject<'gc>:
     fn world_bounds(self, mode: BoundsMode) -> Rectangle<Twips> {
         // `bounds_with_transform` returns the scroll rect's size starting at
         // the origin, so we must not apply the scroll rect's own translation.
+        if let Some(whole) = self.space_to_global(false) {
+            let seen = quad_bounds(self.bounds(mode), |x, y| Some(whole.project(x, y, 0.0)));
+            return seen.unwrap_or_default();
+        }
         self.bounds_with_transform(&self.local_to_global_matrix_without_own_scroll_rect(), mode)
     }
 
@@ -1435,8 +1567,7 @@ pub trait TDisplayObject<'gc>:
 
         if let Some(ctr) = self.as_container() {
             for child in ctr.iter_render_list() {
-                let matrix = *matrix * child.base().matrix();
-                bounds = bounds.union(&child.bounds_with_transform(&matrix, mode));
+                bounds = bounds.union(&child.bounds_in_parent(matrix, mode));
             }
         }
 
@@ -1459,9 +1590,7 @@ pub trait TDisplayObject<'gc>:
 
         if let Some(ctr) = self.as_container() {
             for child in ctr.iter_render_list() {
-                let matrix = *matrix * child.base().matrix();
-                bounds =
-                    bounds.union(&child.render_bounds_with_transform(&matrix, true, view_matrix));
+                bounds = bounds.union(&child.render_bounds_in_parent(matrix, view_matrix));
             }
         }
 
@@ -1473,6 +1602,99 @@ pub trait TDisplayObject<'gc>:
         }
 
         bounds
+    }
+
+    /// SplashCraft: the bounds as seen in its parent, transformed by `matrix`.
+    #[no_dynamic]
+    fn bounds_in_parent(self, matrix: &Matrix, mode: BoundsMode) -> Rectangle<Twips> {
+        if self.base().in_space() {
+            *matrix * self.seen_in_parent(self.bounds(mode))
+        } else {
+            self.bounds_with_transform(&(*matrix * self.base().matrix()), mode)
+        }
+    }
+
+    /// SplashCraft: the same for what is drawn, filters included.
+    #[no_dynamic]
+    fn render_bounds_in_parent(self, matrix: &Matrix, view_matrix: &Matrix) -> Rectangle<Twips> {
+        if self.base().in_space() {
+            let own = self.render_bounds_with_transform(&Matrix::IDENTITY, true, view_matrix);
+            *matrix * self.seen_in_parent(own)
+        } else {
+            let matrix = *matrix * self.base().matrix();
+            self.render_bounds_with_transform(&matrix, true, view_matrix)
+        }
+    }
+
+    /// SplashCraft: around `own`, a part of this object in space, as seen in its parent.
+    #[no_dynamic]
+    fn seen_in_parent(self, own: Rectangle<Twips>) -> Rectangle<Twips> {
+        let whole = self.space_to_global(false);
+        let seen = quad_bounds(own, |x, y| {
+            let (x, y) = whole?.project(x, y, 0.0);
+            match self.parent() {
+                Some(parent) => parent.global_to_local_pixels(x, y),
+                None => Some((x, y)),
+            }
+        });
+        seen.unwrap_or_default()
+    }
+
+    /// SplashCraft: from this object's coordinates (in pixels, with `z`) to the stage's, if it or
+    /// something it is in is in space.
+    #[no_dynamic]
+    fn space_to_global(self, own_scroll_rect: bool) -> Option<Matrix3D> {
+        let mut any = false;
+        let mut node: Option<DisplayObject<'gc>> = Some(self.into());
+        while let Some(object) = node
+            && !any
+        {
+            any = object.base().in_space();
+            node = object.parent();
+        }
+        if !any {
+            return None;
+        }
+
+        let mut chain = Vec::new();
+        let mut stack = TransformStack::new();
+        let mut node: Option<DisplayObject<'gc>> = Some(self.into());
+        while let Some(object) = node {
+            if let Some(stage) = object.as_stage() {
+                stack.set_stage_width(stage.perspective_width() as f32);
+                break;
+            }
+            chain.push(object);
+            node = object.parent();
+        }
+        for (i, object) in chain.iter().enumerate().rev() {
+            stack.push(&object.base().transform(true));
+            if let Some(rect) = object.scroll_rect()
+                && (i > 0 || own_scroll_rect)
+                && !object.base().in_space()
+            {
+                stack.push(&Transform {
+                    matrix: Matrix::translate(-rect.x_min, -rect.y_min),
+                    ..Default::default()
+                });
+            }
+        }
+        Some(stack.whole())
+    }
+
+    /// SplashCraft: `global_to_local` in pixels, not rounded.
+    #[no_dynamic]
+    fn global_to_local_pixels(self, x: f64, y: f64) -> Option<(f64, f64)> {
+        if self.as_stage().is_some() {
+            return Some((x, y));
+        }
+        match self.space_to_global(true) {
+            Some(whole) => whole.unproject(x, y),
+            None => {
+                let local = self.global_to_local_matrix()? * Point::from_pixels(x, y);
+                Some((local.x.to_pixels(), local.y.to_pixels()))
+            }
+        }
     }
 
     #[no_dynamic]
@@ -1554,6 +1776,11 @@ pub trait TDisplayObject<'gc>:
     /// Converts a local position to a global stage position
     #[no_dynamic]
     fn local_to_global(self, local: Point<Twips>) -> Point<Twips> {
+        if let Some(whole) = self.space_to_global(true) {
+            // SplashCraft: in whole pixels, as in the real player.
+            let (x, y) = whole.project(local.x.to_pixels(), local.y.to_pixels(), 0.0);
+            return Point::from_pixels(x.round(), y.round());
+        }
         self.local_to_global_matrix() * local
     }
 
@@ -1561,6 +1788,10 @@ pub trait TDisplayObject<'gc>:
     /// Returns `None` if the object has zero scale.
     #[no_dynamic]
     fn global_to_local(self, global: Point<Twips>) -> Option<Point<Twips>> {
+        if let Some(whole) = self.space_to_global(true) {
+            let (x, y) = whole.unproject(global.x.to_pixels(), global.y.to_pixels())?;
+            return Some(Point::from_pixels(x, y));
+        }
         self.global_to_local_matrix().map(|matrix| matrix * global)
     }
 
@@ -1582,6 +1813,10 @@ pub trait TDisplayObject<'gc>:
     /// This matches Flash's behavior for `mouseX`/`mouseY` on an object with zero scale.
     #[no_dynamic]
     fn local_mouse_position(self, context: &UpdateContext<'gc>) -> Point<Twips> {
+        if self.space_to_global(true).is_some() {
+            let mouse = *context.mouse_position;
+            return self.global_to_local(mouse).unwrap_or(mouse);
+        }
         let stage = context.stage;
         let pixel_ratio = stage.view_matrix().a;
         let virtual_to_device = Matrix::scale(pixel_ratio, pixel_ratio);
@@ -3072,8 +3307,6 @@ bitflags! {
         /// If this AVM1 object is pending removal (will be removed on the next frame).
         const AVM1_PENDING_REMOVAL     = 1 << 13;
 
-        /// Whether this object has matrix3D (used for stubbing).
-        const HAS_MATRIX3D_STUB        = 1 << 14;
 
         /// Whether this object has been placed by an AVM1 method,
         /// i.e. attachMovie, createEmptyMovieClip, duplicateMovieClip.

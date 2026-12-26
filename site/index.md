@@ -16,4 +16,6 @@ AVM1 and AVM2 bytecode, and decompiles scripts back into ActionScript.
 - [Download]({{ site.github.repository_url }}/releases/latest): Windows installer, macOS app,
   Linux packages (deb, rpm, AppImage, Flatpak, snap)
 - [User guide]({{ "/guide/" | relative_url }})
+- [Reference manuals]({{ "/manuals/" | relative_url }}): ActionScript 1.0, 2.0 and 3.0, their classes,
+  JSFL, and AVM1 and AVM2 bytecode
 - [Source code]({{ site.github.repository_url }}), licensed under MIT or Apache 2.0

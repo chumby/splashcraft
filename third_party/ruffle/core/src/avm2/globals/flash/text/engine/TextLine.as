@@ -6,6 +6,7 @@ package flash.text.engine {
     import flash.display.DisplayObject;
     import flash.display.DisplayObjectContainer;
     import flash.errors.IllegalOperationError;
+    import flash.events.EventDispatcher;
     import flash.geom.Rectangle;
     import flash.ui.ContextMenu;
 
@@ -42,6 +43,20 @@ package flash.text.engine {
         public function get totalDescent():Number {
             stub_getter("flash.text.engine.TextLine", "totalDescent");
             return this.descent;
+        }
+
+        [API("670")]
+        public function get totalHeight():Number {
+            return this.totalAscent + this.totalDescent;
+        }
+
+        // SplashCraft: lines have no regions for event mirrors.
+        public function get mirrorRegions():Vector.<TextLineMirrorRegion> {
+            return null;
+        }
+
+        public function getMirrorRegion(mirror:EventDispatcher):TextLineMirrorRegion {
+            return null;
         }
 
         public function get unjustifiedTextWidth():Number {
@@ -111,12 +126,19 @@ package flash.text.engine {
 
         public function getAtomTextBlockBeginIndex(index:int):int {
             stub_method("flash.text.engine.TextLine", "getAtomTextBlockBeginIndex");
-            return 0;
+            return checkedAtom(index);
         }
 
         public function getAtomTextBlockEndIndex(index:int):int {
             stub_method("flash.text.engine.TextLine", "getAtomTextBlockEndIndex");
-            return 0;
+            return checkedAtom(index) + 1;
+        }
+
+        private function checkedAtom(index:int):int {
+            if (index < 0 || index >= this.atomCount) {
+                Error.throwError(RangeError, 2006);
+            }
+            return this.textBlockBeginIndex + index;
         }
 
         public function getAtomTextRotation(index:int):String {

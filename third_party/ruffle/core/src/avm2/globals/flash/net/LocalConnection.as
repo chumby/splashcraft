@@ -7,6 +7,8 @@ package flash.net {
 
     [Ruffle(InstanceAllocator)]
     public class LocalConnection extends EventDispatcher {
+        private var _perUser:Boolean = false;
+
         public function LocalConnection() {
             super();
         }
@@ -17,6 +19,17 @@ package flash.net {
         }
 
         public native function get domain():String;
+
+        // SplashCraft: kept only; the setting concerned one system's several users.
+        [API("667")]
+        public function get isPerUser():Boolean {
+            return this._perUser;
+        }
+
+        [API("667")]
+        public function set isPerUser(newValue:Boolean):void {
+            this._perUser = newValue;
+        }
 
         public native function close():void;
 

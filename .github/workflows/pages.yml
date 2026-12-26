@@ -1,10 +1,16 @@
-# The project's web pages: site/, with the app's user guide as guide.md.
+# The project's web pages: site/, with the app's user guide as guide.md and the reference
+# manuals (made by crates/manuals) in manuals/.
 name: Pages
 
 on:
   push:
     branches: [main]
-    paths: ["site/**", "crates/splashcraft/help/**", ".github/workflows/pages.yml"]
+    paths:
+      - "site/**"
+      - "crates/splashcraft/help/**"
+      - "manuals/**"
+      - "crates/manuals/**"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -30,6 +36,10 @@ jobs:
                 crates/splashcraft/help/splashcraft-help.md
           } > site/guide.md
           grep -q '{:toc}' site/guide.md
+      - uses: dtolnay/rust-toolchain@master
+        with: { toolchain: "1.100" }
+      - name: The manuals
+        run: cargo run --locked -p manuals -- site/manuals
       - uses: actions/configure-pages@v5
       - uses: actions/jekyll-build-pages@v1
         with: { source: ./site, destination: ./_site }

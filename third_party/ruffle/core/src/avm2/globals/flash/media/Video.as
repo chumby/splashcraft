@@ -1,53 +1,33 @@
 package flash.media {
     import __ruffle__.stub_method;
-    import __ruffle__.stub_getter;
 
     import flash.display.DisplayObject
     import flash.net.NetStream
 
     [Ruffle(InstanceAllocator)]
     public class Video extends DisplayObject {
-        private var _deblocking:int;
-        private var _smoothing:Boolean;
-        private var _videoWidth:int;
-        private var _videoHeight:int;
-
         public function Video(width:int = 320, height:int = 240) {
             this.init(width, height);
         }
 
         private native function init(width:int, height:int);
 
-        public function get deblocking():int {
-            return this._deblocking;
-        }
+        public native function get deblocking():int;
+        public native function set deblocking(value:int):void;
 
-        public function set deblocking(value:int):void {
-            this._deblocking = value;
-        }
+        public native function get smoothing():Boolean;
+        public native function set smoothing(value:Boolean):void;
 
-        public function get smoothing():Boolean {
-            return this._smoothing;
-        }
+        public native function get videoWidth():int;
+        public native function get videoHeight():int;
 
-        public function set smoothing(value:Boolean):void {
-            this._smoothing = value;
-        }
-
-        public function get videoWidth():int {
-            stub_getter("flash.media.Video", "videoWidth");
-            return 0;
-        }
-
-        public function get videoHeight():int {
-            stub_getter("flash.media.Video", "videoHeight");
-            return 0;
+        // SplashCraft: there is no picture from a camera.
+        public function attachCamera(camera:Camera):void {
+            stub_method("flash.media.Video", "attachCamera");
         }
 
         public native function attachNetStream(netStream:NetStream):void;
 
-        public function clear():void {
-            stub_method("flash.media.Video", "clear");
-        }
+        public native function clear():void;
     }
 }

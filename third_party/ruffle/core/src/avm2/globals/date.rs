@@ -255,7 +255,13 @@ pub fn call_handler<'gc>(
     _this: Value<'gc>,
     _args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    activation.avm2().classes().date.construct(activation, &[])
+    // SplashCraft: the present time as text, as in the real player.
+    let now = activation
+        .avm2()
+        .classes()
+        .date
+        .construct(activation, &[])?;
+    to_string(activation, now, FunctionArgs::AsArgs(&[]))
 }
 
 /// Implements `getTime` method.
@@ -979,7 +985,8 @@ pub fn to_locale_string<'gc>(
     {
         Ok(AvmString::new_utf8(
             activation.gc(),
-            date.format("%a %b %-d %-Y %T %p").to_string(),
+            // SplashCraft: 12 hours, as the real player has.
+            date.format("%a %b %-d %-Y %I:%M:%S %p").to_string(),
         )
         .into())
     } else {
@@ -1021,7 +1028,8 @@ pub fn to_locale_time_string<'gc>(
         .date_time()
         .map(|date| date.with_timezone(&activation.context.locale.get_timezone()))
     {
-        Ok(AvmString::new_utf8(activation.gc(), date.format("%T %p").to_string()).into())
+        // SplashCraft: 12 hours, as the real player has.
+        Ok(AvmString::new_utf8(activation.gc(), date.format("%I:%M:%S %p").to_string()).into())
     } else {
         Ok(istr!("Invalid Date").into())
     }

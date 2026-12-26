@@ -1,141 +1,209 @@
 package flash.globalization {
-    import __ruffle__.stub_constructor;
-    import __ruffle__.stub_getter;
-    import __ruffle__.stub_method;
-
     [API("667")]
     public final class NumberFormatter {
-        private var _decimalSeparator = ".";
-        private var _digitsType = NationalDigitsType.EUROPEAN;
-        private var _fractionalDigits = 2;
-        private var _groupingPattern = "3;*";
-        private var _groupingSeparator = ",";
-        private var _leadingZero = true;
-        private var _localeIDName:String;
-        private var _negativeNumberFormat = 1;
-        private var _negativeSymbol = "-";
-        private var _trailingZeros = true;
-        private var _useGrouping = true;
+        // SplashCraft: formats and reads; the locales are in LocaleData.
+        private static const NEGATIVE:Array = ["(#)", "-#", "- #", "#-", "# -"];
+
+        private var _locale:LocaleData;
+        private var _requested:String;
+        private var _text:NumberText;
+        private var _negativeNumberFormat:uint = 1;
 
         public function NumberFormatter(requestedLocaleIDName:String) {
-            stub_constructor("flash.globalization.NumberFormatter");
-            this._localeIDName = requestedLocaleIDName;
+            this._locale = new LocaleData(requestedLocaleIDName);
+            this._requested = LocaleData.tidy(requestedLocaleIDName);
+            this._text = new NumberText(
+                this._locale.decimal, this._locale.group, 3, false, this._locale.status
+            );
         }
 
         public function get actualLocaleIDName():String {
-            stub_getter("flash.globalization.NumberFormatter", "actualLocaleIDName");
-            return this._localeIDName;
+            return this._locale.name;
         }
 
-        public function get decimalSeparator():String {
-            return this._decimalSeparator;
-        }
-        public function set decimalSeparator(value:String):void {
-            this._decimalSeparator = value;
+        public function get requestedLocaleIDName():String {
+            return this._requested;
         }
 
-        public function get digitsType():uint {
-            return this._digitsType;
-        }
-        public function set digitsType(value:uint):void {
-            this._digitsType = value;
-        }
-
-        public function get fractionalDigits():int {
-            return this._fractionalDigits;
-        }
-        public function set fractionalDigits(value:int):void {
-            this._fractionalDigits = value;
-        }
-
-        public function get groupingPattern():String {
-            return this._groupingPattern;
-        }
-        public function set groupingPattern(value:String):void {
-            this._groupingPattern = value;
-        }
-
-        public function get groupingSeparator():String {
-            return this._groupingSeparator;
-        }
-        public function set groupingSeparator(value:String):void {
-            this._groupingSeparator = value;
+        public static function getAvailableLocaleIDNames():Vector.<String> {
+            return LocaleData.names();
         }
 
         public function get lastOperationStatus():String {
-            stub_getter("flash.globalization.NumberFormatter", "lastOperationStatus");
-            return LastOperationStatus.NO_ERROR;
+            return this._text.status;
+        }
+
+        public function get decimalSeparator():String {
+            return this._text.decimalSeparator;
+        }
+
+        public function set decimalSeparator(value:String):void {
+            if (value == null) {
+                Error.throwError(TypeError, 2007, "decimalSeparator");
+            }
+            this._text.decimalSeparator = value;
+            this._text.status = LastOperationStatus.NO_ERROR;
+        }
+
+        public function get groupingSeparator():String {
+            return this._text.groupingSeparator;
+        }
+
+        public function set groupingSeparator(value:String):void {
+            if (value == null) {
+                Error.throwError(TypeError, 2007, "groupingSeparator");
+            }
+            this._text.groupingSeparator = value;
+            this._text.status = LastOperationStatus.NO_ERROR;
+        }
+
+        public function get negativeSymbol():String {
+            return this._text.negativeSymbol;
+        }
+
+        public function set negativeSymbol(value:String):void {
+            if (value == null) {
+                Error.throwError(TypeError, 2007, "negativeSymbol");
+            }
+            this._text.negativeSymbol = value;
+            this._text.status = LastOperationStatus.NO_ERROR;
         }
 
         public function get leadingZero():Boolean {
-            return this._leadingZero;
+            return this._text.leadingZero;
         }
+
         public function set leadingZero(value:Boolean):void {
-            this._leadingZero = value;
+            this._text.leadingZero = value;
+            this._text.status = LastOperationStatus.NO_ERROR;
+        }
+
+        public function get trailingZeros():Boolean {
+            return this._text.trailingZeros;
+        }
+
+        public function set trailingZeros(value:Boolean):void {
+            this._text.trailingZeros = value;
+            this._text.status = LastOperationStatus.NO_ERROR;
+        }
+
+        public function get useGrouping():Boolean {
+            return this._text.useGrouping;
+        }
+
+        public function set useGrouping(value:Boolean):void {
+            this._text.useGrouping = value;
+            this._text.status = LastOperationStatus.NO_ERROR;
+        }
+
+        public function get digitsType():uint {
+            return this._text.digitsType;
+        }
+
+        public function set digitsType(value:uint):void {
+            this._text.digitsType = value;
+            this._text.status = LastOperationStatus.NO_ERROR;
+        }
+
+        public function get fractionalDigits():int {
+            return this._text.fractionalDigits;
+        }
+
+        public function set fractionalDigits(value:int):void {
+            this._text.setFractionalDigits(value);
+        }
+
+        public function get groupingPattern():String {
+            return this._text.groupingPattern;
+        }
+
+        public function set groupingPattern(value:String):void {
+            this._text.setGroupingPattern(value);
         }
 
         public function get negativeNumberFormat():uint {
             return this._negativeNumberFormat;
         }
+
         public function set negativeNumberFormat(value:uint):void {
-            if (value >= 0 && value <= 4) {
+            if (value <= 4) {
                 this._negativeNumberFormat = value;
+                this._text.status = LastOperationStatus.NO_ERROR;
+            } else {
+                this._text.status = LastOperationStatus.INVALID_ATTR_VALUE;
             }
         }
 
-        public function get negativeSymbol():String {
-            return this._negativeSymbol;
-        }
-        public function set negativeSymbol(value:String):void {
-            this._negativeSymbol = value;
-        }
-
-        public function get requestedLocaleIDName():String {
-            return this._localeIDName;
-        }
-
-        public function get trailingZeros():Boolean {
-            return this._trailingZeros;
-        }
-        public function set trailingZeros(value:Boolean):void {
-            this._trailingZeros = value;
-        }
-
-        public function get useGrouping():Boolean {
-            return this._useGrouping;
-        }
-        public function set useGrouping(value:Boolean):void {
-            this._useGrouping = value;
-        }
-
         public function formatInt(value:int):String {
-            stub_method("flash.globalization.NumberFormatter", "formatInt");
-            return value.toString();
-        }
-
-        public function formatNumber(value:Number):String {
-            stub_method("flash.globalization.NumberFormatter", "formatNumber");
-            return value.toString();
+            return formatNumber(value);
         }
 
         public function formatUint(value:uint):String {
-            stub_method("flash.globalization.NumberFormatter", "formatUint");
-            return value.toString();
+            return formatNumber(value);
         }
 
-        public static function getAvailableLocaleIDNames():Vector.<String> {
-            stub_method("flash.globalization.NumberFormatter", "getAvailableLocaleIDNames");
-            return new <String>["en-US"];
+        public function formatNumber(value:Number):String {
+            var text:String = this._text.format(value);
+            if (!(value < 0)) {
+                return text;
+            }
+            var symbol:String = this._text.negativeSymbol;
+            return NEGATIVE[this._negativeNumberFormat].replace(/[-#]/g, function(c:String, ...rest):String {
+                return c == "#" ? text : symbol;
+            });
         }
 
+        // The first number in a text, wherever it is.
         public function parse(parseString:String):NumberParseResult {
-            stub_method("flash.globalization.NumberFormatter", "parse");
-            return new NumberParseResult();
+            if (parseString == null) {
+                Error.throwError(TypeError, 2007, "parseString");
+            }
+            if (parseString == "") {
+                this._text.status = LastOperationStatus.ILLEGAL_ARGUMENT_ERROR;
+                return new NumberParseResult();
+            }
+            var start:int = 0;
+            while (start < parseString.length && !/\d/.test(parseString.charAt(start)) &&
+                    isNaN(this._text.read(parseString.charAt(start)))) {
+                start++;
+            }
+            if (start == parseString.length) {
+                this._text.status = LastOperationStatus.PARSE_ERROR;
+                return new NumberParseResult();
+            }
+            if (start > 0 && parseString.charAt(start - 1) == this._text.decimalSeparator) {
+                start--;
+            }
+            var end:int = start;
+            var points:int = 0;
+            while (end < parseString.length && this._text.isPart(parseString.charAt(end))) {
+                if (parseString.charAt(end) == this._text.decimalSeparator && ++points > 1) {
+                    break;
+                }
+                end++;
+            }
+            var value:Number = this._text.read(parseString.substring(start, end));
+            var before:String = parseString.substr(0, start).replace(/\s+$/, "");
+            var symbol:String = this._text.negativeSymbol;
+            if (symbol != "" && before.length >= symbol.length && before.substr(-symbol.length) == symbol) {
+                value = -value;
+                start = before.length - symbol.length;
+            }
+            this._text.status = LastOperationStatus.NO_ERROR;
+            return new NumberParseResult(value, start, end);
         }
 
         public function parseNumber(parseString:String):Number {
-            stub_method("flash.globalization.NumberFormatter", "parseNumber");
-            return Number(parseString);
+            var result:NumberParseResult = parse(parseString);
+            if (this._text.status != LastOperationStatus.NO_ERROR) {
+                return NaN;
+            }
+            var around:String = parseString.substr(0, result.startIndex) + parseString.substr(result.endIndex);
+            if (/\S/.test(around)) {
+                this._text.status = LastOperationStatus.PARSE_ERROR;
+                return NaN;
+            }
+            return result.value;
         }
     }
 }

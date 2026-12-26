@@ -35,6 +35,7 @@ pub(crate) const PANEL_TABS: &[(&str, &str, &str)] = &[
     ("SCRIPTS", "Scripts", "Scripts"),
     ("BEHAVIORS", "Behaviors", "Behaviors"),
     ("SWF CONTENTS", "SWF Contents", "SWF Contents"),
+    ("MANUALS", "Other Panels ▸ Manuals", "Manuals"),
 ];
 
 /// The Project panel's index in `PANEL_TABS`.
@@ -47,6 +48,9 @@ pub(crate) const SCRIPTS_TAB: usize = 19;
 
 /// The SWF Contents panel's index in `PANEL_TABS`.
 pub(crate) const SWF_TAB: usize = 21;
+
+/// The Manuals panel's index in `PANEL_TABS`.
+pub(crate) const MANUALS_TAB: usize = 22;
 
 /// A Library panel's document menu and pin.
 #[derive(Debug, Clone, Default)]
@@ -798,6 +802,10 @@ impl App {
             self.swf_acts.extend(acts);
             return;
         }
+        if tab == MANUALS_TAB {
+            self.manuals.show(ui);
+            return;
+        }
         if tab == 1 && self.session.is_some() {
             self.library_pane(ui, None, commands);
             return;
@@ -1487,6 +1495,8 @@ impl App {
             egui::vec2(340.0, 480.0)
         } else if p == dock::Pane::Panel(PANEL_TABS[SWF_TAB].0.into()) {
             egui::vec2(460.0, 600.0)
+        } else if p == dock::Pane::Panel(PANEL_TABS[MANUALS_TAB].0.into()) {
+            egui::vec2(820.0, 640.0)
         } else {
             egui::vec2(300.0, 360.0)
         };

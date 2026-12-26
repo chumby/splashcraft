@@ -1,6 +1,5 @@
 package flash.net {
-    import __ruffle__.stub_method;
-
+    import flash.errors.IOError;
     import flash.events.EventDispatcher;
     import flash.net.URLRequest;
 
@@ -17,6 +16,10 @@ package flash.net {
         [Ruffle(NativeAccessible)]
         public var bytesTotal:uint;
 
+        // SplashCraft: which loading is under way; an answer to another one is dropped. 0 before the first.
+        [Ruffle(NativeAccessible)]
+        private var _loading:int;
+
         public function URLLoader(request:URLRequest = null) {
             if (request != null) {
                 this.load(request);
@@ -26,7 +29,10 @@ package flash.net {
         public native function load(request:URLRequest):void;
 
         public function close():void {
-            stub_method("flash.net.URLLoader", "close");
+            if (this._loading == 0) {
+                throw new IOError("Error #2029: This URLStream object does not have a stream opened.", 2029);
+            }
+            this._loading++;
         }
     }
 }

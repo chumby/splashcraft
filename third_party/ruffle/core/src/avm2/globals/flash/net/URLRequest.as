@@ -7,7 +7,7 @@ package flash.net {
         private var _url:String;
 
         [Ruffle(NativeAccessible)]
-        private var _contentType:String = "application/x-www-form-urlencoded"; // ignored
+        private var _contentType:String = null; // SplashCraft: null as in the legacy player; "application/x-www-form-urlencoded" is sent
 
         [Ruffle(NativeAccessible)]
         private var _requestHeaders:Array = [];
@@ -75,6 +75,10 @@ package flash.net {
         }
 
         public function set digest(value:String):void {
+            // SplashCraft: a SHA-256 digest in hexadecimal, or none.
+            if (value != null && !/^[0-9A-Fa-f]{64}$/.test(value)) {
+                throw new ArgumentError("Error #2034: An invalid digest was supplied.", 2034);
+            }
             this._digest = value;
         }
     }

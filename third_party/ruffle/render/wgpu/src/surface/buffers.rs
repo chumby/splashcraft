@@ -1,6 +1,7 @@
 use crate::buffer_builder::{BufferBuilder, BufferFull};
 use crate::descriptors::{Descriptors, Quad};
 use crate::{PosColorVertex, PosUvVertex, PosVertex, Transforms};
+use ruffle_render::matrix3d::Matrix3D;
 use ruffle_render::transform::Transform;
 use std::ops::Range;
 use wgpu::util::StagingBelt;
@@ -190,19 +191,16 @@ impl ChunkBufferBuilder {
         }
     }
 
-    pub fn add_transform(&mut self, transform: &Transform) -> Result<u32, BufferFull> {
+    pub fn add_transform(
+        &mut self,
+        transform: &Transform,
+        projection: Option<&Matrix3D>,
+    ) -> Result<u32, BufferFull> {
+        // SplashCraft: `projection` gives points in the picture too, with the perspective's w.
+        let matrix = Matrix3D::from_matrix(transform.matrix);
+        let matrix = projection.map_or(matrix, |projection| projection.multiply(&matrix));
         let instance = Transforms {
-            world_matrix: [
-                [transform.matrix.a, transform.matrix.b, 0.0, 0.0],
-                [transform.matrix.c, transform.matrix.d, 0.0, 0.0],
-                [0.0, 0.0, 1.0, 0.0],
-                [
-                    transform.matrix.tx.to_pixels() as f32,
-                    transform.matrix.ty.to_pixels() as f32,
-                    transform.tz as f32,
-                    1.0,
-                ],
-            ],
+            world_matrix: bytemuck::cast(matrix.raw_data),
             mult_color: transform.color_transform.mult_rgba_normalized(),
             add_color: transform.color_transform.add_rgba_normalized(),
         };

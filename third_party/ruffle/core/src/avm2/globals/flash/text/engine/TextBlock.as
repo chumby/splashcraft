@@ -142,5 +142,57 @@ package flash.text.engine {
         public native function get lastLine():TextLine;
 
         public native function releaseLines(start:TextLine, end:TextLine):void;
+
+        // SplashCraft: the rest of the class. An atom is a character here.
+        public function releaseLineCreationData():void {}
+
+        public function getTextLineAtCharIndex(charIndex:int):TextLine {
+            for (var line:TextLine = this.firstLine; line; line = line.nextLine) {
+                if (charIndex >= line.textBlockBeginIndex && charIndex < line.textBlockBeginIndex + line.rawTextLength) {
+                    return line;
+                }
+            }
+            return null;
+        }
+
+        public function findNextAtomBoundary(afterCharIndex:int):int {
+            return findBoundary(afterCharIndex, 1, false);
+        }
+
+        public function findPreviousAtomBoundary(beforeCharIndex:int):int {
+            return findBoundary(beforeCharIndex, -1, false);
+        }
+
+        public function findNextWordBoundary(afterCharIndex:int):int {
+            return findBoundary(afterCharIndex, 1, true);
+        }
+
+        public function findPreviousWordBoundary(beforeCharIndex:int):int {
+            return findBoundary(beforeCharIndex, -1, true);
+        }
+
+        private function findBoundary(from:int, step:int, word:Boolean):int {
+            var text:String = this.content && this.content.rawText ? this.content.rawText : "";
+            var at:int = from + step;
+            if (from < 0 || from > text.length || at < 0 || at > text.length) {
+                Error.throwError(ArgumentError, 2006);
+            }
+            while (at > 0 && at < text.length && !isBoundary(text, at, word)) {
+                at += step;
+            }
+            return at;
+        }
+
+        private static function isBoundary(text:String, at:int, word:Boolean):Boolean {
+            var next:Number = text.charCodeAt(at);
+            if (next >= 0xDC00 && next < 0xE000) {
+                return false;
+            }
+            return !word || !(isLetter(text.charAt(at - 1)) && isLetter(text.charAt(at)));
+        }
+
+        private static function isLetter(c:String):Boolean {
+            return /[\w']/.test(c) || c.toLowerCase() != c.toUpperCase();
+        }
     }
 }

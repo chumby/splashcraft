@@ -210,3 +210,11 @@ include "flash/errors/MemoryError.as"
 ---
     [API("682")]
 >>>
+
+# --- The legacy player's value, and in the FP9 and FP10 libraries' signature.
+@ Number.as
+<<<
+        public static const MIN_VALUE:Number = 2.2250738585072014e-308;
+---
+        public static const MIN_VALUE:Number = 5e-324;
+>>>

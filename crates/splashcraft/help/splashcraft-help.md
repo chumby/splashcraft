@@ -2210,6 +2210,20 @@ From the command line, `splashcraft-cli extract MOVIE.swf` writes the same files
 at `--scale` times the stage size and with `--transparent` for no background.
 `--only images,sounds` limits the kinds, and `--list` only lists the parts.
 
+## Manuals
+
+Help > Manuals (or Window > Other Panels > Manuals) opens the reference manuals: the
+*ActionScript 2.0 Language Reference*, the *ActionScript 3.0 Language Reference*,
+*ActionScript 2.0 Classes and Functions* and *ActionScript 3.0 Classes and Functions* (still being
+written). They are part of SplashCraft and need no connection.
+
+- The list on the left has the manuals, with the chapters of the one you are reading; the chapter
+  shown has its sections below it. In a narrow panel the list is behind the **Contents ▼** button.
+- **Back** and **Forward** go through the pages you have been to.
+- Type in **Search** to list the sections with all the words you typed, in any case. Click one to
+  go there; the x button ends the search.
+- Text and examples can be selected and copied (Ctrl+C) into a script.
+
 ## Keyboard shortcuts, the Tools panel and font mapping
 
 - **Edit > Keyboard Shortcuts…** lists the commands with their keys in seven groups: the

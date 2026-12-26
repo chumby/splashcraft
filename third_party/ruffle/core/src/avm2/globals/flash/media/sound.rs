@@ -326,15 +326,18 @@ pub fn load_pcm_from_byte_array<'gc>(
 
 /// Implements `Sound.id3`
 pub fn get_id3<'gc>(
-    _activation: &mut Activation<'_, 'gc>,
+    activation: &mut Activation<'_, 'gc>,
     this: Value<'gc>,
     _args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
     let this = this.as_object().unwrap();
 
-    if let Some(id3) = this.as_sound_object().unwrap().id3() {
-        Ok(id3.into())
-    } else {
-        Ok(Value::Null)
+    // SplashCraft: an empty one before anything is known, as in the legacy player.
+    let sound = this.as_sound_object().unwrap();
+    if sound.id3().is_none() {
+        let id3info = activation.avm2().classes().id3info;
+        let id3 = id3info.construct(activation, &[])?.as_object();
+        sound.set_id3(activation.gc(), id3);
     }
+    Ok(sound.id3().map_or(Value::Null, Into::into))
 }

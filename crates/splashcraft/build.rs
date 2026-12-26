@@ -14,6 +14,7 @@ const LANG_EN_US: u16 = 0x0409;
 
 fn main() {
     as3_api();
+    manuals();
     let ico = PathBuf::from(env::var("CARGO_MANIFEST_DIR").unwrap())
         .join("../../packaging/windows/splashcraft.ico");
     println!("cargo:rerun-if-changed={}", ico.display());
@@ -54,6 +55,26 @@ fn as3_api() {
     }
     let out = PathBuf::from(env::var("OUT_DIR").unwrap()).join("as3_api.txt");
     fs::write(out, text).unwrap();
+}
+
+/// The manuals (`manuals/<folder>/*.md`) as a table of their pages' texts, into
+/// `$OUT_DIR/manuals.rs`: the manuals and pages in the order of `crates/manuals`.
+fn manuals() {
+    let root = PathBuf::from(env::var("CARGO_MANIFEST_DIR").unwrap()).join("../../manuals");
+    let root = fs::canonicalize(&root).unwrap_or(root);
+    println!("cargo:rerun-if-changed={}", root.display());
+    let mut out = String::from("&[\n");
+    for m in manuals::read(&root).unwrap_or_else(|e| panic!("{e}")) {
+        out += &format!("({:?}, &[\n", m.folder);
+        for p in m.pages {
+            let file = p.file.display().to_string();
+            out += &format!("({:?}, include_str!({file:?})),\n", p.name);
+        }
+        out += "]),\n";
+    }
+    out += "]\n";
+    let to = PathBuf::from(env::var("OUT_DIR").unwrap()).join("manuals.rs");
+    fs::write(to, out).unwrap();
 }
 
 fn u16_at(b: &[u8], at: usize) -> Result<u16, String> {

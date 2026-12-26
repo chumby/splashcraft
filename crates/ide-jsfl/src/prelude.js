@@ -1881,6 +1881,12 @@ var fl = (function () {
           }
           var r = edit(doc, op, args, text);
           if (op === "getCustomFill" && r && f === "toolbar") setHidden(r, "__toolbarMatrix", JSON.stringify(r.matrix));
+          // The new symbol's item.
+          if (op === "convertToSymbol") {
+            var its = doc.library.items;
+            for (var n = 0; n < its.length; n++) if (its[n].name === r) return its[n];
+            return null;
+          }
           // Methods that return nothing answer undefined, as in legacy 5.5.
           return r === null ? undefined : r;
         };
@@ -2679,6 +2685,8 @@ var fl = (function () {
       return saveDoc(doc, String(uri));
     },
     closeDocument: function (doc) {
+      // A document that isn't there must not close the one in front.
+      if (arguments.length && !doc) throw new Error("closeDocument: Argument number 1 is invalid.");
       doc = doc || current;
       if (!doc) return false;
       doc.close();
@@ -2962,6 +2970,8 @@ var fl = (function () {
   setHidden(api, "__fire", fire);
   return api;
 })();
+// The older name, which scripts still use.
+var flash = fl;
 
 // alert, confirm and prompt: XMLUI dialogs (a host without a user interface answers
 // Cancel: confirm false, prompt null).

@@ -105,13 +105,20 @@ pub fn close<'gc>(
 }
 
 pub fn get_bytes_available<'gc>(
-    _activation: &mut Activation<'_, 'gc>,
+    activation: &mut Activation<'_, 'gc>,
     this: Value<'gc>,
     _args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
     let this = this.as_object().unwrap();
 
     if let Some(socket) = this.as_socket() {
+        // SplashCraft: an error without a connection, unless there is something left to read.
+        let connected = socket
+            .handle()
+            .is_some_and(|handle| activation.context.sockets.is_connected(handle));
+        if !connected && socket.read_buffer().is_empty() {
+            return Err(make_error_2002(activation));
+        }
         return Ok(Value::from_usize_lossy(socket.read_buffer().len()));
     }
 

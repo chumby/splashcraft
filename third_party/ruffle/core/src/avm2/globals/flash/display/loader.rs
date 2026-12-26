@@ -5,7 +5,7 @@ use indexmap::IndexMap;
 
 use crate::avm2::ClassObject;
 use crate::avm2::activation::Activation;
-use crate::avm2::error::make_error_2007;
+use crate::avm2::error::{make_error_2007, make_error_2096};
 use crate::avm2::globals::flash::display::display_object::initialize_for_allocator;
 use crate::avm2::globals::slots::flash_display_loader as loader_slots;
 use crate::avm2::globals::slots::flash_net_url_request as url_request_slots;
@@ -141,6 +141,64 @@ pub fn load<'gc>(
     Ok(Value::Undefined)
 }
 
+/// Whether a script may send this header.
+fn is_header_allowed(name: &str, value: &str) -> bool {
+    const FORBIDDEN: &[&str] = &[
+        "accept-charset",
+        "accept-encoding",
+        "accept-ranges",
+        "age",
+        "allow",
+        "allowed",
+        "connect",
+        "connection",
+        "content-length",
+        "content-location",
+        "content-range",
+        "cookie",
+        "date",
+        "delete",
+        "etag",
+        "expect",
+        "get",
+        "head",
+        "host",
+        "if-modified-since",
+        "keep-alive",
+        "last-modified",
+        "location",
+        "max-forwards",
+        "options",
+        "origin",
+        "post",
+        "proxy-authenticate",
+        "proxy-authorization",
+        "proxy-connection",
+        "public",
+        "put",
+        "range",
+        "referer",
+        "request-range",
+        "retry-after",
+        "server",
+        "te",
+        "trace",
+        "trailer",
+        "transfer-encoding",
+        "upgrade",
+        "uri",
+        "user-agent",
+        "vary",
+        "via",
+        "warning",
+        "www-authenticate",
+        "x-flash-version",
+    ];
+    !FORBIDDEN.contains(&name.to_ascii_lowercase().as_str())
+        && !name.contains([' ', ':', '\r', '\n'])
+        && !value.contains(['\r', '\n'])
+}
+
 pub fn request_from_url_request<'gc>(
     activation: &mut Activation<'_, 'gc>,
     url_request: Object<'gc>,
@@ -181,6 +239,11 @@ pub fn request_from_url_request<'gc>(
                     .coerce_to_string(activation)?
                     .to_string();
 
+                // SplashCraft: headers that scripts can't send, as in the legacy player.
+                if !is_header_allowed(&name, &value) {
+                    return Err(make_error_2096(activation, &name));
+                }
+
                 // Note - testing with Flash Player shows that later entries in the array
                 // overwrite earlier ones with the same name. Flash Player never sends an HTTP
                 // request with duplicate headers
@@ -207,10 +270,11 @@ pub fn request_from_url_request<'gc>(
             None
         }
         (NavigationMethod::Post, data) => {
-            let content_type = url_request
-                .get_slot(url_request_slots::_CONTENT_TYPE)
-                .coerce_to_string(activation)?
-                .to_string();
+            // SplashCraft: `contentType` is null unless it was set.
+            let content_type = match url_request.get_slot(url_request_slots::_CONTENT_TYPE) {
+                Value::Null => "application/x-www-form-urlencoded".to_string(),
+                content_type => content_type.coerce_to_string(activation)?.to_string(),
+            };
 
             let payload = if let Some(ba) = data.as_object().and_then(|o| o.as_bytearray_object()) {
                 // Note that this does *not* respect or modify the position.

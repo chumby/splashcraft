@@ -1,8 +1,10 @@
 //! `flash.ui.Mouse` builtin
 
 use crate::avm2::activation::Activation;
-use crate::avm2::error::make_error_2008;
+use crate::avm2::error::{Error2004Type, make_error_2004, make_error_2008};
 use crate::avm2::function::FunctionArgs;
+use crate::avm2::globals::slots::flash_ui_mouse_cursor_data as cursor_slots;
+use crate::avm2::object::TObject as _;
 use crate::avm2::parameters::ParametersExt;
 use crate::avm2::value::Value;
 use crate::avm2::{Avm2StrRepresentable, Error};
@@ -90,6 +92,19 @@ pub fn register_cursor<'gc>(
 ) -> Result<Value<'gc>, Error<'gc>> {
     avm2_stub_method!(activation, "flash.ui.Mouse", "registerCursor");
     let name = args.get_string_non_null(activation, 0, "name")?;
+    // SplashCraft: pictures of at most 32 pixels, as in the legacy player.
+    let pictures = args
+        .get_object(activation, 1, "cursor")?
+        .get_slot(cursor_slots::_DATA)
+        .as_object();
+    if let Some(pictures) = pictures.as_ref().and_then(|p| p.as_vector_storage()) {
+        for picture in pictures.iter() {
+            let picture = picture.as_object().and_then(|p| p.as_bitmap_data());
+            if picture.is_some_and(|p| p.width() > 32 || p.height() > 32) {
+                return Err(make_error_2004(activation, Error2004Type::ArgumentError));
+            }
+        }
+    }
     activation.context.mouse_data.custom_cursors.insert(name);
     Ok(Value::Undefined)
 }

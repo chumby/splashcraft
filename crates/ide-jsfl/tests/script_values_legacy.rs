@@ -21,7 +21,9 @@ no("layer type", function () { l.layerType = "bogus"; }, function () { return l.
 no("tween", function () { tl.setFrameProperty("tweenType", "bogus"); }, function () { return l.frames[0].tweenType; });
 no("sound", function () { l.frames[0].soundSync = "bogus"; });
 no("item", function () { lib.addNewItem("bogus", "Z"); }, function () { return lib.items.length; });
-no("folder", function () { lib.addNewItem("movie clip", "None/Z"); }, function () { return lib.items.length; });
+no("name", function () { lib.addNewItem("movie clip", "None/ "); }, function () { return lib.items.length; });
+no("font name", function () { lib.addNewItem("font", "None/ "); }, function () { return lib.items.length; });
+no("font folder", function () { lib.addNewItem("font", "A/F"); }, function () { return lib.items.length; });
 no("blend", function () { e.blendMode = "bogus"; }, function () { return e.blendMode; });
 no("type", function () { e.symbolType = "bogus"; }, function () { return e.symbolType; });
 no("no item", function () { e.libraryItem = null; }, function () { return e.libraryItem.name; });
@@ -45,7 +47,7 @@ d.backgroundColor = 0x112233; l.color = "#AABBCC"; fl.trace(d.backgroundColor + 
         refused.iter().all(|l| l.ends_with(": refused")),
         "{lines:#?}"
     );
-    assert_eq!(refused.len(), 18);
+    assert_eq!(refused.len(), 20);
     assert_eq!(last.to_uppercase(), "#112233 #AABBCC");
 }
 

@@ -35,6 +35,21 @@ impl PerspectiveProjection {
         (width / 2.0) * f64::tan((PI - rad) / 2.0) as f32
     }
 
+    /// SplashCraft: what is seen of space at `z` = 0, the eye `focal_length` in front of it.
+    pub fn projection(&self, width: f32) -> Matrix3D {
+        let f = self.focal_length(width);
+        let (x, y) = (self.center.0 as f32 / f, self.center.1 as f32 / f);
+        Matrix3D {
+            #[rustfmt::skip]
+            raw_data: [
+                1.0, 0.0, 0.0, 0.0,
+                0.0, 1.0, 0.0, 0.0,
+                x, y, 0.0, 1.0 / f,
+                0.0, 0.0, 0.0, 1.0,
+            ],
+        }
+    }
+
     pub fn to_matrix3d(&self, width: f32) -> Matrix3D {
         let focal_length = self.focal_length(width);
 

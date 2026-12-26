@@ -14,6 +14,7 @@ use ruffle_render::bitmap::{BitmapHandle, PixelRegion, PixelSnapping};
 use ruffle_render::commands::{CommandHandler, CommandList, RenderBlendMode};
 use ruffle_render::lines::{emulate_line, emulate_line_rect};
 use ruffle_render::matrix::Matrix;
+use ruffle_render::matrix3d::Matrix3D;
 use ruffle_render::quality::StageQuality;
 use ruffle_render::transform::Transform;
 use std::mem;
@@ -77,6 +78,8 @@ struct WgpuCommandHandler<'encoder, 'global: 'encoder> {
     chunk_buffer_builder: ChunkBufferBuilder,
     needs_stencil: bool,
     mask_state: MaskState,
+    /// SplashCraft: comes after every matrix, for what is in an object in space.
+    projection: Option<Matrix3D>,
 }
 
 impl<'encoder, 'global: 'encoder> WgpuCommandHandler<'encoder, 'global> {
@@ -118,6 +121,7 @@ impl<'encoder, 'global: 'encoder> WgpuCommandHandler<'encoder, 'global> {
             chunk_buffer_builder,
             needs_stencil: false,
             mask_state: MaskState::empty(),
+            projection: None,
         }
     }
 
@@ -163,7 +167,9 @@ impl<'encoder, 'global: 'encoder> WgpuCommandHandler<'encoder, 'global> {
     ) {
         let result = match *instance {
             Some(existing) => Ok(existing),
-            None => self.chunk_buffer_builder.add_transform(transform),
+            None => self
+                .chunk_buffer_builder
+                .add_transform(transform, self.projection.as_ref()),
         };
         let result = match result {
             Ok(new_instance) => {
@@ -191,7 +197,7 @@ impl<'encoder, 'global: 'encoder> WgpuCommandHandler<'encoder, 'global> {
                 // in the new one - so we must write it again.
                 let new_instance = self
                     .chunk_buffer_builder
-                    .add_transform(transform)
+                    .add_transform(transform, self.projection.as_ref())
                     .expect("Buffer must be able to fit a new transform, it was just emptied");
                 *instance = Some(new_instance);
                 let offsets = self
@@ -204,8 +210,30 @@ impl<'encoder, 'global: 'encoder> WgpuCommandHandler<'encoder, 'global> {
     }
 }
 
+impl WgpuCommandHandler<'_, '_> {
+    /// SplashCraft: `commands` for a picture as large as this one: they are projected there.
+    fn for_layer(&self, commands: CommandList) -> CommandList {
+        match self.projection {
+            Some(projection) => {
+                let mut list = CommandList::new();
+                list.project(commands, projection);
+                list
+            }
+            None => commands,
+        }
+    }
+}
+
 impl CommandHandler for WgpuCommandHandler<'_, '_> {
+    fn project(&mut self, commands: CommandList, projection: Matrix3D) {
+        let outer = self.projection.replace(projection);
+        commands.execute(self);
+        self.projection = outer;
+    }
+
     fn blend(&mut self, commands: CommandList, blend_mode: RenderBlendMode) {
+        let commands = self.for_layer(commands);
+        let projection = self.projection.take();
         let surface = Surface::new(
             self.descriptors,
             self.quality,
@@ -249,7 +277,7 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
             BlendType::Trivial(blend_mode) => {
                 let transform = Transform {
                     matrix: Matrix::scale(target.width() as f32, target.height() as f32),
-                    tz: 0.0,
+                    matrix3d: None,
                     color_transform: Default::default(),
                     perspective_projection: None,
                 };
@@ -310,6 +338,7 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
                 self.needs_stencil = self.mask_state.count > 0;
             }
         }
+        self.projection = projection;
     }
 
     fn render_bitmap(
@@ -322,7 +351,9 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
     ) {
         let texture = as_texture(&bitmap);
 
-        pixel_snapping.apply(&mut transform.matrix);
+        if self.projection.is_none() {
+            pixel_snapping.apply(&mut transform.matrix);
+        }
         transform.matrix *= Matrix::scale(region.width() as f32, region.height() as f32);
 
         let binds = texture.bind_group(
@@ -472,7 +503,7 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
         self.add_to_current(
             &Transform {
                 matrix,
-                tz: 0.0,
+                matrix3d: None,
                 color_transform: ColorTransform::multiply_from(color),
                 perspective_projection: None,
             },
@@ -493,7 +524,7 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
             self.add_to_current(
                 &Transform {
                     matrix,
-                    tz: 0.0,
+                    matrix3d: None,
                     color_transform: ColorTransform::multiply_from(color),
                     perspective_projection: None,
                 },
@@ -515,7 +546,7 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
             self.add_to_current(
                 &Transform {
                     matrix,
-                    tz: 0.0,
+                    matrix3d: None,
                     color_transform: ColorTransform::multiply_from(color),
                     perspective_projection: None,
                 },
@@ -551,6 +582,9 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
     }
 
     fn render_alpha_mask(&mut self, maskee_commands: CommandList, mask_commands: CommandList) {
+        let maskee_commands = self.for_layer(maskee_commands);
+        let mask_commands = self.for_layer(mask_commands);
+        let projection = self.projection.take();
         let surface = Surface::new(
             self.descriptors,
             self.quality,
@@ -615,7 +649,7 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
         self.add_to_current(
             &Transform {
                 matrix,
-                tz: 0.0,
+                matrix3d: None,
                 color_transform: Default::default(),
                 perspective_projection: None,
             },
@@ -628,5 +662,6 @@ impl CommandHandler for WgpuCommandHandler<'_, '_> {
                 draw_offsets,
             },
         );
+        self.projection = projection;
     }
 }

@@ -43,6 +43,7 @@ mod jsfl_events;
 mod kept;
 mod library;
 mod library_tools;
+mod manuals;
 mod modal;
 mod motion_editor;
 mod motion_presets;
@@ -190,7 +191,7 @@ fn outside_clip(ctx: &egui::Context, system: bool, ours: bool) -> Option<session
 /// The product name shown to users (PLAN, naming note).
 pub const PRODUCT: &str = "SplashCraft";
 
-/// The window title's product part: the name and version, e.g. "SplashCraft 0.1.0".
+/// The window title's product part: the name and version, e.g. "SplashCraft 0.2.0".
 pub const PRODUCT_TITLE: &str = concat!("SplashCraft ", env!("CARGO_PKG_VERSION"));
 
 /// A document a command carries (Library ▸ Paste's source), equal when it is the same one.
@@ -698,6 +699,8 @@ pub struct App {
     /// Help ▸ About SplashCraft.
     about: about::About,
     help: help::Help,
+    /// Help ▸ Manuals.
+    manuals: manuals::Manuals,
     /// Edit with…: items being edited outside, their file and its time when last read.
     #[cfg(not(target_arch = "wasm32"))]
     watched: Vec<(String, std::path::PathBuf, Option<std::time::SystemTime>)>,
@@ -1387,6 +1390,7 @@ impl App {
             clip_props: None,
             about: about::About::default(),
             help: help::Help::default(),
+            manuals: Default::default(),
             #[cfg(not(target_arch = "wasm32"))]
             watched: Vec::new(),
             save_text: None,

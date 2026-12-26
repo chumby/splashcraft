@@ -48,7 +48,13 @@ package flash.net {
             return this._objectEncoding;
         }
         public function set objectEncoding(value:uint):void {
-            // TODO do validation
+            // SplashCraft: the legacy player's checks.
+            if (this.connected) {
+                throw new ReferenceError("Error #1074: Illegal write to read-only property objectEncoding on flash.net.NetConnection.", 1074);
+            }
+            if (value != ObjectEncoding.AMF0 && value != ObjectEncoding.AMF3) {
+                throw new ArgumentError("Error #2008: Parameter objectEncoding must be one of the accepted values.", 2008);
+            }
             this._objectEncoding = value;
         }
 
@@ -56,7 +62,9 @@ package flash.net {
             return this._client;
         }
         public function set client(value:Object):void {
-            // TODO do validation
+            if (value == null) {
+                throw new TypeError("Error #2004: One of the parameters is invalid.", 2004);
+            }
             this._client = value;
         }
 

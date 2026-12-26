@@ -9,6 +9,14 @@ package flash.net {
     public native function getClassByAlias(name:String):Class;
 
     public function sendToURL(request:URLRequest):void {
-        stub_method("flash.net", "sendToURL");
+        // SplashCraft: loads it, and drops the answer and any fault.
+        if (request == null) {
+            throw new TypeError("Error #2007: Parameter request must be non-null.", 2007);
+        }
+        var loader:URLLoader = new URLLoader();
+        var ignore:Function = function(event:*):void {};
+        loader.addEventListener("ioError", ignore);
+        loader.addEventListener("securityError", ignore);
+        loader.load(request);
     }
 }

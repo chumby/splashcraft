@@ -26,7 +26,11 @@ package flash.filters {
         }
 
         public function set matrix(matrix:Array):void {
-            this._matrix = matrix.AS3::concat();
+            check(matrix, "matrix");
+            this._matrix = [];
+            for (var i:int = 0; i < 20; i++) {
+                this._matrix[i] = i < matrix.length ? Number(matrix[i]) : 0;
+            }
         }
 
         override public function clone():BitmapFilter {

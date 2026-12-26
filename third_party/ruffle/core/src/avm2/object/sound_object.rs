@@ -202,6 +202,14 @@ impl<'gc> SoundObject<'gc> {
 
         let tag = Tag::read_from2(Cursor::new(bytes));
         if let Ok(ref tag) = tag {
+            // SplashCraft: every text is there under its frame's name too, such as `TIT2`.
+            for frame in tag.frames() {
+                if let Some(text) = frame.content().text() {
+                    let name = AvmString::new_utf8(activation.gc(), frame.id());
+                    let text = AvmString::new_utf8(activation.gc(), text);
+                    let _ = id3.set_dynamic_property(name, text.into(), activation.gc());
+                }
+            }
             if let Some(v) = tag.album() {
                 id3.set_slot(
                     id3_slots::ALBUM,

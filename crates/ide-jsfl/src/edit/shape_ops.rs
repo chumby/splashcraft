@@ -124,11 +124,12 @@ pub(super) fn op(
                 _ => ide_command::Combine::Crop,
             };
             let Some((frame, which)) = by_frame(&st.selection).into_iter().next() else {
-                return Ok(Some(Value::Null));
+                return Ok(Some(json!(false)));
             };
             let c = ide_command::combine(doc, &frame, &which, mode).map_err(err)?;
             apply(doc, &c)?;
             st.selection.clear();
+            return Ok(Some(json!(true)));
         }
         // Whether there was an envelope to delete.
         "deleteEnvelope" => {

@@ -1466,6 +1466,7 @@ pub fn draw<'gc>(
     }
 
     let mut transform_stack = ruffle_render::transform::TransformStack::new();
+    transform_stack.set_stage_width(context.stage.perspective_width() as f32);
     transform_stack.push(&transform);
 
     let mut cache_draws = vec![];

@@ -277,7 +277,7 @@ impl<'gc> TDisplayObject<'gc> for Graphic<'gc> {
             let Some(local_matrix) = self.global_to_local_matrix() else {
                 return false;
             };
-            let point = local_matrix * point;
+            let point = self.global_to_local(point).unwrap_or(point);
             if let Some(drawing) = self.0.drawing.get() {
                 if drawing.borrow().hit_test(point, &local_matrix) {
                     return true;

@@ -3,32 +3,37 @@
 //! `#section-id` scroll there; other links open in the browser.
 //!
 //! The renderer covers what the guide uses: headings, paragraphs, emphasis, inline code, code
-//! blocks, lists (nested), block quotes, tables, rules and links.
+//! blocks, lists (nested), block quotes, tables, rules and links. The Manuals panel
+//! ([`crate::manuals`]) draws its pages with it too.
 
-use pulldown_cmark::{Event, HeadingLevel, Options, Parser, Tag, TagEnd};
+use pulldown_cmark::{CodeBlockKind, Event, HeadingLevel, Options, Parser, Tag, TagEnd};
 
 /// The guide's text.
 const GUIDE: &str = include_str!("../help/splashcraft-help.md");
 
 /// A run of inline text.
 #[derive(Debug, Clone, PartialEq)]
-struct Span {
-    text: String,
+pub(crate) struct Span {
+    pub(crate) text: String,
     bold: bool,
     italic: bool,
     code: bool,
-    link: Option<String>,
+    pub(crate) link: Option<String>,
 }
 
 #[derive(Debug, Clone, PartialEq)]
-enum Block {
+pub(crate) enum Block {
     Heading {
         level: u8,
         id: String,
         spans: Vec<Span>,
     },
     Paragraph(Vec<Span>),
-    Code(String),
+    Code {
+        /// The word after the fence, without the marks after its `?`.
+        lang: String,
+        text: String,
+    },
     List {
         start: Option<u64>,
         items: Vec<Vec<Block>>,
@@ -41,25 +46,14 @@ enum Block {
     Rule,
 }
 
-/// A heading's anchor, as GitHub makes them: lower case, spaces to `-`, punctuation dropped.
-fn slug(text: &str) -> String {
-    text.trim()
-        .to_lowercase()
-        .chars()
-        .filter_map(|c| match c {
-            ' ' => Some('-'),
-            c if c.is_alphanumeric() || c == '-' || c == '_' => Some(c),
-            _ => None,
-        })
-        .collect()
-}
+pub(crate) use manuals::slug;
 
-fn plain(spans: &[Span]) -> String {
+pub(crate) fn plain(spans: &[Span]) -> String {
     spans.iter().map(|s| s.text.as_str()).collect()
 }
 
 /// Parses Markdown into blocks.
-fn parse(md: &str) -> Vec<Block> {
+pub(crate) fn parse(md: &str) -> Vec<Block> {
     let mut opts = Options::empty();
     opts.insert(Options::ENABLE_TABLES);
     let events: Vec<Event> = Parser::new_ext(md, opts).collect();
@@ -101,8 +95,12 @@ fn blocks(ev: &[Event], i: &mut usize, until: Option<TagEnd>) -> Vec<Block> {
                 flush(&mut loose, &mut out);
                 out.push(Block::Paragraph(inline(ev, i, TagEnd::Paragraph)));
             }
-            Event::Start(Tag::CodeBlock(_)) => {
+            Event::Start(Tag::CodeBlock(kind)) => {
                 flush(&mut loose, &mut out);
+                let lang = match &kind {
+                    CodeBlockKind::Fenced(i) => i.split(['?', ' ']).next().unwrap_or("").to_owned(),
+                    CodeBlockKind::Indented => String::new(),
+                };
                 let mut s = String::new();
                 while *i < ev.len() {
                     let e = &ev[*i];
@@ -113,7 +111,10 @@ fn blocks(ev: &[Event], i: &mut usize, until: Option<TagEnd>) -> Vec<Block> {
                         _ => {}
                     }
                 }
-                out.push(Block::Code(s.trim_end().to_owned()));
+                out.push(Block::Code {
+                    lang,
+                    text: s.trim_end().to_owned(),
+                });
             }
             Event::Start(Tag::List(start)) => {
                 flush(&mut loose, &mut out);
@@ -268,7 +269,7 @@ pub struct Help {
 }
 
 /// What a click in the text asked for.
-enum Clicked {
+pub(crate) enum Clicked {
     Anchor(String),
     Url(String),
 }
@@ -420,27 +421,13 @@ fn spans_ui(
     strong: bool,
     clicked: &mut Option<Clicked>,
 ) {
-    spans_layout(ui, spans, size, strong, true, clicked);
-}
-
-/// Draws spans, wrapped to the width or (table cells) on one line.
-fn spans_layout(
-    ui: &mut egui::Ui,
-    spans: &[Span],
-    size: f32,
-    strong: bool,
-    wrap: bool,
-    clicked: &mut Option<Clicked>,
-) {
     let visuals = ui.visuals().clone();
     let body = |ui: &mut egui::Ui| {
         ui.spacing_mut().item_spacing.x = 0.0;
         for s in spans {
             let mut t = egui::RichText::new(&s.text).size(size);
             if s.code {
-                t = t
-                    .monospace()
-                    .background_color(visuals.faint_bg_color.gamma_multiply(2.0));
+                t = t.monospace().background_color(visuals.extreme_bg_color);
             }
             if s.bold || strong {
                 t = t.strong();
@@ -465,23 +452,106 @@ fn spans_layout(
                     }
                 }
                 None => {
-                    ui.add(egui::Label::new(t).wrap_mode(if wrap {
-                        egui::TextWrapMode::Wrap
-                    } else {
-                        egui::TextWrapMode::Extend
-                    }));
+                    ui.add(egui::Label::new(t).wrap_mode(egui::TextWrapMode::Wrap));
                 }
             }
         }
     };
-    if wrap {
-        ui.horizontal_wrapped(body);
-    } else {
-        ui.horizontal(body);
-    }
+    ui.horizontal_wrapped(body);
 }
 
-fn render(ui: &mut egui::Ui, b: &Block, goto: Option<&str>, clicked: &mut Option<Clicked>) {
+/// The widths of a table's columns within `room`: as wide as their text if that fits, else each at
+/// least its longest word, and the rest shared by how much more each would take.
+fn column_widths(natural: &[f32], least: &[f32], room: f32) -> Vec<f32> {
+    let (all, min) = (natural.iter().sum::<f32>(), least.iter().sum::<f32>());
+    if all <= room {
+        return natural.to_vec();
+    }
+    if min >= room {
+        return least.to_vec();
+    }
+    let part = (room - min) / (all - min);
+    natural
+        .iter()
+        .zip(least)
+        .map(|(n, l)| l + (n - l) * part)
+        .collect()
+}
+
+/// A table with its text wrapped to the width there is; one whose words alone are wider scrolls
+/// (it doesn't widen the window).
+fn table(
+    ui: &mut egui::Ui,
+    head: &[Vec<Span>],
+    rows: &[Vec<Vec<Span>>],
+    size: f32,
+    clicked: &mut Option<Clicked>,
+) {
+    const GAP: f32 = 16.0;
+    let cols = head.len();
+    let (mut natural, mut least) = (vec![0.0f32; cols], vec![0.0f32; cols]);
+    let mut measure = |cell: &[Span], col: usize, strong: bool| {
+        let mut width = 0.0;
+        for s in cell {
+            let style = if s.code {
+                egui::FontFamily::Monospace
+            } else {
+                egui::FontFamily::Proportional
+            };
+            let font = egui::FontId::new(size, style);
+            let wide = |t: &str| {
+                let g =
+                    ui.painter()
+                        .layout_no_wrap(t.to_owned(), font.clone(), egui::Color32::WHITE);
+                g.size().x * if s.bold || strong { 1.05 } else { 1.0 }
+            };
+            width += wide(&s.text);
+            for w in s.text.split_whitespace() {
+                least[col] = least[col].max(wide(w).min(220.0) + 2.0);
+            }
+        }
+        natural[col] = natural[col].max(width + 2.0);
+    };
+    for (i, c) in head.iter().enumerate() {
+        measure(c, i, true);
+    }
+    for r in rows {
+        for (i, c) in r.iter().enumerate().take(cols) {
+            measure(c, i, false);
+        }
+    }
+    let room = ui.available_width() - GAP * cols as f32;
+    let widths = column_widths(&natural, &least, room);
+    let id = ui.next_auto_id();
+    let stripe = ui.visuals().faint_bg_color;
+    egui::ScrollArea::horizontal().id_salt(id).show(ui, |ui| {
+        let lines = std::iter::once((head, true)).chain(rows.iter().map(|r| (r.as_slice(), false)));
+        for (n, (cells, strong)) in lines.enumerate() {
+            let back = ui.painter().add(egui::Shape::Noop);
+            let r = ui.horizontal_top(|ui| {
+                ui.spacing_mut().item_spacing.x = GAP;
+                for (c, w) in cells.iter().zip(&widths) {
+                    ui.vertical(|ui| {
+                        ui.set_width(*w);
+                        spans_ui(ui, c, size, strong, clicked);
+                    });
+                }
+            });
+            if n % 2 == 1 {
+                let r = r.response.rect.expand2(egui::vec2(0.0, 2.0));
+                ui.painter()
+                    .set(back, egui::Shape::rect_filled(r, 0.0, stripe));
+            }
+        }
+    });
+}
+
+pub(crate) fn render(
+    ui: &mut egui::Ui,
+    b: &Block,
+    goto: Option<&str>,
+    clicked: &mut Option<Clicked>,
+) {
     let body = egui::TextStyle::Body.resolve(ui.style()).size;
     match b {
         Block::Heading { level, id, spans } => {
@@ -509,14 +579,29 @@ fn render(ui: &mut egui::Ui, b: &Block, goto: Option<&str>, clicked: &mut Option
             spans_ui(ui, spans, body, false, clicked);
             ui.add_space(6.0);
         }
-        Block::Code(text) => {
+        Block::Code { lang, text } => {
+            // Scripts in the script editors' colours, on their ground.
+            let script =
+                lang == "as" || lang == "as3" || lang == "jsfl" || lang == "avm1" || lang == "avm2";
+            let fill = if script {
+                ui.visuals().extreme_bg_color
+            } else {
+                ui.visuals().faint_bg_color
+            };
             egui::Frame::new()
-                .fill(ui.visuals().faint_bg_color.gamma_multiply(2.0))
+                .fill(fill)
+                .stroke(ui.visuals().widgets.noninteractive.bg_stroke)
                 .inner_margin(egui::Margin::same(8))
                 .corner_radius(4.0)
                 .show(ui, |ui| {
                     ui.set_width(ui.available_width());
-                    ui.label(egui::RichText::new(text).monospace());
+                    if script {
+                        let font = egui::TextStyle::Monospace.resolve(ui.style());
+                        let words = crate::code_color::words(lang == "as3");
+                        ui.label(crate::code_color::job(text, words, font));
+                    } else {
+                        ui.label(egui::RichText::new(text).monospace());
+                    }
                 });
             ui.add_space(6.0);
         }
@@ -561,26 +646,7 @@ fn render(ui: &mut egui::Ui, b: &Block, goto: Option<&str>, clicked: &mut Option
             ui.add_space(6.0);
         }
         Block::Table { head, rows } => {
-            // One wider than the window scrolls: it doesn't widen the window.
-            let id = ui.next_auto_id();
-            egui::ScrollArea::horizontal().id_salt(id).show(ui, |ui| {
-                egui::Grid::new(id)
-                    .striped(true)
-                    .num_columns(head.len())
-                    .spacing([16.0, 4.0])
-                    .show(ui, |ui| {
-                        for c in head {
-                            spans_layout(ui, c, body, true, false, clicked);
-                        }
-                        ui.end_row();
-                        for r in rows {
-                            for c in r {
-                                spans_layout(ui, c, body, false, false, clicked);
-                            }
-                            ui.end_row();
-                        }
-                    });
-            });
+            table(ui, head, rows, body, clicked);
             ui.add_space(6.0);
         }
         Block::Rule => {
@@ -591,6 +657,22 @@ fn render(ui: &mut egui::Ui, b: &Block, goto: Option<&str>, clicked: &mut Option
 
 #[cfg(test)]
 mod tests {
+
+    #[test]
+    fn tables_fit_their_room() {
+        assert_eq!(
+            column_widths(&[50.0, 60.0], &[10.0, 20.0], 200.0),
+            [50.0, 60.0]
+        );
+        assert_eq!(
+            column_widths(&[100.0, 300.0], &[50.0, 50.0], 200.0),
+            [66.66667, 133.33334]
+        );
+        assert_eq!(
+            column_widths(&[100.0, 300.0], &[50.0, 80.0], 90.0),
+            [50.0, 80.0]
+        );
+    }
 
     /// The tab menu's Help finds the panel's section.
     /// The sections the app opens Help at by name (Help on Component, Font Embedding's Help,
@@ -784,7 +866,12 @@ mod tests {
         };
         assert_eq!(items.len(), 2);
         assert!(matches!(items[1].last(), Some(Block::List { .. })));
-        assert_eq!(b[3], Block::Code("x = 1".into()));
+        let code = |lang: &str, text: &str| Block::Code {
+            lang: lang.into(),
+            text: text.into(),
+        };
+        assert_eq!(b[3], code("", "x = 1"));
+        assert_eq!(parse("```as?v=6\nx\n```\n"), [code("as", "x")]);
         assert!(matches!(&b[4], Block::Table { head, rows } if head.len() == 2 && rows.len() == 1));
     }
 }

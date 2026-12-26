@@ -241,8 +241,12 @@ const ORDER: &[&str] = &[
 pub fn new_item(doc: &Document, name: Option<&str>, now: u64) -> Result<(Command, String), Error> {
     let name = match name {
         Some(n) => {
-            if n.trim().is_empty() || n.contains('/') {
+            let (folder, leaf) = n.rsplit_once('/').unwrap_or(("", n));
+            if leaf.trim().is_empty() {
                 return Err(Error::BadName);
+            }
+            if !folder.is_empty() && !crate::library::is_folder(doc, folder) {
+                return Err(Error::NoFolder);
             }
             if crate::symbol::name_taken(doc, n) {
                 return Err(Error::NameTaken);

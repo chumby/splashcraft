@@ -219,7 +219,7 @@ impl<'gc> TDisplayObject<'gc> for Text<'gc> {
             let Some(text_matrix) = shared.text_transform.inverse() else {
                 return false;
             };
-            point = text_matrix * local_matrix * point;
+            point = text_matrix * self.global_to_local(point).unwrap_or(point);
 
             let mut font_id = 0;
             let mut height = Twips::ZERO;

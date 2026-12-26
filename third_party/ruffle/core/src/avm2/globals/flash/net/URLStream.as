@@ -1,8 +1,8 @@
 package flash.net {
     import __ruffle__.stub_constructor;
-    import __ruffle__.stub_getter;
-    import __ruffle__.stub_setter;
 
+    import flash.errors.EOFError;
+    import flash.errors.IOError;
     import flash.events.Event;
     import flash.events.EventDispatcher;
     import flash.utils.Endian;
@@ -17,6 +17,7 @@ package flash.net {
     public class URLStream extends EventDispatcher implements IDataInput {
         private var _endian:String = Endian.BIG_ENDIAN;
         private var _connected:Boolean = false;
+        private var _objectEncoding:uint = ObjectEncoding.DEFAULT;
 
         // FIXME - we currently implement `URLStream` using a `URLLoader`,
         // which means that content can't actually be "streamed" (it becomes
@@ -55,10 +56,22 @@ package flash.net {
         }
 
         public function get bytesAvailable():uint {
-            if (this._loader.data) {
-                return this._loader.data.bytesAvailable;
+            if (!this._connected) {
+                return this.input.bytesAvailable;
             }
-            return 0;
+            return this._loader.data ? this._loader.data.bytesAvailable : 0;
+        }
+
+        // SplashCraft: what has arrived; an error if nothing was loaded, as in the legacy player.
+        private function get input():ByteArray {
+            if (!this._connected) {
+                throw new IOError("Error #2029: This URLStream object does not have a stream opened.", 2029);
+            }
+            if (!this._loader.data) {
+                throw new flash.errors.EOFError("Error #2030: End of file was encountered.", 2030);
+            }
+            this._loader.data.objectEncoding = this._objectEncoding;
+            return this._loader.data;
         }
 
         public function get connected():Boolean {
@@ -81,6 +94,7 @@ package flash.net {
         }
 
         public function load(request:URLRequest):void {
+            this._loader.data = undefined;
             this._loader.load(request);
             this._connected = true;
         }
@@ -91,67 +105,70 @@ package flash.net {
         }
 
         public function get objectEncoding():uint {
-            stub_getter("flash.net.URLStream", "objectEncoding");
-            return 0;
+            return this._objectEncoding;
         }
         public function set objectEncoding(value:uint):void {
-            stub_setter("flash.net.URLStream", "objectEncoding");
+            // SplashCraft: kept, and used for reading objects.
+            if (value != ObjectEncoding.AMF0 && value != ObjectEncoding.AMF3) {
+                throw new ArgumentError("Error #2008: Parameter objectEncoding must be one of the accepted values.", 2008);
+            }
+            this._objectEncoding = value;
         }
 
         public function readBoolean():Boolean {
-            return this._loader.data.readBoolean();
+            return this.input.readBoolean();
         }
 
         public function readByte():int {
-            return this._loader.data.readByte();
+            return this.input.readByte();
         }
 
         public function readBytes(bytes:ByteArray, offset:uint = 0, length:uint = 0):void {
-            this._loader.data.readBytes(bytes, offset, length);
+            this.input.readBytes(bytes, offset, length);
         }
 
         public function readDouble():Number {
-            return this._loader.data.readDouble();
+            return this.input.readDouble();
         }
 
         public function readFloat():Number {
-            return this._loader.data.readFloat();
+            return this.input.readFloat();
         }
 
         public function readInt():int {
-            return this._loader.data.readInt();
+            return this.input.readInt();
         }
 
         public function readMultiByte(length:uint, charSet:String):String {
-            return this._loader.data.readMultiByte(length, charSet);
+            return this.input.readMultiByte(length, charSet);
         }
 
         public function readObject():* {
-            return this._loader.data.readObject();
+            return this.input.readObject();
         }
 
         public function readShort():int {
-            return this._loader.data.readShort();
+            return this.input.readShort();
         }
 
         public function readUnsignedByte():uint {
-            return this._loader.data.readUnsignedByte();
+            return this.input.readUnsignedByte();
         }
 
         public function readUnsignedInt():uint {
-            return this._loader.data.readUnsignedInt();
+            return this.input.readUnsignedInt();
         }
 
         public function readUnsignedShort():uint {
-            return this._loader.data.readUnsignedShort();
+            return this.input.readUnsignedShort();
         }
 
         public function readUTF():String {
-            return this._loader.data.readUTF();
+            return this.input.readUTF();
         }
 
         public function readUTFBytes(length:uint):String {
-            return this._loader.data.readUTFBytes(length);
+            return this.input.readUTFBytes(length);
         }
     }
 }

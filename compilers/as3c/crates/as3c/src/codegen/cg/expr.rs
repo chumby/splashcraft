@@ -804,6 +804,15 @@ impl CodeGenerator<'_> {
 
     // ---------------------------------------------------------------- increment
 
+    /// Whether a reference is to a global variable of another script, whose slot number means
+    /// nothing in this one. ASC doesn't ask this for `x++` (it does for `x` and `x = 1`), and
+    /// the player refuses its code with error 1026; here we do better.
+    fn is_outside_global(&self, s: &mut Sema, r: RefId) -> bool {
+        s.cx.r(r).scope_index() == 0
+            && s.cx.ref_slot_index(r, K_GET) >= 0
+            && s.cx.ref_slot_kind(r, K_GET).is_some_and(|sl| s.cx.s(sl).declared_by != s.cx.scope_at(0))
+    }
+
     fn increment(&mut self, s: &mut Sema, n: NodeId, sel: &Selector, _op: T, is_postfix: bool) {
         let (_q, a, sup) = self.sel_flags(s, n, sel);
         let void = vr(s, n);
@@ -855,7 +864,13 @@ impl CodeGenerator<'_> {
                 let base_index = s.cx.r(r).scope_index();
                 let slot_index = s.cx.ref_slot_index(r, K_GET);
                 let (name, nss, rq) = self.ref_parts(s, r);
-                if slot_index < 0 || base_index < 0 {
+                if self.is_outside_global(s, r) {
+                    self.abe.find_property(&mut s.cx, name, &nss, true, rq, a);
+                    self.abe.dup();
+                    let t = lazy!(temp_base_reg);
+                    self.abe.store_register(reg_offset + t);
+                    self.abe.get_property(&mut s.cx, name, &nss, rq, sup, a);
+                } else if slot_index < 0 || base_index < 0 {
                     if base_index == 0 {
                         self.abe.get_global_scope();
                     }
@@ -911,7 +926,7 @@ impl CodeGenerator<'_> {
                 let base_index = s.cx.r(r).scope_index();
                 let slot_index = s.cx.ref_slot_index(r, K_SET);
                 let (name, nss, rq) = self.ref_parts(s, r);
-                if slot_index < 0 || base_index < 0 {
+                if slot_index < 0 || base_index < 0 || self.is_outside_global(s, r) {
                     if !is_postfix && !void {
                         self.abe.dup();
                     }

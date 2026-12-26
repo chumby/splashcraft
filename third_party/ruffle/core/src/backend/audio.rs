@@ -618,7 +618,8 @@ impl<'gc> AudioManager<'gc> {
         &mut self,
         audio: &mut dyn AudioBackend,
         stream_data: Substream,
-        movie_clip: MovieClip<'gc>,
+        movie_clip: Option<MovieClip<'gc>>,
+        transform: display_object::SoundTransform,
         stream_info: &SoundStreamInfo,
     ) -> Result<SoundInstanceHandle, DecodeError> {
         if self.sounds.len() < Self::MAX_SOUNDS {
@@ -626,8 +627,8 @@ impl<'gc> AudioManager<'gc> {
             let instance = SoundInstance {
                 sound: None,
                 instance: handle,
-                display_object: Some(movie_clip.into()),
-                transform: display_object::SoundTransform::default(),
+                display_object: movie_clip.map(Into::into),
+                transform,
                 avm1_object: None,
                 avm2_object: None,
                 stream_start_frame: None,

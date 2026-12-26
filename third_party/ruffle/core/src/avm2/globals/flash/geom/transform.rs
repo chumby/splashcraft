@@ -9,7 +9,6 @@ use crate::avm2::parameters::ParametersExt;
 use crate::avm2::{Activation, Error, Object, TObject as _, Value};
 use crate::display_object::{BoundsMode, TDisplayObject};
 use crate::prelude::{DisplayObject, Matrix, Twips};
-use crate::{avm2_stub_getter, avm2_stub_method, avm2_stub_setter};
 use ruffle_render::matrix3d::Matrix3D;
 use ruffle_render::perspective_projection::PerspectiveProjection;
 use ruffle_render::quality::StageQuality;
@@ -60,7 +59,7 @@ pub fn get_matrix<'gc>(
 ) -> Result<Value<'gc>, Error<'gc>> {
     let this = this.as_object().unwrap();
 
-    if get_display_object(this).base().has_matrix3d_stub() {
+    if get_display_object(this).base().in_space() {
         Ok(Value::Null)
     } else {
         let matrix = matrix_from_transform_object(this);
@@ -77,7 +76,7 @@ pub fn set_matrix<'gc>(
 
     let dobj = get_display_object(this);
     let Some(obj) = args.try_get_object(0) else {
-        dobj.base().set_has_matrix3d_stub(true);
+        dobj.base().enter_space();
         return Ok(Value::Undefined);
     };
 
@@ -89,7 +88,6 @@ pub fn set_matrix<'gc>(
         // we only want to inform ancestors to avoid unnecessary invalidations for tx/ty
         parent.invalidate_cached_bitmap();
     }
-    dobj.base().set_has_matrix3d_stub(false);
     Ok(Value::Undefined)
 }
 
@@ -101,6 +99,13 @@ pub fn get_concatenated_matrix<'gc>(
     let this = this.as_object().unwrap();
 
     let dobj = get_display_object(this);
+    if dobj.base().in_space() {
+        return Ok(Value::Null);
+    }
+    if dobj.space_to_global(true).is_some() {
+        // SplashCraft: in an object in space the real player gives its own matrix.
+        return matrix_to_object(dobj.base().matrix(), activation);
+    }
     let mut node = Some(dobj);
     while let Some(obj) = node {
         if obj.as_stage().is_some() {
@@ -133,10 +138,8 @@ pub fn get_concatenated_matrix<'gc>(
     }
 }
 
-pub fn has_matrix3d_from_transform_object(transform_object: Object<'_>) -> bool {
-    get_display_object(transform_object)
-        .base()
-        .has_matrix3d_stub()
+pub fn matrix3d_from_transform_object(transform_object: Object<'_>) -> Option<Matrix3D> {
+    get_display_object(transform_object).base().matrix3d()
 }
 
 pub fn matrix_from_transform_object(transform_object: Object<'_>) -> Matrix {
@@ -282,50 +285,31 @@ pub fn get_matrix_3d<'gc>(
 ) -> Result<Value<'gc>, Error<'gc>> {
     let this = this.as_object().unwrap();
 
-    // FIXME: This Matrix3D is generated from the 2D Matrix.
-    // It does not work when the matrix contains any transformation in 3D.
-    // Support native Matrix3D.
-    avm2_stub_getter!(activation, "flash.geom.Transform", "matrix3D");
-
-    let display_object = get_display_object(this);
-    if display_object.base().has_matrix3d_stub() {
-        let matrix = get_display_object(this).base().matrix();
-        let mut matrix3d = Matrix3D::from_matrix(matrix);
-        matrix3d.set_tz(display_object.z() as f32);
-        Ok(Matrix3DObject::new(activation.context, matrix3d).into())
-    } else {
-        Ok(Value::Null)
-    }
+    Ok(match matrix3d_from_transform_object(this) {
+        Some(matrix) => Matrix3DObject::new(activation.context, matrix).into(),
+        None => Value::Null,
+    })
 }
 
 pub fn set_matrix_3d<'gc>(
-    activation: &mut Activation<'_, 'gc>,
+    _activation: &mut Activation<'_, 'gc>,
     this: Value<'gc>,
     args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
     let this = this.as_object().unwrap();
 
-    // FIXME: This sets 2D Matrix generated from the given Matrix3D, ignoring 3D parameters.
-    // Support native Matrix3D.
-    avm2_stub_setter!(activation, "flash.geom.Transform", "matrix3D");
-
-    let display_object = get_display_object(this);
-
-    let (matrix, has_matrix3d, tz) = {
-        match args.try_get_object(0) {
-            Some(obj) => {
-                let matrix3d = obj.as_matrix3d_object().unwrap().matrix();
-                let matrix = matrix3d.to_matrix();
-                let tz = matrix3d.tz();
-                (matrix, true, tz)
-            }
-            None => (Matrix::IDENTITY, false, 0.0),
+    let dobj = get_display_object(this);
+    match args.try_get_object(0) {
+        Some(matrix) => {
+            let matrix = matrix.as_matrix3d_object().unwrap().matrix();
+            dobj.base().set_matrix3d(matrix);
         }
-    };
-
-    display_object.set_matrix(matrix);
-    display_object.set_z(tz as f64);
-    display_object.base().set_has_matrix3d_stub(has_matrix3d);
+        None => dobj.set_matrix(Matrix::IDENTITY),
+    }
+    dobj.set_transformed_by_script(true);
+    if let Some(parent) = dobj.parent() {
+        parent.invalidate_cached_bitmap();
+    }
 
     Ok(Value::Undefined)
 }
@@ -368,9 +352,6 @@ pub fn set_perspective_projection<'gc>(
 ) -> Result<Value<'gc>, Error<'gc>> {
     let this = this.as_object().unwrap();
 
-    // FIXME: Render with the given PerspectiveProjection.
-    avm2_stub_setter!(activation, "flash.geom.Transform", "perspectiveProjection");
-
     let perspective_projection = args
         .try_get_object(0)
         .map(|object| object_to_perspective_projection(object, activation))
@@ -388,14 +369,27 @@ pub fn get_relative_matrix_3d<'gc>(
 ) -> Result<Value<'gc>, Error<'gc>> {
     let this = this.as_object().unwrap();
 
-    let _relative_to = args.get_object(activation, 0, "relativeTo")?;
-
-    avm2_stub_method!(activation, "flash.geom.Transform", "getRelativeMatrix3D");
-
-    let display_object = get_display_object(this);
-    if !display_object.base().has_matrix3d_stub() {
+    let relative_to = args.get_object(activation, 0, "relativeTo")?;
+    let dobj = get_display_object(this);
+    if !dobj.base().in_space() {
         return Ok(Value::Null);
     }
 
-    Ok(Matrix3DObject::new(activation.context, Matrix3D::IDENTITY).into())
+    // SplashCraft: from an object's space to that of the stage, without perspective.
+    let to_stage = |object: DisplayObject<'gc>| {
+        let mut whole = Matrix3D::IDENTITY;
+        let mut node = Some(object);
+        while let Some(object) = node.filter(|object| object.as_stage().is_none()) {
+            let base = object.base();
+            let own = (base.matrix3d()).unwrap_or_else(|| Matrix3D::from_matrix(base.matrix()));
+            whole = own.multiply(&whole);
+            node = object.parent();
+        }
+        whole
+    };
+    let mut matrix = to_stage(dobj);
+    if let Some(back) = (relative_to.as_display_object()).and_then(|r| to_stage(r).invert()) {
+        matrix = back.multiply(&matrix);
+    }
+    Ok(Matrix3DObject::new(activation.context, matrix).into())
 }

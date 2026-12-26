@@ -1028,6 +1028,12 @@ pub fn make_error_2007<'gc>(activation: &mut Activation<'_, 'gc>, param_name: &s
 
 #[inline(never)]
 #[cold]
+pub fn make_error_2009<'gc>(activation: &mut Activation<'_, 'gc>) -> Error<'gc> {
+    make_error!(error(activation, error_message!(2009), 2009,))
+}
+
+#[inline(never)]
+#[cold]
 pub fn make_error_2008<'gc>(activation: &mut Activation<'_, 'gc>, param_name: &str) -> Error<'gc> {
     make_error!(argument_error(
         activation,
@@ -1093,7 +1099,7 @@ pub fn make_error_2027<'gc>(
 }
 
 make_error_fn!(make_error_2030, 2030, eof_error);
-make_error_fn!(make_error_2037, 2037, error);
+make_error_fn!(make_error_2037, 2037, illegal_operation_error);
 // SplashCraft: a file dialog while one is open, as the authoring test player throws it.
 make_error_fn!(make_error_2041, 2041, illegal_operation_error);
 make_error_fn!(make_error_2058, 2058, io_error);
@@ -1109,7 +1115,7 @@ pub fn make_error_2085<'gc>(activation: &mut Activation<'_, 'gc>, param_name: &s
     make_error!(argument_error(
         activation,
         error_message!(2085, param_name),
-        2007,
+        2085,
     ))
 }
 
@@ -1131,7 +1137,18 @@ pub fn make_error_2109<'gc>(
     ))
 }
 
+#[inline(never)]
+#[cold]
+pub fn make_error_2096<'gc>(activation: &mut Activation<'_, 'gc>, header: &str) -> Error<'gc> {
+    make_error!(argument_error(
+        activation,
+        error_message!(2096, header),
+        2096
+    ))
+}
+
 make_error_fn!(make_error_2126, 2126, argument_error);
+make_error_fn!(make_error_2134, 2134, error);
 make_error_fn!(make_error_2130, 2130, error);
 
 #[inline(never)]
@@ -1155,7 +1172,7 @@ pub fn make_error_2165<'gc>(activation: &mut Activation<'_, 'gc>, input_name: &s
     ))
 }
 
-make_error_fn!(make_error_2174, 2174, error);
+make_error_fn!(make_error_2174, 2174, illegal_operation_error);
 make_error_fn!(make_error_2175, 2175, error);
 
 // Currently we don't use this, see `globals::flash::system::system::set_clipboard`
@@ -1232,6 +1249,7 @@ pub fn make_error_3781<'gc>(activation: &mut Activation<'_, 'gc>) -> Error<'gc> 
     make_error!(error(activation, error_message!(3781, "32", "16384"), 3681,))
 }
 
+make_error_fn!(make_error_2171, 2171, argument_error);
 make_error_fn!(make_error_3783, 3783, argument_error);
 
 pub fn make_agal_upload_error<'gc>(

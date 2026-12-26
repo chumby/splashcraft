@@ -1,4 +1,4 @@
-use crate::avm2::error::make_error_2008;
+use crate::avm2::error::{make_error_2008, make_error_2171};
 use crate::avm2::globals::flash::display::shader_job::get_shader_args;
 use crate::avm2::globals::slots::flash_filters_bevel_filter as bevel_filter_slots;
 use crate::avm2::globals::slots::flash_filters_blur_filter as blur_filter_slots;
@@ -203,40 +203,40 @@ fn avm2_to_bevel_filter<'gc>(
     object: Object<'gc>,
 ) -> Result<Filter, Error<'gc>> {
     let angle = object
-        .get_slot(bevel_filter_slots::ANGLE)
+        .get_slot(bevel_filter_slots::_ANGLE)
         .coerce_to_number(activation)?;
     let blur_x = object
-        .get_slot(bevel_filter_slots::BLUR_X)
+        .get_slot(bevel_filter_slots::_BLUR_X)
         .coerce_to_number(activation)?;
     let blur_y = object
-        .get_slot(bevel_filter_slots::BLUR_Y)
+        .get_slot(bevel_filter_slots::_BLUR_Y)
         .coerce_to_number(activation)?;
     let distance = object
-        .get_slot(bevel_filter_slots::DISTANCE)
+        .get_slot(bevel_filter_slots::_DISTANCE)
         .coerce_to_number(activation)?;
     let highlight_alpha = object
-        .get_slot(bevel_filter_slots::HIGHLIGHT_ALPHA)
+        .get_slot(bevel_filter_slots::_HIGHLIGHT_ALPHA)
         .coerce_to_number(activation)?;
     let highlight_color = object
-        .get_slot(bevel_filter_slots::HIGHLIGHT_COLOR)
+        .get_slot(bevel_filter_slots::_HIGHLIGHT_COLOR)
         .coerce_to_u32(activation)?;
     let knockout = object
-        .get_slot(bevel_filter_slots::KNOCKOUT)
+        .get_slot(bevel_filter_slots::_KNOCKOUT)
         .coerce_to_boolean();
     let quality = object
-        .get_slot(bevel_filter_slots::QUALITY)
+        .get_slot(bevel_filter_slots::_QUALITY)
         .coerce_to_i32(activation)?;
     let shadow_alpha = object
-        .get_slot(bevel_filter_slots::SHADOW_ALPHA)
+        .get_slot(bevel_filter_slots::_SHADOW_ALPHA)
         .coerce_to_number(activation)?;
     let shadow_color = object
-        .get_slot(bevel_filter_slots::SHADOW_COLOR)
+        .get_slot(bevel_filter_slots::_SHADOW_COLOR)
         .coerce_to_u32(activation)?;
     let strength = object
-        .get_slot(bevel_filter_slots::STRENGTH)
+        .get_slot(bevel_filter_slots::_STRENGTH)
         .coerce_to_number(activation)?;
     let bevel_type = object
-        .get_slot(bevel_filter_slots::TYPE)
+        .get_slot(bevel_filter_slots::_TYPE)
         .coerce_to_string(activation)?;
     let mut flags = BevelFilterFlags::COMPOSITE_SOURCE;
     if &bevel_type == b"inner" {
@@ -293,13 +293,13 @@ fn avm2_to_blur_filter<'gc>(
     object: Object<'gc>,
 ) -> Result<Filter, Error<'gc>> {
     let blur_x = object
-        .get_slot(blur_filter_slots::BLUR_X)
+        .get_slot(blur_filter_slots::_BLUR_X)
         .coerce_to_number(activation)?;
     let blur_y = object
-        .get_slot(blur_filter_slots::BLUR_Y)
+        .get_slot(blur_filter_slots::_BLUR_Y)
         .coerce_to_number(activation)?;
     let quality = object
-        .get_slot(blur_filter_slots::QUALITY)
+        .get_slot(blur_filter_slots::_QUALITY)
         .coerce_to_i32(activation)?;
     Ok(Filter::BlurFilter(BlurFilter {
         blur_x: Fixed16::from_f64(blur_x.max(0.0)),
@@ -364,7 +364,7 @@ fn avm2_to_convolution_filter<'gc>(
 ) -> Result<Filter, Error<'gc>> {
     let mut matrix = vec![];
     if let Some(matrix_object) = object
-        .get_slot(convolution_filter_slots::MATRIX)
+        .get_slot(convolution_filter_slots::_MATRIX)
         .as_object()
         && let Some(array) = matrix_object.as_array_storage()
     {
@@ -377,28 +377,28 @@ fn avm2_to_convolution_filter<'gc>(
         }
     }
     let alpha = object
-        .get_slot(convolution_filter_slots::ALPHA)
+        .get_slot(convolution_filter_slots::_ALPHA)
         .coerce_to_number(activation)?;
     let bias = object
-        .get_slot(convolution_filter_slots::BIAS)
+        .get_slot(convolution_filter_slots::_BIAS)
         .coerce_to_number(activation)?;
     let clamp = object
-        .get_slot(convolution_filter_slots::CLAMP)
+        .get_slot(convolution_filter_slots::_CLAMP)
         .coerce_to_boolean();
     let color = object
-        .get_slot(convolution_filter_slots::COLOR)
+        .get_slot(convolution_filter_slots::_COLOR)
         .coerce_to_u32(activation)?;
     let divisor = object
-        .get_slot(convolution_filter_slots::DIVISOR)
+        .get_slot(convolution_filter_slots::_DIVISOR)
         .coerce_to_number(activation)?;
     let matrix_x = object
-        .get_slot(convolution_filter_slots::MATRIX_X)
+        .get_slot(convolution_filter_slots::_MATRIX_X)
         .coerce_to_u32(activation)?;
     let matrix_y = object
-        .get_slot(convolution_filter_slots::MATRIX_Y)
+        .get_slot(convolution_filter_slots::_MATRIX_Y)
         .coerce_to_u32(activation)?;
     let preserve_alpha = object
-        .get_slot(convolution_filter_slots::PRESERVE_ALPHA)
+        .get_slot(convolution_filter_slots::_PRESERVE_ALPHA)
         .coerce_to_boolean();
     let mut flags = ConvolutionFilterFlags::empty();
     flags.set(ConvolutionFilterFlags::CLAMP, clamp);
@@ -450,19 +450,19 @@ fn avm2_to_displacement_map_filter<'gc>(
     object: Object<'gc>,
 ) -> Result<Filter, Error<'gc>> {
     let alpha = object
-        .get_slot(displacement_map_filter_slots::ALPHA)
+        .get_slot(displacement_map_filter_slots::_ALPHA)
         .coerce_to_number(activation)?;
     let color = object
-        .get_slot(displacement_map_filter_slots::COLOR)
+        .get_slot(displacement_map_filter_slots::_COLOR)
         .coerce_to_u32(activation)?;
     let component_x = object
-        .get_slot(displacement_map_filter_slots::COMPONENT_X)
+        .get_slot(displacement_map_filter_slots::_COMPONENT_X)
         .coerce_to_u32(activation)?;
     let component_y = object
-        .get_slot(displacement_map_filter_slots::COMPONENT_Y)
+        .get_slot(displacement_map_filter_slots::_COMPONENT_Y)
         .coerce_to_u32(activation)?;
     let map_point =
-        if let Value::Object(point) = object.get_slot(displacement_map_filter_slots::MAP_POINT) {
+        if let Value::Object(point) = object.get_slot(displacement_map_filter_slots::_MAP_POINT) {
             (
                 point.get_slot(point_slots::X).coerce_to_i32(activation)?,
                 point.get_slot(point_slots::Y).coerce_to_i32(activation)?,
@@ -470,7 +470,7 @@ fn avm2_to_displacement_map_filter<'gc>(
         } else {
             (0, 0)
         };
-    let mode = if let Value::String(mode) = object.get_slot(displacement_map_filter_slots::MODE) {
+    let mode = if let Value::String(mode) = object.get_slot(displacement_map_filter_slots::_MODE) {
         if &mode == b"clamp" {
             DisplacementMapFilterMode::Clamp
         } else if &mode == b"ignore" {
@@ -486,22 +486,23 @@ fn avm2_to_displacement_map_filter<'gc>(
         DisplacementMapFilterMode::Wrap
     };
     let scale_x = object
-        .get_slot(displacement_map_filter_slots::SCALE_X)
+        .get_slot(displacement_map_filter_slots::_SCALE_X)
         .coerce_to_number(activation)?;
     let scale_y = object
-        .get_slot(displacement_map_filter_slots::SCALE_Y)
+        .get_slot(displacement_map_filter_slots::_SCALE_Y)
         .coerce_to_number(activation)?;
-    let map_bitmap =
-        if let Value::Object(bitmap) = object.get_slot(displacement_map_filter_slots::MAP_BITMAP) {
-            Some(
-                bitmap
-                    .as_bitmap_data()
-                    .unwrap()
-                    .bitmap_handle(activation.gc(), activation.context.renderer),
-            )
-        } else {
-            None
-        };
+    let map_bitmap = if let Value::Object(bitmap) =
+        object.get_slot(displacement_map_filter_slots::_MAP_BITMAP)
+    {
+        Some(
+            bitmap
+                .as_bitmap_data()
+                .unwrap()
+                .bitmap_handle(activation.gc(), activation.context.renderer),
+        )
+    } else {
+        None
+    };
     Ok(Filter::DisplacementMapFilter(DisplacementMapFilter {
         color: Color::from_rgb(color, (alpha * 255.0) as u8),
         component_x: component_x as u8,
@@ -552,37 +553,37 @@ fn avm2_to_drop_shadow_filter<'gc>(
     object: Object<'gc>,
 ) -> Result<Filter, Error<'gc>> {
     let alpha = object
-        .get_slot(drop_shadow_filter_slots::ALPHA)
+        .get_slot(drop_shadow_filter_slots::_ALPHA)
         .coerce_to_number(activation)?;
     let angle = object
-        .get_slot(drop_shadow_filter_slots::ANGLE)
+        .get_slot(drop_shadow_filter_slots::_ANGLE)
         .coerce_to_number(activation)?;
     let blur_x = object
-        .get_slot(drop_shadow_filter_slots::BLUR_X)
+        .get_slot(drop_shadow_filter_slots::_BLUR_X)
         .coerce_to_number(activation)?;
     let blur_y = object
-        .get_slot(drop_shadow_filter_slots::BLUR_Y)
+        .get_slot(drop_shadow_filter_slots::_BLUR_Y)
         .coerce_to_number(activation)?;
     let color = object
-        .get_slot(drop_shadow_filter_slots::COLOR)
+        .get_slot(drop_shadow_filter_slots::_COLOR)
         .coerce_to_u32(activation)?;
     let distance = object
-        .get_slot(drop_shadow_filter_slots::DISTANCE)
+        .get_slot(drop_shadow_filter_slots::_DISTANCE)
         .coerce_to_number(activation)?;
     let hide_object = object
-        .get_slot(drop_shadow_filter_slots::HIDE_OBJECT)
+        .get_slot(drop_shadow_filter_slots::_HIDE_OBJECT)
         .coerce_to_boolean();
     let inner = object
-        .get_slot(drop_shadow_filter_slots::INNER)
+        .get_slot(drop_shadow_filter_slots::_INNER)
         .coerce_to_boolean();
     let knockout = object
-        .get_slot(drop_shadow_filter_slots::KNOCKOUT)
+        .get_slot(drop_shadow_filter_slots::_KNOCKOUT)
         .coerce_to_boolean();
     let quality = object
-        .get_slot(drop_shadow_filter_slots::QUALITY)
+        .get_slot(drop_shadow_filter_slots::_QUALITY)
         .coerce_to_i32(activation)?;
     let strength = object
-        .get_slot(drop_shadow_filter_slots::STRENGTH)
+        .get_slot(drop_shadow_filter_slots::_STRENGTH)
         .coerce_to_number(activation)?;
     let mut flags = DropShadowFilterFlags::empty();
     if !hide_object {
@@ -629,28 +630,28 @@ fn avm2_to_glow_filter<'gc>(
     object: Object<'gc>,
 ) -> Result<Filter, Error<'gc>> {
     let alpha = object
-        .get_slot(glow_filter_slots::ALPHA)
+        .get_slot(glow_filter_slots::_ALPHA)
         .coerce_to_number(activation)?;
     let blur_x = object
-        .get_slot(glow_filter_slots::BLUR_X)
+        .get_slot(glow_filter_slots::_BLUR_X)
         .coerce_to_number(activation)?;
     let blur_y = object
-        .get_slot(glow_filter_slots::BLUR_Y)
+        .get_slot(glow_filter_slots::_BLUR_Y)
         .coerce_to_number(activation)?;
     let color = object
-        .get_slot(glow_filter_slots::COLOR)
+        .get_slot(glow_filter_slots::_COLOR)
         .coerce_to_u32(activation)?;
     let inner = object
-        .get_slot(glow_filter_slots::INNER)
+        .get_slot(glow_filter_slots::_INNER)
         .coerce_to_boolean();
     let knockout = object
-        .get_slot(glow_filter_slots::KNOCKOUT)
+        .get_slot(glow_filter_slots::_KNOCKOUT)
         .coerce_to_boolean();
     let quality = object
-        .get_slot(glow_filter_slots::QUALITY)
+        .get_slot(glow_filter_slots::_QUALITY)
         .coerce_to_i32(activation)?;
     let strength = object
-        .get_slot(glow_filter_slots::STRENGTH)
+        .get_slot(glow_filter_slots::_STRENGTH)
         .coerce_to_number(activation)?;
     let mut flags = GlowFilterFlags::COMPOSITE_SOURCE;
     flags.set(GlowFilterFlags::INNER_GLOW, inner);
@@ -851,7 +852,7 @@ fn avm2_to_shader_filter<'gc>(
     let shader_obj = object
         .get_slot(shader_filter_slots::_SHADER)
         .as_object()
-        .unwrap();
+        .ok_or_else(|| make_error_2171(activation))?;
 
     let dyn_root = activation
         .context

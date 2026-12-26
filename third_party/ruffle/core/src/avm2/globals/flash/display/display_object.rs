@@ -6,8 +6,8 @@ use crate::avm2::error::{make_error_2005, make_error_2007, make_error_2008, make
 use crate::avm2::filters::FilterAvm2Ext;
 use crate::avm2::function::FunctionArgs;
 use crate::avm2::globals::flash::geom::transform::color_transform_from_transform_object;
-use crate::avm2::globals::flash::geom::transform::has_matrix3d_from_transform_object;
 use crate::avm2::globals::flash::geom::transform::matrix_from_transform_object;
+use crate::avm2::globals::flash::geom::transform::matrix3d_from_transform_object;
 use crate::avm2::globals::slots::flash_display_shader as shader_slots;
 use crate::avm2::globals::slots::flash_geom_point as point_slots;
 use crate::avm2::globals::slots::flash_geom_rectangle as rectangle_slots;
@@ -386,55 +386,75 @@ pub fn get_z<'gc>(
 }
 
 pub fn set_z<'gc>(
-    activation: &mut Activation<'_, 'gc>,
+    _activation: &mut Activation<'_, 'gc>,
     this: Value<'gc>,
     args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_setter!(activation, "flash.display.DisplayObject", "z");
     let this = this.as_object().unwrap();
 
     if let Some(dobj) = this.as_display_object() {
-        let z = args.get_f64(0);
-        dobj.set_z(z);
-        dobj.base().set_has_matrix3d_stub(true);
+        dobj.set_z(args.get_f64(0));
     }
     Ok(Value::Undefined)
 }
 
+/// SplashCraft: `rotationX`, `rotationY` and `scaleZ`, by their place in the base's list.
+fn get_in_space<'gc>(this: Value<'gc>, which: usize) -> Value<'gc> {
+    let this = this.as_object().unwrap();
+
+    match this.as_display_object() {
+        Some(dobj) => dobj.base().turns_and_scale_z()[which].into(),
+        None => Value::Undefined,
+    }
+}
+
+/// SplashCraft: setting one of them puts the object in space.
+fn set_in_space<'gc>(this: Value<'gc>, which: usize, value: f64) -> Value<'gc> {
+    let this = this.as_object().unwrap();
+
+    if let Some(dobj) = this.as_display_object()
+        && value.is_finite()
+    {
+        let mut all = dobj.base().turns_and_scale_z();
+        all[which] = value;
+        dobj.base().set_turns_and_scale_z(all);
+        if let Some(parent) = dobj.parent() {
+            parent.invalidate_cached_bitmap();
+        }
+    }
+    Value::Undefined
+}
+
 pub fn get_rotation_x<'gc>(
-    activation: &mut Activation<'_, 'gc>,
-    _this: Value<'gc>,
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
     _args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_getter!(activation, "flash.display.DisplayObject", "rotationX");
-    Ok(0.into())
+    Ok(get_in_space(this, 0))
 }
 
 pub fn set_rotation_x<'gc>(
-    activation: &mut Activation<'_, 'gc>,
-    _this: Value<'gc>,
-    _args: FunctionArgs<'_, 'gc>,
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_setter!(activation, "flash.display.DisplayObject", "rotationX");
-    Ok(Value::Undefined)
+    Ok(set_in_space(this, 0, args.get_f64(0)))
 }
 
 pub fn get_rotation_y<'gc>(
-    activation: &mut Activation<'_, 'gc>,
-    _this: Value<'gc>,
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
     _args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_getter!(activation, "flash.display.DisplayObject", "rotationY");
-    Ok(0.into())
+    Ok(get_in_space(this, 1))
 }
 
 pub fn set_rotation_y<'gc>(
-    activation: &mut Activation<'_, 'gc>,
-    _this: Value<'gc>,
-    _args: FunctionArgs<'_, 'gc>,
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_setter!(activation, "flash.display.DisplayObject", "rotationY");
-    Ok(Value::Undefined)
+    Ok(set_in_space(this, 1, args.get_f64(0)))
 }
 
 pub fn get_rotation_z<'gc>(
@@ -442,8 +462,6 @@ pub fn get_rotation_z<'gc>(
     this: Value<'gc>,
     args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    // TODO This probably interacts with Matrix3D.
-    avm2_stub_getter!(activation, "flash.display.DisplayObject", "rotationZ");
     get_rotation(activation, this, args)
 }
 
@@ -452,27 +470,26 @@ pub fn set_rotation_z<'gc>(
     this: Value<'gc>,
     args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    // TODO This probably interacts with Matrix3D.
-    avm2_stub_setter!(activation, "flash.display.DisplayObject", "rotationZ");
+    if let Some(dobj) = this.as_object().and_then(|this| this.as_display_object()) {
+        dobj.base().enter_space();
+    }
     set_rotation(activation, this, args)
 }
 
 pub fn get_scale_z<'gc>(
-    activation: &mut Activation<'_, 'gc>,
-    _this: Value<'gc>,
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
     _args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_getter!(activation, "flash.display.DisplayObject", "scaleZ");
-    Ok(1.into())
+    Ok(get_in_space(this, 2))
 }
 
 pub fn set_scale_z<'gc>(
-    activation: &mut Activation<'_, 'gc>,
-    _this: Value<'gc>,
-    _args: FunctionArgs<'_, 'gc>,
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
-    avm2_stub_setter!(activation, "flash.display.DisplayObject", "scaleZ");
-    Ok(Value::Undefined)
+    Ok(set_in_space(this, 2, args.get_f64(0)))
 }
 
 /// Implements `rotation`'s getter.
@@ -830,13 +847,15 @@ pub fn set_transform<'gc>(
 
     // FIXME - consider pixel bounds
     let matrix = matrix_from_transform_object(transform);
-    let has_matrix3d = has_matrix3d_from_transform_object(transform);
+    let matrix3d = matrix3d_from_transform_object(transform);
     let color_transform = color_transform_from_transform_object(transform);
 
     let dobj = this.as_display_object().unwrap();
     let base = dobj.base();
     base.set_matrix(matrix);
-    base.set_has_matrix3d_stub(has_matrix3d);
+    if let Some(matrix3d) = matrix3d {
+        base.set_matrix3d(matrix3d);
+    }
     base.set_color_transform(color_transform);
     if let Some(parent) = dobj.parent() {
         // Self-transform changes are automatically handled,
@@ -1024,6 +1043,27 @@ fn get_dobj_bounds<'gc>(
         // Getting the clips bounds in its own coordinate space; no AABB transform needed.
         bounds
     } else {
+        // SplashCraft: with something in space the corners are moved, in whole pixels.
+        if (dobj.space_to_global(true))
+            .or_else(|| target.space_to_global(true))
+            .is_some()
+        {
+            let around = if (target.parent()).is_some_and(|p| DisplayObject::ptr_eq(p, dobj)) {
+                bounds
+            } else {
+                dobj.world_bounds(mode)
+            };
+            let mut out = Rectangle::<Twips>::default();
+            for x in [around.x_min, around.x_max] {
+                for y in [around.y_min, around.y_max] {
+                    let (x, y) = (x.to_pixels(), y.to_pixels());
+                    let (x, y) = target.global_to_local_pixels(x, y).unwrap_or((x, y));
+                    out = out.encompass(Point::from_pixels(x, y));
+                }
+            }
+            return out;
+        }
+
         // Transform AABB to target space.
         // Calculate the matrix to transform into the target coordinate space, and transform the above AABB.
         // Note that this doesn't produce as tight of an AABB as if we had used `bounds_with_transform` with
@@ -1202,4 +1242,23 @@ pub fn set_blend_shader<'gc>(
         dobj.set_blend_shader(Some(shader_handle));
     }
     Ok(Value::Undefined)
+}
+
+/// SplashCraft: `local3DToGlobal`, from three numbers.
+pub fn space_to_global<'gc>(
+    activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    args: FunctionArgs<'_, 'gc>,
+) -> Result<Value<'gc>, Error<'gc>> {
+    let (x, y, z) = (args.get_f64(0), args.get_f64(1), args.get_f64(2));
+    let dobj = this.as_object().and_then(|this| this.as_display_object());
+    let (x, y) = match dobj.and_then(|dobj| dobj.space_to_global(true)) {
+        Some(whole) => whole.project(x, y, z),
+        None => dobj.map_or((x, y), |dobj| {
+            let global = dobj.local_to_global(Point::from_pixels(x, y));
+            (global.x.to_pixels(), global.y.to_pixels())
+        }),
+    };
+    let point = activation.avm2().classes().point;
+    point.construct(activation, &[x.into(), y.into()])
 }

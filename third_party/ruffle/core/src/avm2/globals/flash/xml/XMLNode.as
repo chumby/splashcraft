@@ -100,16 +100,16 @@ package flash.xml {
                 return;
             }
 
+            // SplashCraft: the node leaves its old place, and childNodes has it at the start too.
+            if (before.parentNode !== this || node === before) {
+                return;
+            }
+            node.removeNode();
+            _children.splice(_children.indexOf(before), 0, node);
+
             if (before.previousSibling != null) {
                 // inserting in the middle
                 before.previousSibling.nextSibling = node;
-
-                for (var i = 0; i < childNodes.length; i++) {
-                    if (childNodes[i] === before) {
-                        childNodes.splice(i, 0, node);
-                        break;
-                    }
-                }
             } else {
                 // inserting at the start
                 firstChild = node;
@@ -125,6 +125,7 @@ package flash.xml {
             if (node.parentNode === this) {
                 return;
             }
+            node.removeNode();
             if (lastChild != null) {
                 lastChild.nextSibling = node;
                 node.previousSibling = lastChild;

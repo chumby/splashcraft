@@ -17,6 +17,9 @@ with a built-in player. It runs on Linux, Windows and macOS.
   `splashcraft-cli asm`).
 - **Script decompilation:** AVM1 bytecode back into ActionScript 1.0 source, and AVM2 bytecode
   into ActionScript 3.0, including code other compilers wrote.
+- **Reference manuals** for ActionScript 1.0, 2.0 and 3.0, their classes, JSFL, and AVM1 and AVM2
+  bytecode, written from scratch with tested examples ([`manuals/`](manuals)): in the app (Help >
+  Manuals) and [on the web](https://chumby.github.io/splashcraft/manuals/).
 
 Downloads are on the [Releases](../../releases) page, and the user guide is on the project's
 web pages (also in the app: Help > SplashCraft Help).

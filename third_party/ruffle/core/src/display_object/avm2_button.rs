@@ -598,8 +598,7 @@ impl<'gc> TDisplayObject<'gc> for Avm2Button<'gc> {
 
         // Add the bounds of the child, dictated by current state
         if let Some(child) = self.get_state_child(self.0.state.get().into()) {
-            let matrix = *matrix * child.base().matrix();
-            let child_bounds = child.bounds_with_transform(&matrix, mode);
+            let child_bounds = child.bounds_in_parent(matrix, mode);
             bounds = bounds.union(&child_bounds);
         }
 
@@ -615,8 +614,7 @@ impl<'gc> TDisplayObject<'gc> for Avm2Button<'gc> {
         let mut bounds = *matrix * self.self_bounds(BoundsMode::Engine);
 
         if let Some(child) = self.get_state_child(self.0.state.get().into()) {
-            let matrix = *matrix * child.base().matrix();
-            bounds = bounds.union(&child.render_bounds_with_transform(&matrix, true, view_matrix));
+            bounds = bounds.union(&child.render_bounds_in_parent(matrix, view_matrix));
         }
 
         if include_own_filters {

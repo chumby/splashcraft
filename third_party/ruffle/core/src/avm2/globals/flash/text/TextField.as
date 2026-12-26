@@ -127,7 +127,7 @@ package flash.text {
         public native function replaceSelectedText(value:String):void;
         public native function replaceText(beginIndex:int, endIndex:int, newText:String):void;
         public native function setSelection(beginIndex:int, endIndex:int):void;
-        public native function getTextRuns():Array;
+        public native function getTextRuns(beginIndex:int = 0, endIndex:int = 2147483647):Array;
 
         public native function get selectedText():String;
 
@@ -159,8 +159,19 @@ package flash.text {
         public native function getParagraphLength(charIndex:int):int;
 
         public static function isFontCompatible(fontName:String, fontStyle:String):Boolean {
-            stub_method("flash.text.TextField", "isFontCompatible");
-            return true;
+            if (["regular", "bold", "italic", "boldItalic"].AS3::indexOf(fontStyle) < 0) {
+                throw new ArgumentError("Error #2008: Parameter fontStyle must be one of the accepted values.", 2008);
+            }
+            for each (var font:Font in Font.enumerateFonts()) {
+                if (font.fontName == fontName && font.fontStyle == fontStyle) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        public function getRawText():String {
+            return this.text;
         }
 
         [API("670")]

@@ -6,8 +6,9 @@ package flash.ui {
     import flash.display.BitmapData;
 
     public final class MouseCursorData {
+        [Ruffle(NativeAccessible)]
         private var _data:Vector.<BitmapData>;
-        private var _frameRate:Number;
+        private var _frameRate:Number = 0;
         private var _hotSpot:Point = new Point(0, 0);
 
         public function get data():Vector.<BitmapData> {

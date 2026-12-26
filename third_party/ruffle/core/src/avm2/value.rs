@@ -463,6 +463,44 @@ fn f64_to_string<'gc>(n: f64, activation: &mut Activation<'_, 'gc>) -> AvmString
     }
 }
 
+/// SplashCraft: `n` (subnormal, above 0) with the digits the real player gives it: the fewest
+/// that would tell it from its neighbours if it had all 53 bits.
+fn subnormal_to_sci(n: f64) -> String {
+    // The first 37 digits, as a whole number.
+    let exact = format!("{n:.36e}");
+    let (mantissa, exp) = exact.split_once('e').unwrap();
+    let value: u128 = mantissa.replace('.', "").parse().unwrap();
+    let mut exp: i32 = exp.parse().unwrap();
+
+    // Half the distance to the next number of 53 bits; below a power of two they are closer.
+    let bits = n.to_bits();
+    let above = (value / u128::from(bits)) >> (53 - bits.ilog2());
+    let below = if bits.is_power_of_two() {
+        above / 2
+    } else {
+        above
+    };
+
+    for digits in 1..=17 {
+        let unit = 10u128.pow(37 - digits);
+        let mut rounded = (value + unit / 2) / unit;
+        let near = rounded * unit;
+        if digits < 17 && (near > value + above || near + below < value) {
+            continue;
+        }
+        if rounded == 10u128.pow(digits) {
+            rounded /= 10;
+            exp += 1;
+        }
+        let text = rounded.to_string();
+        let (first, rest) = text.split_at(1);
+        let rest = rest.trim_end_matches('0');
+        let point = if rest.is_empty() { "" } else { "." };
+        return format!("{first}{point}{rest}e{exp}");
+    }
+    unreachable!("17 digits always do")
+}
+
 fn f64_to_string_finite_nonzero(n: f64) -> String {
     let (sign, n) = if n.is_sign_negative() {
         ("-", -n)
@@ -475,9 +513,12 @@ fn f64_to_string_finite_nonzero(n: f64) -> String {
         return format!("{sign}{n}");
     }
 
-    // TODO Subnormal values have wrong representations.
-
-    let sci = format!("{n:e}");
+    // SplashCraft: the real player's digits for these.
+    let sci = if n.is_subnormal() {
+        subnormal_to_sci(n)
+    } else {
+        format!("{n:e}")
+    };
     let (mantissa, exp) = sci.split_once('e').unwrap();
 
     let mut mantissa = mantissa.to_string();

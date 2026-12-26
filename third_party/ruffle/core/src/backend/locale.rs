@@ -19,6 +19,13 @@ pub enum ScriptTimeZone {
 }
 
 impl ScriptTimeZone {
+    /// Before zones had whole minutes (or 32 bits' times) the first one's offset counts.
+    fn not_before_zones(at: &NaiveDateTime) -> NaiveDateTime {
+        NaiveDate::from_ymd_opt(1901, 12, 15)
+            .and_then(|d| d.and_hms_opt(0, 0, 0))
+            .map_or(*at, |first| first.max(*at))
+    }
+
     /// The offset without summer time in the year of `at`.
     pub fn standard_offset(&self, at: &NaiveDateTime) -> FixedOffset {
         let on = |month| {
@@ -46,10 +53,12 @@ impl TimeZone for ScriptTimeZone {
     fn offset_from_local_datetime(&self, local: &NaiveDateTime) -> LocalResult<FixedOffset> {
         LocalResult::Single(match self {
             Self::Fixed(offset) => *offset,
-            Self::System => match Local.offset_from_local_datetime(local) {
-                LocalResult::Single(offset) => offset.fix(),
-                _ => self.standard_offset(local),
-            },
+            Self::System => {
+                match Local.offset_from_local_datetime(&Self::not_before_zones(local)) {
+                    LocalResult::Single(offset) => offset.fix(),
+                    _ => self.standard_offset(local),
+                }
+            }
         })
     }
 
@@ -60,14 +69,9 @@ impl TimeZone for ScriptTimeZone {
     fn offset_from_utc_datetime(&self, utc: &NaiveDateTime) -> FixedOffset {
         match self {
             Self::Fixed(offset) => *offset,
-            // Before zones had whole minutes (or 32 bits' times) the first one's offset counts.
-            Self::System => {
-                let first =
-                    NaiveDate::from_ymd_opt(1901, 12, 15).and_then(|d| d.and_hms_opt(0, 0, 0));
-                Local
-                    .offset_from_utc_datetime(&first.map_or(*utc, |first| first.max(*utc)))
-                    .fix()
-            }
+            Self::System => Local
+                .offset_from_utc_datetime(&Self::not_before_zones(utc))
+                .fix(),
         }
     }
 

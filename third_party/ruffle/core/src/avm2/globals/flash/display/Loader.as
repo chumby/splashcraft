@@ -15,6 +15,10 @@ package flash.display {
         [Ruffle(NativeAccessible)]
         private var _contentLoaderInfo:LoaderInfo;
 
+        // SplashCraft: not the LoaderInfo's; what it doesn't stop comes here next.
+        [Ruffle(NativeAccessible)]
+        private var _uncaughtErrorEvents:UncaughtErrorEvents;
+
         public function get contentLoaderInfo():LoaderInfo {
             return this._contentLoaderInfo;
         }
@@ -61,7 +65,10 @@ package flash.display {
 
         [API("667")]
         public function get uncaughtErrorEvents():UncaughtErrorEvents {
-            return this.contentLoaderInfo.uncaughtErrorEvents;
+            if (!this._uncaughtErrorEvents) {
+                this._uncaughtErrorEvents = new UncaughtErrorEvents();
+            }
+            return this._uncaughtErrorEvents;
         }
     }
 }

@@ -51,40 +51,78 @@ pub fn call_handler<'gc>(
         .into())
 }
 
+/// SplashCraft: the exact decimal digits of `number` (finite, not 0) without its sign, with zeros
+/// after them, and the power of ten of the first.
+fn exact_digits(number: f64) -> (String, i32) {
+    // (No number has more than 767.)
+    let text = format!("{:.780e}", number.abs());
+    let (mantissa, exponent) = text.split_once('e').unwrap();
+    (mantissa.replace('.', ""), exponent.parse().unwrap())
+}
+
+/// SplashCraft: `digits` as a number with an exponent, which is left out when it is 0.
+fn scientific(number: f64, digits: &str, exponent: i32) -> String {
+    let sign = if number < 0.0 { "-" } else { "" };
+    let (first, rest) = digits.split_at(1);
+    let point = if rest.is_empty() { "" } else { "." };
+    match exponent {
+        0 => format!("{sign}{first}{point}{rest}"),
+        _ => format!("{sign}{first}{point}{rest}e{exponent:+}"),
+    }
+}
+
 fn to_exponential(number: f64, digits: usize) -> String {
     match (number, digits) {
         (0.0, 0) => "1e-15".to_owned(),
         (0.0, _) => format!("0.{}e-16", "0".repeat(digits)),
-        _ => format!("{number:.digits$e}")
-            .replace('e', "e+")
-            .replace("e+-", "e-")
-            .replace("e+0", ""),
+        // SplashCraft: cut off, not rounded, as in the real player.
+        _ => {
+            let (exact, exponent) = exact_digits(number);
+            scientific(number, &exact[..=digits], exponent)
+        }
     }
 }
 
 fn to_fixed(number: f64, digits: usize) -> String {
-    format!("{0:.1$}", number + 0.0, digits)
+    // SplashCraft: halves away from zero, as the real player (Rust's go to the even digit). A
+    // number is exactly half way if it ends at the next decimal place, with a 5; then it has no
+    // more binary places than that.
+    let next = digits + 1;
+    let tie = (number * 2f64.powi(next as i32)).fract() == 0.0
+        && format!("{number:.next$}").ends_with('5');
+    let number = match number {
+        n if !tie => n + 0.0,
+        n if n > 0.0 => n.next_up(),
+        n => n.next_down(),
+    };
+    format!("{number:.digits$}")
 }
 
+/// SplashCraft: as the real player: rounded, halves away from zero, zeros at the end kept. The
+/// size before rounding decides how it is written, so 9.99 with 2 digits is 10.0.
 fn to_precision(number: f64, wanted_digits: usize) -> String {
-    let mut available_digits = number.abs().log10().floor();
-    if available_digits.is_nan() || available_digits.is_infinite() {
-        available_digits = 1.0;
+    if number == 0.0 {
+        return format!("0.{}", "0".repeat(wanted_digits));
+    }
+    let (exact, exponent) = exact_digits(number);
+    let decimals = wanted_digits as i32 - 1 - exponent;
+    if decimals >= 0 {
+        return to_fixed(number, decimals as usize);
     }
 
-    let precision = (number * 10.0_f64.powf(wanted_digits as f64 - available_digits - 1.0)).floor()
-        / 10.0_f64.powf(wanted_digits as f64 - available_digits - 1.0);
-
-    if (wanted_digits as f64) <= available_digits {
-        format!(
-            "{}e{}{}",
-            precision / 10.0_f64.powf(available_digits),
-            if available_digits < 0.0 { "-" } else { "+" },
-            available_digits.abs()
-        )
-    } else {
-        format!("{precision}")
+    // (At most 21 digits: they fit.)
+    let mut rounded: u128 = exact[..wanted_digits].parse().unwrap();
+    if exact.as_bytes()[wanted_digits] >= b'5' {
+        rounded += 1;
     }
+    // The real player gives "0.e+3" for 999.9 with 2 digits; this, 1.0e+3.
+    let text = rounded.to_string();
+    let carried = text.len() > wanted_digits;
+    scientific(
+        number,
+        &text[..wanted_digits],
+        exponent + i32::from(carried),
+    )
 }
 
 /// Implements `Number._convert`

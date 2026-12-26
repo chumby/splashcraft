@@ -3,7 +3,6 @@ use crate::avm2::function::FunctionArgs;
 use crate::avm2::globals::flash::display::display_object::initialize_for_allocator;
 use crate::avm2::parameters::ParametersExt;
 use crate::avm2::{Activation, ClassObject, Object, Value};
-use crate::avm2_stub_method;
 use crate::bitmap::is_size_valid;
 use crate::display_object::Video;
 
@@ -87,20 +86,82 @@ pub fn attach_net_stream<'gc>(
     let this = this.as_object().unwrap();
 
     if let Some(video) = this.as_display_object().and_then(|dobj| dobj.as_video()) {
-        let stream = args.try_get_object(0).map(|o| o.as_netstream().unwrap());
-
-        if let Some(stream) = stream {
-            video.attach_netstream(activation.context, stream);
-        } else {
-            // TODO attachNetStream(null) should clear the current stream
-            avm2_stub_method!(
-                activation,
-                "flash.media.Video",
-                "attachNetStream",
-                "with null argument"
-            );
+        match args.try_get_object(0).and_then(|o| o.as_netstream()) {
+            Some(stream) => video.attach_netstream(activation.context, stream),
+            None => video.detach(activation.context),
         }
     }
 
+    Ok(Value::Undefined)
+}
+
+// SplashCraft: the rest of the class.
+
+fn video_of(this: Value<'_>) -> Option<Video<'_>> {
+    this.as_object()?.as_display_object()?.as_video()
+}
+
+pub fn get_video_width<'gc>(
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    _args: FunctionArgs<'_, 'gc>,
+) -> Result<Value<'gc>, Error<'gc>> {
+    Ok(video_of(this).map_or(Value::Undefined, |v| v.video_size().0.into()))
+}
+
+pub fn get_video_height<'gc>(
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    _args: FunctionArgs<'_, 'gc>,
+) -> Result<Value<'gc>, Error<'gc>> {
+    Ok(video_of(this).map_or(Value::Undefined, |v| v.video_size().1.into()))
+}
+
+pub fn get_smoothing<'gc>(
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    _args: FunctionArgs<'_, 'gc>,
+) -> Result<Value<'gc>, Error<'gc>> {
+    Ok(video_of(this).map_or(Value::Undefined, |v| v.smoothing().into()))
+}
+
+pub fn get_deblocking<'gc>(
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    _args: FunctionArgs<'_, 'gc>,
+) -> Result<Value<'gc>, Error<'gc>> {
+    Ok(video_of(this).map_or(Value::Undefined, |v| v.deblocking().into()))
+}
+
+pub fn set_smoothing<'gc>(
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    args: FunctionArgs<'_, 'gc>,
+) -> Result<Value<'gc>, Error<'gc>> {
+    if let Some(v) = video_of(this) {
+        v.set_smoothing(args.get_bool(0));
+    }
+    Ok(Value::Undefined)
+}
+
+pub fn set_deblocking<'gc>(
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    args: FunctionArgs<'_, 'gc>,
+) -> Result<Value<'gc>, Error<'gc>> {
+    if let Some(v) = video_of(this) {
+        v.set_deblocking(args.get_i32(0));
+    }
+    Ok(Value::Undefined)
+}
+
+pub fn clear<'gc>(
+    _activation: &mut Activation<'_, 'gc>,
+    this: Value<'gc>,
+    _args: FunctionArgs<'_, 'gc>,
+) -> Result<Value<'gc>, Error<'gc>> {
+    if let Some(v) = video_of(this) {
+        v.clear();
+    }
     Ok(Value::Undefined)
 }

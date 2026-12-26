@@ -75,12 +75,7 @@ package flash.display {
             return null;
         }
 
-        // Creates a copy of the menu and all items.
-        [API("668")]
-        public function clone():NativeMenu {
-            stub_method("flash.display.NativeMenu", "clone");
-            return null;
-        }
+        // SplashCraft: AIR's `clone()`, which gave nothing, would keep `ContextMenu` from having its own.
 
         // Reports whether this menu contains the specified menu item.
         [API("668")]

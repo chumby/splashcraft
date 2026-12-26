@@ -4,7 +4,7 @@ package {
     public final class Number {
         public static const MAX_VALUE:Number = 1.7976931348623157e+308;
 
-        public static const MIN_VALUE:Number = 2.2250738585072014e-308;
+        public static const MIN_VALUE:Number = 5e-324; // SplashCraft: was 2.2250738585072014e-308
 
         public static const NaN:Number = 0 / 0;
 
@@ -185,6 +185,10 @@ package {
         }
 
         AS3 function toPrecision(digits:* = 0):String {
+            // SplashCraft: as the real player.
+            if (digits == undefined) {
+                return this.AS3::toString();
+            }
             return Number._convert(this, int(digits), 2);
         }
 

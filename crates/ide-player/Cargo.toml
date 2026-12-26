@@ -42,6 +42,11 @@ ruffle_render_wgpu = { path = "../../third_party/ruffle/render/wgpu", features =
 workspace = true
 
 [dev-dependencies]
+png = "0.17"
+as2c.workspace = true
+as3c.workspace = true
+as3c-abc.workspace = true
+playerglobal.workspace = true
 ide-asm.workspace = true
 swf.workspace = true
 ide-command.workspace = true

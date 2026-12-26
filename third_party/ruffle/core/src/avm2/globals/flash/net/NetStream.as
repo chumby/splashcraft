@@ -17,7 +17,30 @@ package flash.net {
         public static const CONNECT_TO_FMS:String = "connectToFMS";
         public static const DIRECT_CONNECTIONS:String = "directConnections";
 
-        public function NetStream(connection:NetConnection, peer:String = CONNECT_TO_FMS) {}
+        // SplashCraft: values that are kept, with the legacy player's first ones.
+        private var _audioReliable:Boolean = true;
+        private var _dataReliable:Boolean = true;
+        private var _videoReliable:Boolean = true;
+        private var _backBufferTime:Number = 30;
+        private var _bufferTimeMax:Number = 0;
+        private var _maxPauseBufferTime:Number = 600;
+        private var _checkPolicyFile:Boolean = false;
+        private var _inBufferSeek:Boolean = false;
+        private var _objectEncoding:uint;
+
+        public function NetStream(connection:NetConnection, peer:String = CONNECT_TO_FMS) {
+            if (connection == null) {
+                throw new TypeError("Error #2007: Parameter connection must be non-null.", 2007);
+            }
+            if (!connection.connected) {
+                throw new ArgumentError("Error #2126: NetConnection object must be connected.", 2126);
+            }
+            this._objectEncoding = connection.objectEncoding;
+        }
+
+        public function onPeerConnect(subscriber:NetStream):Boolean {
+            return true;
+        }
 
         public function appendBytes(bytes:ByteArray) {
             stub_method("flash.net.NetStream", "appendBytes");
@@ -39,9 +62,7 @@ package flash.net {
             stub_method("flash.net.NetStream", "attachCamera");
         }
 
-        public function close() {
-            stub_method("flash.net.NetStream", "close");
-        }
+        public native function close();
 
         [API("674")]
         public function dispose() {
@@ -102,12 +123,11 @@ package flash.net {
         public native function togglePause();
 
         public function get audioReliable():Boolean {
-            stub_getter("flash.net.NetStream", "audioReliable");
-            return false;
+            return this._audioReliable;
         }
 
         public function set audioReliable(isReliable:Boolean) {
-            stub_setter("flash.net.NetStream", "audioReliable");
+            this._audioReliable = isReliable;
         }
 
         public function get audioSampleAccess():Boolean {
@@ -125,35 +145,30 @@ package flash.net {
         }
 
         public function get backBufferTime():Number {
-            stub_getter("flash.net.NetStream", "backBufferTime");
-            return 0.0;
+            return this._backBufferTime;
         }
 
         public function set backBufferTime(time:Number) {
-            stub_setter("flash.net.NetStream", "backBufferTime");
+            this._backBufferTime = time;
         }
 
-        public function get bufferLength():Number {
-            stub_getter("flash.net.NetStream", "bufferLength");
-            return 0.0;
-        }
+        public native function get bufferLength():Number;
 
-        public function get bufferTime():Number {
-            stub_getter("flash.net.NetStream", "bufferTime");
-            return 0.0;
-        }
+        public native function get bufferTime():Number;
+        public native function set bufferTime(time:Number);
 
-        public function set bufferTime(time:Number) {
-            stub_setter("flash.net.NetStream", "bufferTime");
-        }
+        public native function get videoCodec():uint;
+
+        public native function get audioCodec():uint;
+
+        public native function get decodedFrames():uint;
 
         public function get bufferTimeMax():Number {
-            stub_getter("flash.net.NetStream", "bufferTimeMax");
-            return 0.0;
+            return this._bufferTimeMax;
         }
 
         public function set bufferTimeMax(time:Number) {
-            stub_setter("flash.net.NetStream", "bufferTimeMax");
+            this._bufferTimeMax = time;
         }
 
         public native function get bytesLoaded():uint;
@@ -161,30 +176,25 @@ package flash.net {
         public native function get bytesTotal():uint;
 
         public function get checkPolicyFile():Boolean {
-            stub_getter("flash.net.NetStream", "checkPolicyFile");
-            return false;
+            return this._checkPolicyFile;
         }
 
         public function set checkPolicyFile(doCheck:Boolean) {
-            stub_setter("flash.net.NetStream", "checkPolicyFile");
+            this._checkPolicyFile = doCheck;
         }
 
         public native function get client():Object;
 
         public native function set client(client:Object);
 
-        public function get currentFPS():Number {
-            stub_getter("flash.net.NetStream", "currentFPS");
-            return 0.0;
-        }
+        public native function get currentFPS():Number;
 
         public function get dataReliable():Boolean {
-            stub_getter("flash.net.NetStream", "dataReliable");
-            return false;
+            return this._dataReliable;
         }
 
         public function set dataReliable(isReliable:Boolean) {
-            stub_setter("flash.net.NetStream", "dataReliable");
+            this._dataReliable = isReliable;
         }
 
         public function get farID():String {
@@ -198,12 +208,11 @@ package flash.net {
         }
 
         public function get inBufferSeek():Boolean {
-            stub_getter("flash.net.NetStream", "inBufferSeek");
-            return false;
+            return this._inBufferSeek;
         }
 
         public function set inBufferSeek(isInBuffer:Boolean) {
-            stub_setter("flash.net.NetStream", "inBufferSeek");
+            this._inBufferSeek = isInBuffer;
         }
 
         public function get info():NetStreamInfo {
@@ -217,12 +226,11 @@ package flash.net {
         }
 
         public function get maxPauseBufferTime():Number {
-            stub_getter("flash.net.NetStream", "maxPauseBufferTime");
-            return 0;
+            return this._maxPauseBufferTime;
         }
 
         public function set maxPauseBufferTime(time:Number) {
-            stub_setter("flash.net.NetStream", "maxPauseBufferTime");
+            this._maxPauseBufferTime = time;
         }
 
         public function get multicastAvailabilitySendToAll():Boolean {
@@ -253,8 +261,7 @@ package flash.net {
         }
 
         public function get multicastInfo():NetStreamMulticastInfo {
-            stub_getter("flash.net.NetStream", "multicastInfo");
-            return new NetStreamMulticastInfo();
+            return null;
         }
 
         public function get multicastPushNeighborLimit():Number {
@@ -290,8 +297,7 @@ package flash.net {
         }
 
         public function get objectEncoding():uint {
-            stub_getter("flash.net.NetStream", "objectEncoding");
-            return 0;
+            return this._objectEncoding;
         }
 
         public function get peerStreams():Array {
@@ -299,14 +305,8 @@ package flash.net {
             return [];
         }
 
-        public function get soundTransform():flash.media.SoundTransform {
-            stub_getter("flash.net.NetStream", "soundTransform");
-            return new flash.media.SoundTransform();
-        }
-
-        public function set soundTransform(tf:flash.media.SoundTransform) {
-            stub_setter("flash.net.NetStream", "soundTransform");
-        }
+        public native function get soundTransform():flash.media.SoundTransform;
+        public native function set soundTransform(tf:flash.media.SoundTransform);
 
         public native function get time():Number;
 
@@ -331,12 +331,11 @@ package flash.net {
         }
 
         public function get videoReliable():Boolean {
-            stub_getter("flash.net.NetStream", "videoReliable");
-            return false;
+            return this._videoReliable;
         }
 
         public function set videoReliable(isReliable:Boolean) {
-            stub_setter("flash.net.NetStream", "videoReliable");
+            this._videoReliable = isReliable;
         }
 
         public function get videoSampleAccess():Boolean {

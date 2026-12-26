@@ -45,7 +45,6 @@ use ruffle_render::transform::Transform;
 use ruffle_wstr::WStrToUtf8;
 use std::cell::{Cell, Ref, RefCell, RefMut};
 use std::collections::VecDeque;
-use swf::ColorTransform;
 use unicode_segmentation::UnicodeSegmentation;
 
 use super::interactive::Avm2MousePick;
@@ -461,7 +460,9 @@ impl<'gc> EditText<'gc> {
     }
 
     pub fn html_text(self) -> WString {
-        if self.is_effectively_html() {
+        // SplashCraft: in ActionScript 3.0 always, unless there is no text.
+        let always = self.movie().is_action_script_3() && self.text_length() > 0;
+        if self.is_effectively_html() || always {
             if let Some(html) = self.0.original_html_text.borrow().clone() {
                 return html;
             }
@@ -1281,9 +1282,7 @@ impl<'gc> EditText<'gc> {
                             // Set text color to white
                             context.transform_stack.push(&Transform {
                                 matrix: transform.matrix,
-                                color_transform: ColorTransform::IDENTITY,
-                                perspective_projection: transform.perspective_projection,
-                                tz: transform.tz,
+                                ..Default::default()
                             });
                         } else {
                             context.transform_stack.push(transform);

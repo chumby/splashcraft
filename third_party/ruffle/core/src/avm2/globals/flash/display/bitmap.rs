@@ -143,6 +143,8 @@ pub fn set_bitmap_data<'gc>(
         };
 
         bitmap.set_bitmap_data(activation.context, bitmap_data);
+        // SplashCraft: as in the real player.
+        bitmap.set_smoothing(false);
     }
 
     Ok(Value::Undefined)

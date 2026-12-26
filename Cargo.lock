@@ -379,7 +379,7 @@ version = "0.1.0"
 
 [[package]]
 name = "as3c"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as3c-abc",
  "as3c-syntax",
@@ -388,11 +388,11 @@ dependencies = [
 
 [[package]]
 name = "as3c-abc"
-version = "0.1.0"
+version = "0.2.0"
 
 [[package]]
 name = "as3c-cli"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as3c",
  "as3c-abc",
@@ -401,7 +401,7 @@ dependencies = [
 
 [[package]]
 name = "as3c-syntax"
-version = "0.1.0"
+version = "0.2.0"
 
 [[package]]
 name = "asc"
@@ -421,7 +421,7 @@ dependencies = [
 
 [[package]]
 name = "aslibs"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as3c",
  "as3c-abc",
@@ -3000,7 +3000,7 @@ dependencies = [
 
 [[package]]
 name = "ide-asm"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as2c",
  "as3c",
@@ -3011,14 +3011,14 @@ dependencies = [
 
 [[package]]
 name = "ide-cff"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ttf-parser",
 ]
 
 [[package]]
 name = "ide-cli"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as3c-abc",
  "clap",
@@ -3041,7 +3041,7 @@ dependencies = [
 
 [[package]]
 name = "ide-command"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as3c-abc",
  "encoding_rs",
@@ -3071,11 +3071,11 @@ dependencies = [
 
 [[package]]
 name = "ide-deflate"
-version = "0.1.0"
+version = "0.2.0"
 
 [[package]]
 name = "ide-flabin"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ide-model",
  "ide-publish",
@@ -3085,7 +3085,7 @@ dependencies = [
 
 [[package]]
 name = "ide-geom"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ide-model",
  "ide-xfl",
@@ -3093,11 +3093,11 @@ dependencies = [
 
 [[package]]
 name = "ide-jpeg"
-version = "0.1.0"
+version = "0.2.0"
 
 [[package]]
 name = "ide-jsfl"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "boa_engine",
  "getrandom 0.3.4",
@@ -3120,7 +3120,7 @@ dependencies = [
 
 [[package]]
 name = "ide-lsp"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as2c",
  "as3c",
@@ -3130,7 +3130,7 @@ dependencies = [
 
 [[package]]
 name = "ide-mcp"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ide-command",
  "ide-geom",
@@ -3144,7 +3144,7 @@ dependencies = [
 
 [[package]]
 name = "ide-model"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ide-xfl",
  "thiserror 2.0.18",
@@ -3152,8 +3152,11 @@ dependencies = [
 
 [[package]]
 name = "ide-player"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
+ "as2c",
+ "as3c",
+ "as3c-abc",
  "async-channel",
  "chrono",
  "cpal",
@@ -3168,6 +3171,8 @@ dependencies = [
  "ide-render",
  "ide-xfl",
  "log",
+ "playerglobal",
+ "png 0.17.16",
  "ruffle_core",
  "ruffle_render_wgpu",
  "ruffle_video_software",
@@ -3180,7 +3185,7 @@ dependencies = [
 
 [[package]]
 name = "ide-publish"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as2c",
  "as3c",
@@ -3209,7 +3214,7 @@ dependencies = [
 
 [[package]]
 name = "ide-render"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "h263-rs",
  "h263-rs-deblock",
@@ -3230,7 +3235,7 @@ dependencies = [
 
 [[package]]
 name = "ide-svg"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ide-command",
  "ide-geom",
@@ -3243,7 +3248,7 @@ dependencies = [
 
 [[package]]
 name = "ide-tween"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ide-model",
  "ide-xfl",
@@ -3251,7 +3256,7 @@ dependencies = [
 
 [[package]]
 name = "ide-xfl"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ide-deflate",
  "miniz_oxide 0.8.9",
@@ -3740,6 +3745,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d640282b302c0bb0a2a8e0233ead9035e3bed871f0b7e81fe4a1ec829765db44"
 dependencies = [
  "libc",
+]
+
+[[package]]
+name = "manuals"
+version = "0.2.0"
+dependencies = [
+ "pulldown-cmark",
 ]
 
 [[package]]
@@ -4648,7 +4660,7 @@ checksum = "b4596b6d070b27117e987119b4dac604f3c58cfb0b191112e24771b2faeac1a6"
 
 [[package]]
 name = "playerglobal"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "as3c",
  "as3c-abc",
@@ -5904,7 +5916,7 @@ dependencies = [
 
 [[package]]
 name = "splashcraft"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "arboard",
  "as2c",
@@ -5930,6 +5942,7 @@ dependencies = [
  "ide-xfl",
  "js-sys",
  "log",
+ "manuals",
  "miniz_oxide 0.8.9",
  "objc2 0.6.5",
  "objc2-app-kit 0.3.2",

@@ -3,9 +3,10 @@
 use crate::avm2::activation::Activation;
 use crate::avm2::function::FunctionArgs;
 use crate::avm2::globals::flash::display::loader::request_from_url_request;
+use crate::avm2::globals::slots::flash_net_url_loader as slots;
 use crate::avm2::parameters::ParametersExt;
 use crate::avm2::value::Value;
-use crate::avm2::{Error, Object};
+use crate::avm2::{Error, Object, TObject as _};
 
 /// Native function definition for `URLLoader.load`
 pub fn load<'gc>(
@@ -26,6 +27,10 @@ fn spawn_fetch<'gc>(
     url_request: Object<'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
     let request = request_from_url_request(activation, url_request)?;
+
+    // SplashCraft: an earlier loading is given up.
+    let loading = loader_object.get_slot(slots::_LOADING).as_i32() + 1;
+    loader_object.set_slot(slots::_LOADING, loading.into(), activation)?;
 
     let future = crate::loader::load_data_into_url_loader(
         activation.context,

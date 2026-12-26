@@ -25,8 +25,7 @@ package flash.events {
                 "type",
                 "bubbles",
                 "cancelable",
-                "eventPhase",
-                "error"
+                "eventPhase"
             );
         }
 

@@ -104,7 +104,7 @@ the file types and the icons, depending on glibc ≥ 2.31 and libasound.
 sudo apt install flatpak flatpak-builder qemu-user-static   # once; qemu for the other arch
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 packaging/flatpak/build.sh                   # target/packages/splashcraft-<version>-<arch>.flatpak
-flatpak install --user target/packages/splashcraft-0.1.0-x86_64.flatpak
+flatpak install --user target/packages/splashcraft-0.2.0-x86_64.flatpak
 ```
 
 App id `com.blueocty.SplashCraft`, on the `org.freedesktop.Platform` runtime; the manifest
@@ -122,7 +122,7 @@ the MCP server is `flatpak run com.blueocty.SplashCraft mcp`.
 ```sh
 sudo apt install squashfs-tools              # once
 packaging/appimage/build.sh                  # target/packages/splashcraft-<version>-<arch>.AppImage
-chmod +x splashcraft-0.1.0-x86_64.AppImage && ./splashcraft-0.1.0-x86_64.AppImage
+chmod +x splashcraft-0.2.0-x86_64.AppImage && ./splashcraft-0.2.0-x86_64.AppImage
 ```
 
 One file that runs without being installed: the binary from `build-binaries.sh` with its
@@ -142,7 +142,7 @@ arm64:
 ```sh
 sudo snap install snapcraft --classic    # once; it builds in LXD (`sudo snap install lxd && lxd init --auto`)
 packaging/snap/build.sh                  # or --destructive-mode: on this host (Ubuntu 24.04), snapcraft under sudo
-sudo snap install --dangerous packaging/snap/splashcraft_0.1.0_amd64.snap
+sudo snap install --dangerous packaging/snap/splashcraft_0.2.0_amd64.snap
 ```
 
 `build.sh` builds the release binary on the host and assembles `packaging/snap/payload/`
@@ -155,7 +155,7 @@ ssh (any distribution with snapd; snapcraft and LXD installed as above, its user
 `lxd` group), from the glibc 2.31 binary of `packaging/linux/build-binaries.sh`:
 
 ```sh
-packaging/snap/build.sh --arch=arm64 --remote=rpi5   # packaging/snap/splashcraft_0.1.0_arm64.snap
+packaging/snap/build.sh --arch=arm64 --remote=rpi5   # packaging/snap/splashcraft_0.2.0_arm64.snap
 ```
 
 The snap has two apps:

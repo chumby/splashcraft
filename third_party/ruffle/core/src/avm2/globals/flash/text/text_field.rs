@@ -1,16 +1,16 @@
 //! `flash.text.TextField` builtin/prototype
 
 use crate::avm2::activation::Activation;
-use crate::avm2::error::{Error2006Type, make_error_2006, make_error_2008};
+use crate::avm2::error::{Error2006Type, make_error_2006, make_error_2008, make_error_2009};
 use crate::avm2::function::FunctionArgs;
 use crate::avm2::globals::flash::display::display_object::initialize_for_allocator;
 use crate::avm2::object::{ClassObject, Object, TextFormatObject};
 use crate::avm2::parameters::ParametersExt;
 use crate::avm2::value::Value;
 use crate::avm2::{ArrayObject, ArrayStorage, Error};
-use crate::display_object::{AutoSizeMode, EditText, TextSelection};
+use crate::display_object::{AutoSizeMode, DisplayObject, EditText, TextSelection};
 use crate::html::TextFormat;
-use crate::string::AvmString;
+use crate::string::{AvmString, WStr, WString};
 use crate::{avm2_stub_getter, avm2_stub_setter};
 use ruffle_macros::istr;
 use swf::{Color, Point};
@@ -24,6 +24,30 @@ pub fn text_field_allocator<'gc>(
     let display_object = EditText::new(activation.context, movie, 0.0, 0.0, 100.0, 100.0).into();
 
     Ok(initialize_for_allocator(activation.context, display_object, class).into())
+}
+
+/// SplashCraft: as in the real player, a field's line breaks are all `\r`.
+fn lines(text: &WStr) -> WString {
+    text.iter()
+        .map(|c| {
+            if c == u16::from(b'\n') {
+                u16::from(b'\r')
+            } else {
+                c
+            }
+        })
+        .collect()
+}
+
+/// SplashCraft: what can't be done to a field with a style sheet.
+fn check_unstyled<'gc>(
+    activation: &mut Activation<'_, 'gc>,
+    field: EditText<'gc>,
+) -> Result<(), Error<'gc>> {
+    match field.style_sheet_avm2() {
+        Some(_) => Err(make_error_2009(activation)),
+        None => Ok(()),
+    }
 }
 
 pub fn get_always_show_selection<'gc>(
@@ -323,6 +347,7 @@ pub fn set_default_text_format<'gc>(
         .as_display_object()
         .and_then(|this| this.as_edit_text())
     {
+        check_unstyled(activation, this)?;
         let new_text_format = args.get_object(activation, 0, "format")?;
         let new_text_format = new_text_format.as_text_format().unwrap();
         this.set_new_text_format(new_text_format.clone());
@@ -559,7 +584,7 @@ pub fn set_text<'gc>(
     {
         let text = args.get_string_non_null(activation, 0, "text")?;
 
-        this.set_text(&text, activation.context);
+        this.set_text(&lines(&text), activation.context);
     }
 
     Ok(Value::Undefined)
@@ -745,13 +770,14 @@ pub fn append_text<'gc>(
         .as_display_object()
         .and_then(|this| this.as_edit_text())
     {
+        check_unstyled(activation, this)?;
         let new_text = args.get_string_non_null(activation, 0, "text")?;
         let existing_length = this.text_length();
 
         this.replace_text(
             existing_length,
             existing_length,
-            &new_text,
+            &lines(&new_text),
             activation.context,
         );
     }
@@ -820,6 +846,7 @@ pub fn replace_selected_text<'gc>(
         .as_display_object()
         .and_then(|this| this.as_edit_text())
     {
+        check_unstyled(activation, this)?;
         let value = args.get_string_non_null(activation, 0, "text")?;
         let selection = this
             .selection()
@@ -828,9 +855,15 @@ pub fn replace_selected_text<'gc>(
         this.replace_text(
             selection.start(),
             selection.end(),
-            &value,
+            &lines(&value),
             activation.context,
         );
+        // SplashCraft: the cursor is after it, unless something else has the focus.
+        let focus = activation.context.focus_tracker.get_as_edit_text();
+        if focus.is_none_or(|focus| DisplayObject::ptr_eq(focus, this)) {
+            let end = selection.start() + value.len();
+            this.set_selection(Some(TextSelection::for_position(end)));
+        }
     }
 
     Ok(Value::Undefined)
@@ -847,6 +880,7 @@ pub fn replace_text<'gc>(
         .as_display_object()
         .and_then(|this| this.as_edit_text())
     {
+        check_unstyled(activation, this)?;
         // FIXME what is the behavior for negative beginIndex and endIndex?
         let begin_index = args.get_i32(0);
         let end_index = args.get_i32(1);
@@ -855,7 +889,7 @@ pub fn replace_text<'gc>(
         this.replace_text(
             begin_index as usize,
             end_index as usize,
-            &value,
+            &lines(&value),
             activation.context,
         );
     }
@@ -961,6 +995,7 @@ pub fn set_text_format<'gc>(
         .as_display_object()
         .and_then(|this| this.as_edit_text())
     {
+        check_unstyled(activation, this)?;
         let tf = args.get_object(activation, 0, "format")?;
         let tf = tf.as_text_format().unwrap();
 
@@ -1548,7 +1583,7 @@ pub fn get_selected_text<'gc>(
 pub fn get_text_runs<'gc>(
     activation: &mut Activation<'_, 'gc>,
     this: Value<'gc>,
-    _args: FunctionArgs<'_, 'gc>,
+    args: FunctionArgs<'_, 'gc>,
 ) -> Result<Value<'gc>, Error<'gc>> {
     let this = this.as_object().unwrap();
 
@@ -1559,15 +1594,18 @@ pub fn get_text_runs<'gc>(
         return Ok(Value::Undefined);
     };
 
+    let from = args.get_i32(0).max(0) as usize;
+    let to = args.get_i32(1).max(0) as usize;
     let textrun_class = activation.avm2().classes().textrun;
 
     let array = this
         .spans()
         .iter_spans()
+        .map(|(start, end, text, format)| (start.max(from), end.min(to), text, format))
         .filter(|(start, end, _, _)| {
             // Flash never returns empty spans here, but we currently require
             // that at least one span is present albeit an empty one.
-            start != end
+            start < end
         })
         .map(|(start, end, _, format)| {
             let tf = TextFormatObject::from_text_format(activation, format.get_text_format())?;

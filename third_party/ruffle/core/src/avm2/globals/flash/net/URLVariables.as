@@ -4,7 +4,7 @@ package flash.net {
 
     public dynamic class URLVariables {
         public function URLVariables(str:String = null) {
-            if (str) {
+            if (str != null) { // SplashCraft: an empty text is an error too
                 this.decode(str);
             }
         }
@@ -15,7 +15,7 @@ package flash.net {
                 if (splitIndex === -1) {
                     throw new Error("Error #2101: The String passed to URLVariables.decode() must be a URL-encoded query string containing name/value pairs.", 2101);
                 }
-                pair = pair.AS3::replace("+", " ");
+                pair = pair.AS3::split("+").AS3::join(" "); // SplashCraft: every one
                 var prop = unescapeMultiByte(pair.AS3::slice(0, splitIndex));
                 var val = unescapeMultiByte(pair.AS3::slice(splitIndex + 1));
                 if (this[prop] == null) {

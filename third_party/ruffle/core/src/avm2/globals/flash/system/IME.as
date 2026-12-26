@@ -5,10 +5,24 @@ package flash.system {
 
     import flash.events.EventDispatcher;
 
-    [Ruffle(Abstract)]
     public final class IME extends EventDispatcher {
         private static var _conversionMode:String = "ALPHANUMERIC_HALF";
         private static var _enabled:Boolean;
+        private static var making:Boolean = false;
+
+        // SplashCraft: the one object, which `System.ime` gives; it sends the events.
+        public function IME() {
+            if (!making) {
+                throw new ArgumentError("Error #2012: IME$ class cannot be instantiated.", 2012);
+            }
+        }
+
+        internal static function instance():IME {
+            making = true;
+            var ime:IME = new IME();
+            making = false;
+            return ime;
+        }
 
         public static function compositionAbandoned():void {
             stub_method("flash.system.IME", "compositionAbandoned");

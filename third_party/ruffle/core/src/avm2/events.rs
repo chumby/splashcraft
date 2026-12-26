@@ -1,12 +1,14 @@
 //! Core event structure
 
-use crate::avm2::Avm2;
 use crate::avm2::activation::Activation;
 use crate::avm2::function::FunctionArgs;
+use crate::avm2::globals::slots::flash_display_loader as loader_slots;
 use crate::avm2::globals::slots::flash_events_event_dispatcher as slots;
 use crate::avm2::object::{EventObject, FunctionObject, Object, TObject as _};
+use crate::avm2::{Avm2, Value};
 use crate::display_object::TDisplayObject;
 use crate::string::AvmString;
+use crate::tag_utils::SwfMovie;
 use fnv::FnvHashMap;
 use gc_arena::Collect;
 use std::collections::BTreeMap;
@@ -412,14 +414,78 @@ fn dispatch_event_to_target<'gc>(
         if let Err(err) = result {
             let event_name = event.event().event_type();
 
-            Avm2::uncaught_error(
+            // SplashCraft: an error thrown while one is handled is lost, as in the real player.
+            let uncaught = activation.avm2().classes().uncaughterrorevent;
+            if Value::from(event).is_of_type(uncaught.inner_class_definition()) {
+                continue;
+            }
+
+            Avm2::uncaught_error_in(
                 activation,
-                None, // TODO we need to set this, but how?
+                Some(handler.executable().as_method().owner_movie()),
                 err,
                 &format!("Error dispatching event \"{}\"", event_name),
             );
         }
     }
+}
+
+/// SplashCraft: dispatches an `UncaughtErrorEvent` for `movie`: to its LoaderInfo, to the Loader
+/// that loaded it, to the LoaderInfo of the movie that one is in, and so on. Gives whether its
+/// default was prevented.
+pub fn dispatch_uncaught_error<'gc>(
+    activation: &mut Activation<'_, 'gc>,
+    movie: SwfMovie<'gc>,
+    error: Value<'gc>,
+) -> bool {
+    // What the event goes to, each with its `uncaughtErrorEvents`.
+    let mut path: Vec<(Object<'gc>, Option<Object<'gc>>)> = Vec::new();
+    let mut movie = Some(movie);
+    while let Some(info) = movie.and_then(|movie| {
+        let library = activation.context.library.library_for_movie(movie)?;
+        library.loader_info(activation.gc())
+    }) {
+        if path.iter().any(|(object, _)| *object == info.into()) {
+            break;
+        }
+        path.push((info.into(), Some(info.uncaught_error_events())));
+        movie = info.loader().map(|loader| {
+            let events = Object::from(loader).get_slot(loader_slots::_UNCAUGHT_ERROR_EVENTS);
+            path.push((loader.into(), events.as_object()));
+            loader.display_object().movie()
+        });
+    }
+    let Some(&(target, _)) = path.first() else {
+        return false;
+    };
+
+    let class = activation.avm2().classes().uncaughterrorevent;
+    let name = AvmString::new_utf8(activation.gc(), "uncaughtError");
+    let args = [name.into(), true.into(), true.into(), error];
+    let Ok(event) = class.construct(activation, &args) else {
+        return false;
+    };
+    let Some(event) = event.as_object().and_then(|event| event.as_event_object()) else {
+        return false;
+    };
+
+    let on_the_way = path.iter().skip(1);
+    let order = (on_the_way
+        .clone()
+        .rev()
+        .map(|to| (EventPhase::Capturing, to)))
+    .chain(path.first().map(|to| (EventPhase::AtTarget, to)))
+    .chain(on_the_way.map(|to| (EventPhase::Bubbling, to)));
+    for (phase, (object, events)) in order {
+        event.event_mut(activation.gc()).set_phase(phase);
+        if let Some(events) = events {
+            dispatch_event_to_target(activation, *events, target, *object, event, false);
+        }
+        if event.event().is_propagation_stopped() {
+            break;
+        }
+    }
+    event.event().is_cancelled()
 }
 
 pub fn dispatch_event<'gc>(
@@ -470,11 +536,11 @@ pub fn dispatch_event<'gc>(
         dispatch_event_to_target(activation, this, target, target, event, simulate_dispatch);
     }
 
-    event
-        .event_mut(activation.context.gc_context)
-        .set_phase(EventPhase::Bubbling);
-
+    // SplashCraft: an event that doesn't bubble keeps the target's phase.
     if event.event().is_bubbling() {
+        event
+            .event_mut(activation.context.gc_context)
+            .set_phase(EventPhase::Bubbling);
         for ancestor in ancestor_list.iter() {
             if event.event().is_propagation_stopped() {
                 break;

@@ -350,6 +350,8 @@ impl<'gc> MovieClip<'gc> {
         let mc = MovieClip(Gc::new(activation.gc(), data));
         if let Some(loader_info) = loader_info {
             loader_info.set_loader_stream(LoaderStream::Swf(movie, mc.into()), activation.gc());
+            let library = activation.context.library.library_for_movie_mut(movie);
+            library.set_loader_info(loader_info);
         }
         mc
     }
@@ -394,6 +396,10 @@ impl<'gc> MovieClip<'gc> {
             context.gc(),
             MovieClipShared::for_full_movie(movie, loader_info, None),
         ));
+        if let Some(loader_info) = loader_info {
+            let library = context.library.library_for_movie_mut(movie);
+            library.set_loader_info(loader_info);
+        }
         write.tag_stream_pos.set(0);
         write.flags.set(MovieClipFlags::PLAYING);
         write.current_frame.set(0);
@@ -2767,7 +2773,7 @@ impl<'gc> TDisplayObject<'gc> for MovieClip<'gc> {
                 }
             }
 
-            let point = local_matrix * point;
+            let point = self.global_to_local(point).unwrap_or(point);
             if let Some(drawing) = self.drawing()
                 && drawing.hit_test(point, &local_matrix)
             {
@@ -3156,7 +3162,7 @@ impl<'gc> TInteractiveObject<'gc> for MovieClip<'gc> {
             if self.mouse_enabled()
                 && check_non_interactive
                 && let Some(drawing) = self.drawing()
-                && drawing.hit_test(local_matrix * point, &local_matrix)
+                && drawing.hit_test(self.global_to_local(point).unwrap_or(point), &local_matrix)
             {
                 return Some(this);
             }
@@ -3303,7 +3309,7 @@ impl<'gc> TInteractiveObject<'gc> for MovieClip<'gc> {
             // Check drawing, because this selects the current clip, it must have mouse enabled
             if self.world_bounds(BoundsMode::Engine).contains(point)
                 && let Some(drawing) = self.drawing()
-                && drawing.hit_test(local_matrix * point, &local_matrix)
+                && drawing.hit_test(self.global_to_local(point).unwrap_or(point), &local_matrix)
             {
                 return if self.mouse_enabled() {
                     Avm2MousePick::Hit(self.into())

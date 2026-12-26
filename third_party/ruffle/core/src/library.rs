@@ -1,4 +1,5 @@
 use crate::avm1::{PropertyMap as Avm1PropertyMap, PropertyMap};
+use crate::avm2::object::{LoaderInfoObject, LoaderInfoObjectWeak};
 use crate::avm2::{Class as Avm2Class, Domain as Avm2Domain};
 use crate::backend::audio::SoundHandle;
 use crate::character::Character;
@@ -8,7 +9,7 @@ use crate::font::{Font, FontDescriptor, FontLike, FontQuery, FontType};
 use crate::prelude::*;
 use crate::string::AvmString;
 use crate::tag_utils::SwfMovie;
-use gc_arena::{Collect, Mutation};
+use gc_arena::{Collect, Gc, Mutation};
 use ruffle_render::backend::RenderBackend;
 use ruffle_render::bitmap::BitmapHandle;
 use ruffle_render::utils::remove_invalid_jpeg_data;
@@ -100,6 +101,8 @@ pub struct MovieLibrary<'gc> {
     jpeg_tables: Option<Vec<u8>>,
     fonts: FontMap<'gc>,
     avm2_domain: Option<Avm2Domain<'gc>>,
+    /// SplashCraft: for its uncaught errors.
+    loader_info: Option<LoaderInfoObjectWeak<'gc>>,
 }
 
 impl<'gc> MovieLibrary<'gc> {
@@ -112,6 +115,7 @@ impl<'gc> MovieLibrary<'gc> {
             jpeg_tables: None,
             fonts: Default::default(),
             avm2_domain: None,
+            loader_info: None,
         }
     }
 
@@ -338,6 +342,14 @@ impl<'gc> MovieLibrary<'gc> {
     /// an AVM1 movie, and thus this domain is unused.
     pub fn avm2_domain(&self) -> Avm2Domain<'gc> {
         self.avm2_domain.unwrap()
+    }
+
+    pub fn set_loader_info(&mut self, loader_info: LoaderInfoObject<'gc>) {
+        self.loader_info = Some(LoaderInfoObjectWeak(Gc::downgrade(loader_info.0)));
+    }
+
+    pub fn loader_info(&self, mc: &Mutation<'gc>) -> Option<LoaderInfoObject<'gc>> {
+        self.loader_info?.0.upgrade(mc).map(LoaderInfoObject)
     }
 
     pub fn try_avm2_domain(&self) -> Option<Avm2Domain<'gc>> {
