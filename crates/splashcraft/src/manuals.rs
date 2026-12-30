@@ -88,6 +88,35 @@ fn page_title(p: Page) -> &'static str {
     }
 }
 
+/// How far chapters are indented under their manual's name.
+const CHAPTER: f32 = 14.0;
+
+/// Contents moved to the right, long names wrapped.
+fn indented(ui: &mut egui::Ui, by: f32, body: impl FnOnce(&mut egui::Ui)) {
+    let margin = egui::Margin {
+        left: by as i8,
+        ..Default::default()
+    };
+    egui::Frame::new().inner_margin(margin).show(ui, body);
+}
+
+/// A manual's name in the contents, in bold. The interface font has no bold face (egui's
+/// "strong" is only brighter), so the letters are drawn twice, a little apart.
+fn bold_label(ui: &mut egui::Ui, text: &str) -> egui::Response {
+    let r = ui.selectable_label(false, egui::RichText::new(text).strong());
+    let pad = ui.spacing().button_padding;
+    let font = egui::TextStyle::Button.resolve(ui.style());
+    let color = ui.visuals().strong_text_color();
+    let wrap = r.rect.width() - pad.x * 2.0 + 0.5;
+    let letters = ui.painter().layout(text.to_owned(), font, color, wrap);
+    let at = egui::pos2(
+        r.rect.left() + pad.x + 0.6,
+        r.rect.center().y - letters.size().y / 2.0,
+    );
+    ui.painter().galley(at, letters, color);
+    r
+}
+
 /// Where link `to` of page `from` leads: a page and an anchor in it. `None` for others' pages.
 fn follow(from: Page, to: &str) -> Option<(Page, Option<String>)> {
     let (file, id) = to.split_once('#').map_or((to, None), |(f, i)| (f, Some(i)));
@@ -263,8 +292,10 @@ impl Manuals {
         for (m, manual) in MANUALS.iter().enumerate() {
             if MANUALS.len() > 1 {
                 let name = title(text_of((m, 0)));
-                let r = ui.selectable_label(false, egui::RichText::new(name).strong());
-                if r.clicked() {
+                if m > 0 {
+                    ui.add_space(4.0);
+                }
+                if bold_label(ui, name).clicked() {
                     to = Some(((m, 0), None));
                 }
                 // The other manuals' chapters are behind their names.
@@ -274,9 +305,11 @@ impl Manuals {
             }
             for p in 0..manual.1.len() {
                 let here = self.page == (m, p);
-                if ui.selectable_label(here, page_title((m, p))).clicked() {
-                    to = Some(((m, p), None));
-                }
+                indented(ui, CHAPTER, |ui| {
+                    if ui.selectable_label(here, page_title((m, p))).clicked() {
+                        to = Some(((m, p), None));
+                    }
+                });
                 if !here || p == 0 {
                     continue;
                 }
@@ -284,8 +317,8 @@ impl Manuals {
                     if let Block::Heading { level, id, spans } = b
                         && (2..=3).contains(level)
                     {
-                        ui.horizontal(|ui| {
-                            ui.add_space(f32::from(level - 1) * 12.0);
+                        let by = CHAPTER + f32::from(level - 1) * 12.0;
+                        indented(ui, by, |ui| {
                             let text = egui::RichText::new(plain(spans)).weak();
                             if ui.selectable_label(false, text).clicked() {
                                 to = Some(((m, p), Some(id.clone())));

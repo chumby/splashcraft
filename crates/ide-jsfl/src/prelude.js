@@ -2030,6 +2030,16 @@ var fl = (function () {
       return doc.library.addItemToDocument({ x: Number(pt.x), y: Number(pt.y) }, item.name) !== false;
     };
     doc.importSWF = function (uri) { doc.importFile(uri, false); };
+    // SplashCraft's File > Import > Import WebAssembly: the module's class in a SWC beside the
+    // document (beside the module when it isn't saved), added to the library path.
+    doc.importWASM = function (uri, className, swcURI) {
+      if (doc.asVersion < 3) throw new Error("importWASM: the document needs ActionScript 3.0");
+      var folder = doc.pathURI ? String(doc.pathURI).replace(/\/[^\/]*$/, "") : "";
+      var made = JSON.parse(__convertWASM(String(uri), swcURI ? String(swcURI) : "",
+        className ? String(className) : "", folder));
+      edit(doc, "setPublishProp", ["addLibraryPath", made.libraryPath]);
+      return made;
+    };
     // Cue points from a cue point XML file (the Cue Points section's Import format,
     // <FLVCoreCuePoints><CuePoint><Time> ms, <Type>, <Name>, <Parameters>):
     // [{name, time (seconds), type, parameters: {name: value}}]. Legacy 5.5 lacks it.
@@ -2876,6 +2886,12 @@ var fl = (function () {
     exportSWFContents: function (uri, folderURI, options) {
       return JSON.parse(__exportSWFContents(String(uri), String(folderURI),
         JSON.stringify(options || {})));
+    },
+    // A WebAssembly module as an ActionScript 3.0 class in a SWC (File > Import > Import
+    // WebAssembly's work without a document).
+    convertWASM: function (uri, className, swcURI) {
+      return JSON.parse(__convertWASM(String(uri), swcURI ? String(swcURI) : "",
+        className ? String(className) : "", ""));
     },
     mapPlayerURL: function (uri) {
       return String(uri).replace(/%([0-9a-fA-F]{2})/g, function (m, h) {

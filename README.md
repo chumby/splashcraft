@@ -17,6 +17,9 @@ with a built-in player. It runs on Linux, Windows and macOS.
   `splashcraft-cli asm`).
 - **Script decompilation:** AVM1 bytecode back into ActionScript 1.0 source, and AVM2 bytecode
   into ActionScript 3.0, including code other compilers wrote.
+- **C, C++ and Rust code in movies:** a WebAssembly module becomes an ActionScript 3.0 class
+  (File > Import > Import WebAssembly, or `splashcraft-cli wasm`) that runs in any ActionScript
+  3.0 player from version 10.2, with a basic system interface (WASI) for C programs.
 - **Reference manuals** for ActionScript 1.0, 2.0 and 3.0, their classes, JSFL, and AVM1 and AVM2
   bytecode, written from scratch with tested examples ([`manuals/`](manuals)): in the app (Help >
   Manuals) and [on the web](https://chumby.github.io/splashcraft/manuals/).
@@ -50,7 +53,7 @@ tools/ci.sh        # formatting, clippy, the tests, the WebAssembly build
 | Folder | |
 |---|---|
 | `crates/splashcraft` | The application |
-| `crates/ide-*` | Its parts: documents (`ide-model`, `ide-xfl`, `ide-flabin`), editing (`ide-command`), drawing (`ide-render`, `ide-geom`), publishing (`ide-publish`), the player (`ide-player`), JSFL scripting (`ide-jsfl`), the bytecode disassemblers and assemblers (`ide-asm`), the MCP server (`ide-mcp`), the `splashcraft-cli` command-line tool (`ide-cli`) and more |
+| `crates/ide-*` | Its parts: documents (`ide-model`, `ide-xfl`, `ide-flabin`), editing (`ide-command`), drawing (`ide-render`, `ide-geom`), publishing (`ide-publish`), the player (`ide-player`), JSFL scripting (`ide-jsfl`), the bytecode disassemblers and assemblers (`ide-asm`), WebAssembly to ActionScript 3.0 classes (`ide-wasm`), the MCP server (`ide-mcp`), the `splashcraft-cli` command-line tool (`ide-cli`) and more |
 | `compilers/as2c` | The ActionScript 1.0 and 2.0 compiler, and the AVM1 decompiler |
 | `compilers/as3c` | The ActionScript 3.0 compiler, a port of the Apache Flex SDK's, and the AVM2 decompiler |
 | `crates/playerglobal`, `crates/aslibs` | Generators of the player and library declarations ActionScript 3.0 compiles against |

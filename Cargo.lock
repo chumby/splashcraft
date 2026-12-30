@@ -379,7 +379,7 @@ version = "0.1.0"
 
 [[package]]
 name = "as3c"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as3c-abc",
  "as3c-syntax",
@@ -388,11 +388,11 @@ dependencies = [
 
 [[package]]
 name = "as3c-abc"
-version = "0.2.1"
+version = "0.3.0"
 
 [[package]]
 name = "as3c-cli"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as3c",
  "as3c-abc",
@@ -401,7 +401,7 @@ dependencies = [
 
 [[package]]
 name = "as3c-syntax"
-version = "0.2.1"
+version = "0.3.0"
 
 [[package]]
 name = "asc"
@@ -421,7 +421,7 @@ dependencies = [
 
 [[package]]
 name = "aslibs"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as3c",
  "as3c-abc",
@@ -3000,7 +3000,7 @@ dependencies = [
 
 [[package]]
 name = "ide-asm"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as2c",
  "as3c",
@@ -3011,14 +3011,14 @@ dependencies = [
 
 [[package]]
 name = "ide-cff"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ttf-parser",
 ]
 
 [[package]]
 name = "ide-cli"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as3c-abc",
  "clap",
@@ -3032,6 +3032,7 @@ dependencies = [
  "ide-publish",
  "ide-render",
  "ide-tween",
+ "ide-wasm",
  "ide-xfl",
  "png 0.17.16",
  "serde",
@@ -3041,7 +3042,7 @@ dependencies = [
 
 [[package]]
 name = "ide-command"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as3c-abc",
  "encoding_rs",
@@ -3071,11 +3072,11 @@ dependencies = [
 
 [[package]]
 name = "ide-deflate"
-version = "0.2.1"
+version = "0.3.0"
 
 [[package]]
 name = "ide-flabin"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ide-model",
  "ide-publish",
@@ -3085,7 +3086,7 @@ dependencies = [
 
 [[package]]
 name = "ide-geom"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ide-model",
  "ide-xfl",
@@ -3093,11 +3094,11 @@ dependencies = [
 
 [[package]]
 name = "ide-jpeg"
-version = "0.2.1"
+version = "0.3.0"
 
 [[package]]
 name = "ide-jsfl"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "boa_engine",
  "getrandom 0.3.4",
@@ -3110,6 +3111,7 @@ dependencies = [
  "ide-render",
  "ide-svg",
  "ide-tween",
+ "ide-wasm",
  "ide-xfl",
  "miniz_oxide 0.8.9",
  "serde",
@@ -3120,7 +3122,7 @@ dependencies = [
 
 [[package]]
 name = "ide-lsp"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as2c",
  "as3c",
@@ -3130,7 +3132,7 @@ dependencies = [
 
 [[package]]
 name = "ide-mcp"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ide-command",
  "ide-geom",
@@ -3144,7 +3146,7 @@ dependencies = [
 
 [[package]]
 name = "ide-model"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ide-xfl",
  "thiserror 2.0.18",
@@ -3152,7 +3154,7 @@ dependencies = [
 
 [[package]]
 name = "ide-player"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as2c",
  "as3c",
@@ -3185,7 +3187,7 @@ dependencies = [
 
 [[package]]
 name = "ide-publish"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as2c",
  "as3c",
@@ -3200,6 +3202,7 @@ dependencies = [
  "ide-model",
  "ide-render",
  "ide-tween",
+ "ide-wasm",
  "ide-xfl",
  "miniz_oxide 0.8.9",
  "playerglobal",
@@ -3214,7 +3217,7 @@ dependencies = [
 
 [[package]]
 name = "ide-render"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "h263-rs",
  "h263-rs-deblock",
@@ -3235,7 +3238,7 @@ dependencies = [
 
 [[package]]
 name = "ide-svg"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ide-command",
  "ide-geom",
@@ -3248,15 +3251,29 @@ dependencies = [
 
 [[package]]
 name = "ide-tween"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ide-model",
  "ide-xfl",
 ]
 
 [[package]]
+name = "ide-wasm"
+version = "0.3.0"
+dependencies = [
+ "as3c",
+ "as3c-abc",
+ "ide-xfl",
+ "playerglobal",
+ "ruffle_core",
+ "swf 0.4.0",
+ "wasmparser",
+ "wat",
+]
+
+[[package]]
 name = "ide-xfl"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ide-deflate",
  "miniz_oxide 0.8.9",
@@ -3589,6 +3606,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
 
 [[package]]
+name = "leb128fmt"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "09edd9e8b54e49e587e4f6295a7d29c3ea94d469cb40ab8ca70b288248a81db2"
+
+[[package]]
 name = "libc"
 version = "0.2.191"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3749,7 +3772,7 @@ dependencies = [
 
 [[package]]
 name = "manuals"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "pulldown-cmark",
 ]
@@ -4660,7 +4683,7 @@ checksum = "b4596b6d070b27117e987119b4dac604f3c58cfb0b191112e24771b2faeac1a6"
 
 [[package]]
 name = "playerglobal"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "as3c",
  "as3c-abc",
@@ -5874,7 +5897,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0d204abcbdf8e88729306a8d0ca01a79d8a49969fe1f84696909d6dbc4321c1a"
 dependencies = [
  "foldhash",
- "hashbrown 0.16.1",
+ "hashbrown 0.17.1",
 ]
 
 [[package]]
@@ -5907,7 +5930,7 @@ dependencies = [
 
 [[package]]
 name = "splashcraft"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "arboard",
  "as2c",
@@ -5930,6 +5953,7 @@ dependencies = [
  "ide-render",
  "ide-svg",
  "ide-tween",
+ "ide-wasm",
  "ide-xfl",
  "js-sys",
  "log",
@@ -6782,6 +6806,49 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e"
 dependencies = [
  "unicode-ident",
+]
+
+[[package]]
+name = "wasm-encoder"
+version = "0.264.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "574848c680febb315739f766586b322da8ef271572c495ff5504c780d5de40ad"
+dependencies = [
+ "leb128fmt",
+ "wasmparser",
+]
+
+[[package]]
+name = "wasmparser"
+version = "0.264.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fef67d509e777f18cd3854c71b8ed194dec928860e306f620077d9b7c9b32224"
+dependencies = [
+ "bitflags 2.13.2",
+ "indexmap",
+ "semver",
+]
+
+[[package]]
+name = "wast"
+version = "264.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "398d8ec24feb170a7225c6111ed41b3a25ed592c1fdd12671669036570352ef5"
+dependencies = [
+ "bumpalo",
+ "leb128fmt",
+ "memchr",
+ "unicode-width",
+ "wasm-encoder",
+]
+
+[[package]]
+name = "wat"
+version = "1.264.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "503b6b35edf5f4dd672a2a3104a377744f340d65d10d4214546fe6892f956f93"
+dependencies = [
+ "wast",
 ]
 
 [[package]]

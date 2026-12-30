@@ -39,21 +39,28 @@ pub fn show(ui: &mut egui::Ui, recent: &[PathBuf], categories: &[Category]) -> O
     let mut out = None;
     let width = 220.0;
     let margin = 20.0;
-    let total = width * 3.0 + 40.0 + margin * 2.0;
+    // The columns, with the gaps between them, and the margins.
+    let gap = 20.0 + ui.spacing().item_spacing.x;
+    let total = width * 3.0 + gap * 2.0 + margin * 2.0;
     let left = ((ui.available_width() - total) / 2.0).max(8.0);
     ui.add_space(((ui.available_height() - 420.0) / 2.0).max(8.0));
     ui.horizontal_top(|ui| {
         ui.add_space(left);
         // A panel of its own, readable whatever the document area's colour.
-        egui::Frame::new()
+        let mut ground = None;
+        let card = egui::Frame::new()
             .fill(ui.visuals().window_fill)
             .stroke(ui.visuals().window_stroke)
             .corner_radius(4)
-            .inner_margin(margin)
+            .inner_margin(egui::Margin {
+                top: 0,
+                ..egui::Margin::same(margin as i8)
+            })
             .show(ui, |ui| {
                 ui.vertical(|ui| {
-                    ui.heading("SplashCraft");
-                    ui.add_space(12.0);
+                    ground = Some(ui.painter().add(egui::Shape::Noop));
+                    name(ui, ui.max_rect().min);
+                    ui.add_space(BAR + 16.0);
                     ui.horizontal_top(|ui| {
                         column(ui, width, "Create from Template", |ui| {
                             for (i, c) in categories.iter().enumerate() {
@@ -90,8 +97,96 @@ pub fn show(ui: &mut egui::Ui, recent: &[PathBuf], categories: &[Category]) -> O
                     });
                 });
             });
+        // The bar behind the name, now that the panel's width is known.
+        if let Some(i) = ground {
+            let mut bar = card.response.rect;
+            bar.set_height(BAR);
+            let radius = egui::CornerRadius {
+                sw: 0,
+                se: 0,
+                ..egui::CornerRadius::same(4)
+            };
+            let bar = egui::Shape::rect_filled(bar, radius, BLUE);
+            ui.painter().set(i, bar);
+        }
     });
     out
+}
+
+/// The height of the bar the program's name is on.
+const BAR: f32 = 48.0;
+/// The app icon's blue.
+const BLUE: egui::Color32 = egui::Color32::from_rgb(3, 81, 199);
+/// The height the name's letters are drawn in, from the top of the "h" to the foot of the "p".
+const NAME: f32 = 28.0;
+/// Where the middle of the capitals is in that height (`tools/make_wordmark.py` prints it).
+const NAME_MIDDLE: f32 = 94.0 / 227.0;
+
+/// The program's name in white, on the bar whose top is `at`'s.
+fn name(ui: &egui::Ui, at: egui::Pos2) {
+    // An image pixel for each of the display's, on them exactly.
+    let ppp = ui.ctx().pixels_per_point();
+    let id = egui::Id::new("welcome wordmark");
+    let kept = ui.data(|d| d.get_temp::<(u32, egui::TextureHandle)>(id));
+    let texture = match kept {
+        Some((p, t)) if p == ppp.to_bits() => t,
+        _ => {
+            let Some(image) = wordmark((NAME * ppp).round() as usize) else {
+                return;
+            };
+            let t = ui
+                .ctx()
+                .load_texture("wordmark", image, egui::TextureOptions::NEAREST);
+            ui.data_mut(|d| d.insert_temp(id, (ppp.to_bits(), t.clone())));
+            t
+        }
+    };
+    let at = at + egui::vec2(0.0, BAR / 2.0 - NAME * NAME_MIDDLE);
+    let at = egui::pos2((at.x * ppp).round() / ppp, (at.y * ppp).round() / ppp);
+    ui.painter().image(
+        texture.id(),
+        egui::Rect::from_min_size(at, texture.size_vec2() / ppp),
+        egui::Rect::from_min_max(egui::Pos2::ZERO, egui::pos2(1.0, 1.0)),
+        egui::Color32::WHITE,
+    );
+}
+
+/// The name in white (`assets/wordmark.png`), `height` pixels high: each pixel the mean of the
+/// ones of the large image it covers.
+fn wordmark(height: usize) -> Option<egui::ColorImage> {
+    let bytes = &include_bytes!("../assets/wordmark.png")[..];
+    let mut r = png::Decoder::new(std::io::Cursor::new(bytes))
+        .read_info()
+        .ok()?;
+    let mut from = vec![0; r.output_buffer_size()];
+    let info = r.next_frame(&mut from).ok()?;
+    if info.color_type != png::ColorType::Grayscale || info.bit_depth != png::BitDepth::Eight {
+        return None;
+    }
+    let (w, h) = (info.width as usize, info.height as usize);
+    let height = height.max(1);
+    let step = h as f32 / height as f32;
+    let width = (w as f32 / step).ceil() as usize;
+    // The pixels a new one covers in a direction, and how much of each.
+    let covered = |i: usize, n: usize| {
+        let (a, b) = (i as f32 * step, (i + 1) as f32 * step);
+        (a as usize..(b.ceil() as usize).min(n))
+            .map(move |j| (j, b.min((j + 1) as f32) - a.max(j as f32)))
+    };
+    let mut pixels = Vec::with_capacity(width * height);
+    for y in 0..height {
+        for x in 0..width {
+            let mut sum = 0.0;
+            for (j, v) in covered(y, h) {
+                for (i, u) in covered(x, w) {
+                    sum += u * v * f32::from(from[j * info.line_size + i]);
+                }
+            }
+            let a = (sum / (step * step)).round() as u8;
+            pixels.push(egui::Color32::from_white_alpha(a));
+        }
+    }
+    Some(egui::ColorImage::new([width, height], pixels))
 }
 
 fn column(ui: &mut egui::Ui, width: f32, title: &str, body: impl FnOnce(&mut egui::Ui)) {
@@ -113,4 +208,24 @@ fn file_name(p: &Path) -> String {
         || p.display().to_string(),
         |n| n.to_string_lossy().into_owned(),
     )
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// At any scale the name keeps its shape, its letters solid and its ground clear.
+    #[test]
+    fn wordmark_scales() {
+        for height in [28, 35, 42, 56, 84, 227, 400] {
+            let i = wordmark(height).unwrap();
+            assert_eq!(i.size[1], height);
+            let ratio = i.size[0] as f32 / height as f32;
+            assert!((ratio - 1161.0 / 227.0).abs() < 0.05, "{height}: {ratio}");
+            let ink: f32 = i.pixels.iter().map(|p| f32::from(p.a()) / 255.0).sum();
+            let ink = ink / i.pixels.len() as f32;
+            assert!((0.3..0.5).contains(&ink), "{height}: {ink}");
+            assert!(i.pixels.iter().any(|p| p.a() == 255) && i.pixels.iter().any(|p| p.a() == 0));
+        }
+    }
 }

@@ -129,8 +129,10 @@ pub(crate) const IMPORT_VIDEO: &[&str] = &[
 pub(crate) const IMPORT_SWF: &[&str] = &["swf"];
 const IMPORTABLE: &[&str] = &[
     "png", "jpg", "jpeg", "gif", "bmp", "tif", "tiff", "svg", "svgz", "wav", "aif", "aiff", "mp3",
-    "au", "snd", "flv", "f4v", "mp4", "m4v", "mov", "3gp", "3g2", "swf",
+    "au", "snd", "flv", "f4v", "mp4", "m4v", "mov", "3gp", "3g2", "swf", "wasm",
 ];
+/// The file-type menu's name for WebAssembly modules.
+const WASM: &str = "WebAssembly Module (*.wasm)";
 
 const fn f(label: &'static str, exts: &'static [&'static str]) -> Filter {
     Filter {
@@ -272,6 +274,8 @@ pub struct OpenDialog {
     pub snippets_xml: Option<bool>,
     /// With `import`: the Color panel's Bitmap fill, a bitmap only ("All Image Formats").
     pub bitmap: bool,
+    /// With `import`: File ▸ Import ▸ Import WebAssembly…'s module.
+    pub wasm: bool,
     /// Publish Settings ▸ Import profile… (`false`) or Export profile… (`true`, the file in the
     /// app's `save_text`): a profile file, "Profile (*.xml)".
     pub profile: Option<bool>,
@@ -370,6 +374,7 @@ impl OpenDialog {
             strings_xml: false,
             snippets_xml: None,
             bitmap: false,
+            wasm: false,
             profile: None,
             cue_points: None,
             motion_xml: None,
@@ -452,6 +457,7 @@ impl OpenDialog {
                 _ => "Save Colors",
             },
             (true, _) => "Save As",
+            _ if self.import.is_some() && self.wasm => "Import WebAssembly",
             (_, Some(true)) => "Import to Stage",
             (_, Some(false)) => "Import to Library",
             _ => "Open",
@@ -604,6 +610,9 @@ impl OpenDialog {
                 ALL,
             ];
         }
+        if self.import.is_some() && self.wasm {
+            return vec![f(WASM, &["wasm"]), ALL];
+        }
         if self.import.is_some() && self.bitmap {
             return vec![
                 f("All Image Formats", BITMAPS),
@@ -633,6 +642,7 @@ impl OpenDialog {
                     IMPORT_VIDEO,
                 ),
                 f("SWF Movie (*.swf)", IMPORT_SWF),
+                f(WASM, &["wasm"]),
                 ALL,
             ];
         }

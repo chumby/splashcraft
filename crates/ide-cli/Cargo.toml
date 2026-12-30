@@ -22,6 +22,7 @@ ide-tween.workspace = true
 ide-geom.workspace = true
 ide-publish.workspace = true
 ide-asm.workspace = true
+ide-wasm.workspace = true
 # Frames of a SWF drawn offscreen (`splashcraft-cli extract --frames`).
 ide-player.workspace = true
 as3c-abc.workspace = true

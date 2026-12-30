@@ -222,3 +222,45 @@ pub fn asm_raw(input: &Path, out: Option<&Path>) -> Result<(), String> {
     }
     Ok(())
 }
+
+/// `splashcraft-cli wasm`: a WebAssembly module as a class in a SWC.
+pub fn wasm(
+    input: &Path,
+    class: Option<String>,
+    out: Option<PathBuf>,
+    abc: Option<&Path>,
+) -> Result<(), String> {
+    let bytes = std::fs::read(input).map_err(|e| format!("{}: {e}", input.display()))?;
+    let class = class.unwrap_or_else(|| {
+        ide_wasm::class_name(&input.file_stem().unwrap_or_default().to_string_lossy())
+    });
+    let c = ide_wasm::convert(&bytes, &class).map_err(|e| format!("{}: {e}", input.display()))?;
+    let write = |p: &Path, b: &[u8]| -> Result<(), String> {
+        std::fs::write(p, b).map_err(|e| format!("{}: {e}", p.display()))?;
+        eprintln!("wrote {} ({} bytes)", p.display(), b.len());
+        Ok(())
+    };
+    println!("class {class}");
+    for m in &c.api {
+        println!("  {m}");
+    }
+    for i in &c.imports {
+        println!("  needs {i}");
+    }
+    if c.wasi {
+        println!("  uses the system interface (WASI): see its property wasi");
+    }
+    if let Some(p) = abc {
+        write(p, &c.abc)?;
+    }
+    let out = out.unwrap_or_else(|| input.with_extension("swc"));
+    // Publishing finds the module by its path from the SWC.
+    let full = |p: &Path| std::path::absolute(p).unwrap_or_else(|_| p.to_path_buf());
+    let dir = full(&out)
+        .parent()
+        .map(Path::to_path_buf)
+        .unwrap_or_default();
+    let path =
+        ide_command::source_path::relative(&full(input).to_string_lossy(), &dir.to_string_lossy());
+    write(&out, &c.swc_from(&bytes, &class, &path))
+}

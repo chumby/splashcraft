@@ -265,6 +265,10 @@ impl App {
         };
         let now = crate::session::now();
         let lower = source.to_ascii_lowercase();
+        if lower.ends_with(".wasm") {
+            self.open_wasm_import(source, bytes);
+            return;
+        }
         if lower.ends_with(".svg") || lower.ends_with(".svgz") {
             match s.import_svg(source, bytes, now, to_stage) {
                 Ok((name, notes)) => {

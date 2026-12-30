@@ -128,6 +128,8 @@ pub enum Importable {
     Video,
     /// An FLA: its library opened as an external library.
     Library,
+    /// A WebAssembly module: a class in a SWC.
+    Module,
 }
 
 impl Importable {
@@ -143,6 +145,8 @@ impl Importable {
             Some(Importable::Video)
         } else if e == "fla" {
             Some(Importable::Library)
+        } else if e == "wasm" {
+            Some(Importable::Module)
         } else {
             None
         }
@@ -905,6 +909,7 @@ fn import_items(
         }
         Importable::Sound => item(ui, "Import to Library", has_doc, Act::Import(p, false)),
         Importable::Video => item(ui, "Import Video…", has_doc, Act::Import(p, true)),
+        Importable::Module => item(ui, "Import WebAssembly…", has_doc, Act::Import(p, false)),
         Importable::Library => item(
             ui,
             "Open as External Library",
@@ -961,6 +966,10 @@ mod tests {
         );
         assert_eq!(Importable::of(Path::new("a.gif")), Some(Importable::Image));
         assert_eq!(Importable::of(Path::new("a.tif")), Some(Importable::Image));
+        assert_eq!(
+            Importable::of(Path::new("a.wasm")),
+            Some(Importable::Module)
+        );
         assert_eq!(Importable::of(Path::new("a.psd")), None);
         assert_eq!(Importable::of(Path::new("a.as")), None);
     }

@@ -19,6 +19,7 @@ ide-geom.workspace = true
 ide-publish.workspace = true
 # fl.disassembleSWF, fl.assemble, fl.decompileSWF.
 ide-asm.workspace = true
+ide-wasm.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 # annex-b: substr, escape and the like, which scripts for legacy 5.5 use.

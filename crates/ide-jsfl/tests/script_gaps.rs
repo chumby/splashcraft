@@ -109,10 +109,11 @@ fn publishing_finds_the_hosts_classes() {
         uri(&dir)
     );
     let with = classes.clone();
-    let host = ide_jsfl::LocalFilesWith(Arc::new(move || ide_publish::Options {
+    let options = Arc::new(move || ide_publish::Options {
         class_paths: vec![with.clone()],
         ..Default::default()
-    }));
+    });
+    let host = ide_jsfl::LocalFilesWith(options, None);
     let found = ide_jsfl::run(&script, Box::new(host));
     let without = ide_jsfl::run(&script, Box::new(ide_jsfl::LocalFiles));
     std::fs::remove_dir_all(&dir).unwrap();

@@ -2051,6 +2051,11 @@ fn files_dropped_from_the_desktop() {
         app.class_alert.take().unwrap().0,
         "One or more files were not imported because there were problems reading them."
     );
+    // A WebAssembly module: its dialog.
+    let module = include_bytes!("../../ide-wasm/tests/data/clib.wasm");
+    std::fs::write(tmp.join("clib.wasm"), module).unwrap();
+    app.drop_file(&ctx, &tmp.join("clib.wasm"), (0.0, 0.0));
+    assert!(app.wasm_import.is_some());
     let _ = std::fs::remove_dir_all(&tmp);
 }
 

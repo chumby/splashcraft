@@ -264,7 +264,7 @@ impl Server {
             .into_iter()
             .collect();
         let host: Box<dyn ide_jsfl::Host> = match &self.publish_options {
-            Some(o) => Box::new(ide_jsfl::LocalFilesWith(o.clone())),
+            Some(o) => Box::new(ide_jsfl::LocalFilesWith(o.clone(), None)),
             None => Box::new(ide_jsfl::LocalFiles),
         };
         let mut r = ide_jsfl::run_with_files(script, host, self.fonts.clone(), open);

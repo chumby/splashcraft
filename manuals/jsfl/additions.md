@@ -25,6 +25,8 @@ Files are given by URI.
 | `fl.exportSWFContents(uri, folder [, options])` | Writes its pictures, sounds, shapes and scripts into a folder. `options` can have `only`, `frames`, `scale`, `transparent` and `scripts` |
 | `fl.decompileSWF(uri)` | ActionScript from its bytecode |
 | `fl.disassembleSWF(uri [, {pool, stripDebug}])` | Its bytecode as assembly |
+| `fl.convertWASM(uri [, className, swcURI])` | A WebAssembly module (C, C++, Rust…) as an ActionScript 3.0 class in a SWC, beside the module by default. Gives an object with `className`, `swcURI`, `functions`, `imports` (functions the module has to be given), `wasi` (whether it uses the system interface) and `example`, code to start from |
+| `doc.importWASM(uri [, className, swcURI])` | The same, the SWC beside the document and added to its library path (`libraryPath` in the object) |
 | `fl.assemble(text [, {kind, baseURI, saveURI, includeURI}])` | A movie from assembly, written to `saveURI` or given as bytes |
 
 ```jsfl

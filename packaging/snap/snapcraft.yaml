@@ -63,6 +63,12 @@ parts:
     override-build: |
       craftctl default
       craftctl set version="$(cat "$CRAFT_PART_SRC/VERSION")"
+      # Not the host's /etc/alsa/conf.d: its files (pipewire-alsa's) are links into the
+      # host's /usr/share/alsa, dead in the snap, and ALSA then drops its whole
+      # configuration: no sound. bin/launcher sets the default device.
+      conf="$CRAFT_PART_INSTALL/usr/share/alsa/alsa.conf"
+      grep -q '^[[:space:]]*"/etc/alsa/conf\.d"$' "$conf"
+      sed -i '\#^[[:space:]]*"/etc/alsa/conf\.d"$#d' "$conf"
     # Only the ALSA -> PulseAudio bridge from libasound2-plugins (its other plugins pull in
     # FFmpeg, JACK and video codecs, 140 MB); libasound and libpulse come from the GNOME
     # runtime too. Fonts are the host's (/usr/share/fonts, through the desktop interface).

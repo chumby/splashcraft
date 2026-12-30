@@ -1,5 +1,6 @@
 //! SplashCraft's JSFL for SWF code and parts (no legacy counterpart): `fl.disassembleSWF`,
-//! `fl.assemble`, `fl.decompileSWF`, `fl.getSWFContents` and `fl.exportSWFContents`, the
+//! `fl.assemble`, `fl.decompileSWF`, `fl.getSWFContents`, `fl.exportSWFContents` and
+//! `fl.convertWASM` (File ▸ Import ▸ Import WebAssembly), the
 //! Scripts panel's Compile to Assembly, Test Assembly / Save SWF and Decompile, and the SWF
 //! Contents panel's list and Export, for scripts. Files go through the host (`file:///` URIs).
 //! The work runs outside the script's state, since `.include` and debug sources read through it.
@@ -215,6 +216,53 @@ pub fn host_decompile(_: &JsValue, args: &[JsValue], ctx: &mut Context) -> JsRes
     )
     .map_err(|e| js_error(format!("{uri}: {e}")))?;
     Ok(JsValue::from(JsString::from(text.as_str())))
+}
+
+/// `__convertWASM(uri, swcURI, class, folder)`: a WebAssembly module as an ActionScript 3.0 class
+/// in a SWC; empty texts for the SWC beside it and a class named for it. With a document's
+/// `folder`, the SWC goes there by default, named for the class. What was made, as JSON.
+pub fn host_convert_wasm(_: &JsValue, args: &[JsValue], ctx: &mut Context) -> JsResult<JsValue> {
+    let uri = arg_string(args, 0, ctx)?;
+    let mut to = arg_string(args, 1, ctx)?;
+    let mut class = arg_string(args, 2, ctx)?;
+    let folder = arg_string(args, 3, ctx)?;
+    let bytes = read_or_throw(&uri)?;
+    let path = uri_to_path(&uri);
+    if class.is_empty() {
+        let stem = std::path::Path::new(&path).file_stem();
+        class = ide_wasm::class_name(&stem.unwrap_or_default().to_string_lossy());
+    }
+    if to.is_empty() && !folder.is_empty() {
+        to = format!(
+            "{folder}/{}.swc",
+            class.rsplit('.').next().unwrap_or(&class)
+        );
+    } else if to.is_empty() {
+        let stem = uri.rsplit_once('.').map_or(uri.as_str(), |(s, _)| s);
+        to = format!("{stem}.swc");
+    }
+    let c = ide_wasm::convert(&bytes, &class).map_err(|e| js_error(format!("{uri}: {e}")))?;
+    let from = ide_command::source_path::relative(&path, &uri_to_path(&folder_of(&to)));
+    let swc = c.swc_from(&bytes, &class, &from);
+    if !with_state(|s| s.host.write(&to, &swc, false)).unwrap_or(false) {
+        return Err(js_error(format!("{to}: can't write it")));
+    }
+    let file = uri_to_path(&to);
+    let entry = if folder.is_empty() {
+        file.clone()
+    } else {
+        ide_command::source_path::relative(&file, &uri_to_path(&folder))
+    };
+    let made = json!({
+        "className": class,
+        "swcURI": to,
+        "libraryPath": entry,
+        "functions": c.api,
+        "imports": c.imports,
+        "wasi": c.wasi,
+        "example": ide_wasm::example(&class, &c),
+    });
+    Ok(JsValue::from(JsString::from(made.to_string().as_str())))
 }
 
 /// `__swfContents(uri)`: the movie and its parts, as JSON.

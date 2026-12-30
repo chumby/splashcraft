@@ -345,6 +345,20 @@ enum Cmd {
         #[arg(long)]
         raw: bool,
     },
+    /// A WebAssembly module (C, C++, Rust… compiled for wasm32) as an ActionScript 3.0 class
+    /// in a SWC: its exported functions are the class's methods.
+    Wasm {
+        input: PathBuf,
+        /// The class, with its package (default: from the input's name).
+        #[arg(long, short)]
+        class: Option<String>,
+        /// The SWC to write (default: beside the input, with .swc).
+        #[arg(long, short)]
+        out: Option<PathBuf>,
+        /// Also write the class's bytecode alone, for `disasm`.
+        #[arg(long)]
+        abc: Option<PathBuf>,
+    },
 }
 
 fn main() -> ExitCode {
@@ -504,6 +518,12 @@ fn main() -> ExitCode {
                 asm::asm(&input, out.as_deref(), into.as_deref())
             }
         }
+        Cmd::Wasm {
+            input,
+            class,
+            out,
+            abc,
+        } => asm::wasm(&input, class, out, abc.as_deref()),
     };
     match r {
         Ok(()) => ExitCode::SUCCESS,

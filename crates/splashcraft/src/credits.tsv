@@ -445,6 +445,7 @@ scopeguard	1.2.0	MIT OR Apache-2.0	https://github.com/bluss/scopeguard
 sctk-adwaita	0.10.1	MIT	https://github.com/PolyMeilex/sctk-adwaita
 sec1	0.8.1	Apache-2.0 OR MIT	https://github.com/RustCrypto/formats
 self_cell	1.3.0	Apache-2.0 OR GPL-2.0-only	https://github.com/Voultapher/self_cell
+semver	1.0.28	MIT OR Apache-2.0	https://github.com/dtolnay/semver
 serde	1.0.229	MIT OR Apache-2.0	https://github.com/serde-rs/serde
 serde_core	1.0.229	MIT OR Apache-2.0	https://github.com/serde-rs/serde
 serde_derive	1.0.229	MIT OR Apache-2.0	https://github.com/serde-rs/serde
@@ -549,6 +550,7 @@ wasm-bindgen-futures	0.4.80	MIT OR Apache-2.0	https://github.com/wasm-bindgen/wa
 wasm-bindgen-macro	0.2.130	MIT OR Apache-2.0	https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro
 wasm-bindgen-macro-support	0.2.130	MIT OR Apache-2.0	https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support
 wasm-bindgen-shared	0.2.130	MIT OR Apache-2.0	https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared
+wasmparser	0.264.0	Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT	https://github.com/bytecodealliance/wasm-tools/tree/main/crates/wasmparser
 wayland-backend	0.3.17	MIT	https://github.com/smithay/wayland-rs
 wayland-client	0.31.15	MIT	https://github.com/smithay/wayland-rs
 wayland-csd-frame	0.3.0	MIT	https://github.com/rust-windowing/wayland-csd-frame

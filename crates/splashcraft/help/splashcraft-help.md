@@ -663,8 +663,8 @@ libraries and the Project panel read these documents too. Scripts do the same wi
 
 ## Dropping files from the desktop
 
-Pictures, sounds and video dropped on the window are imported: a picture is centred where you
-drop it on the stage. Documents, scripts and other files are opened.
+Pictures, sounds, video and WebAssembly modules dropped on the window are imported: a picture
+is centred where you drop it on the stage. Documents, scripts and other files are opened.
 
 ## Importing video
 
@@ -2173,6 +2173,92 @@ comments, `%` is left as it is.
 An error in a macro's lines names the line that used the macro, and the macro's own line:
 `line 12: unknown action 'Pussh' (in macro say, line 3)`.
 
+## WebAssembly to ActionScript
+
+Code in C, C++, Rust or another language can be used from ActionScript 3.0: its compiler
+makes a WebAssembly module, and `splashcraft-cli wasm` makes that a class in a SWC, whose
+methods are the module's exported functions. Movies need SWF Player 10.2 or later; the
+class runs in any player of ActionScript 3.0, without WebAssembly.
+
+**In a document.** Choose **File > Import > Import WebAssembly…** and pick the `.wasm` file, or
+drop it on the window, or use its menu in the Files panel. The dialog has:
+
+- **Class**: the class's name, with its package if it is to be in one (`libs.Crc`).
+- **SWC file**: the file to write, in the document's folder (the module's, for a document that
+  isn't saved yet). A SWC that isn't from a WebAssembly module is never replaced.
+- Code to start from, with the class's functions; **Copy** puts it on the clipboard, for the
+  Actions panel.
+
+**Import** writes the SWC and adds it to the library path (**File > ActionScript Settings…**).
+When you build the module again, there is nothing to import: Test Movie and Publish see that the
+`.wasm` file has changed and use it as it is now. The SWC itself stays as it was until you
+import again, so do that before giving it to someone else or opening the document in another
+program. Scripts do the same with `document.importWASM(uri, className)`.
+
+**On the command line:**
+
+```
+rustc --crate-type cdylib --target wasm32-unknown-unknown -O -C panic=abort crc.rs
+splashcraft-cli wasm crc.wasm --class libs.Crc -o crc.swc
+```
+
+The command lists the class's methods. In a frame script or a class:
+
+```
+var crc:Crc = new Crc();
+var p:int = crc.buffer();               // where the library wants its data
+var n:int = crc.writeString(p, "text");  // or crc.memory, a ByteArray
+trace(crc.crc32(p, n));
+```
+
+- An `i32` is an `int`, an `f32` or `f64` a `Number`. An `i64` parameter is two `int`s,
+  low half first; an `i64` result is the low half, and the high half is then in `$hi`.
+- `memory` is the module's memory. Addresses are positions in it. `readString(address,
+  length)` and `writeString(address, text)` read and write UTF-8 text; without a length,
+  `readString` reads up to a zero.
+- Functions that the module imports are given to the constructor, by module and name:
+  `new Crc({env: {log: function(n:int):void { trace(n); }}})`.
+- A WebAssembly trap (dividing by zero, an address outside the memory) is an `Error`. The
+  16 bytes past the memory's end are the class's own: using those is no trap.
+- Not read yet: threads, SIMD, exceptions, 64-bit memories, functions with several results,
+  and modules that import their memory. For Rust, and for clang with `-mcpu=generic` or
+  `-mcpu=mvp`, the usual settings are fine.
+- `printf`, files and the rest of the standard library work: see below.
+- The speed is that of ActionScript doing the same work. 64-bit integers are slow, as
+  ActionScript has none; prefer 32-bit ones where time counts.
+
+**Programs and the standard library.** Modules compiled for WASI (preview 1), the system
+interface of C, C++ and Rust standard libraries, have a property `wasi`, the system they
+run on. A program with a `main` function runs with `wasi.run`, which returns its exit code:
+
+```
+zig cc -target wasm32-wasi -O2 -Wl,--strip-all -o count.wasm count.c
+splashcraft-cli wasm count.wasm --class Count
+```
+
+```
+var c:Count = new Count();
+c.wasi.writeFile("/data/in.txt", "some text");
+c.wasi.onOutput = function(text:String, fd:int):void { log.appendText(text); };
+var code:int = c.wasi.run("-v", "/data/in.txt");
+trace(c.wasi.readText("/data/out.txt"));
+```
+
+- Files are in memory only, and last as long as the object. `writeFile(path, data)` takes a
+  String or a ByteArray and makes the folders on the way; `readFile(path)` gives a ByteArray,
+  `readText(path)` a String, both `null` for no such file; `list(path)` gives a folder's names.
+- Output is traced line by line, or goes to the function `onOutput`: `fd` is 1 for the
+  standard output, 2 for errors. `flush()` hands over a line that hasn't ended.
+- `input(text)` adds to the standard input, which is otherwise at its end; `env` has the
+  environment (`c.wasi.env.LANG = "C"`), `args` the arguments.
+- A program runs once: make a new object to run it again. A library (`-mexec-model=reactor`)
+  has a function `_initialize` instead, to be called once before the others. Code that calls
+  `exit` outside `run` ends with a `splashcraft.wasm.WasiExit`, an Error with a `code`.
+- Sleeping stops the movie until it is over. There are no network connections, no threads
+  and no symbolic links. Random numbers are secure in SWF Player 11 and later.
+- A function of the interface that the constructor is given
+  (`{wasi_snapshot_preview1: {clock_time_get: …}}`) is used in place of the built-in one.
+
 ## SWF Contents
 
 Window > SWF Contents lists the parts of a SWF movie and saves them as files. It needs no
@@ -2650,6 +2736,10 @@ Added calls:
     file's) or from an `.avm1` or `.avm2` listing. ActionScript 1.0/2.0 code comes back as
     ActionScript 1.0, and ActionScript 3.0 code as ActionScript 3.0, each script's file
     under a `// ---- PATH` line.
+  - `fl.convertWASM(uri [, className, swcURI])` makes a SWC of a WebAssembly module and returns
+    `{className, swcURI, functions, imports, wasi, example}`;
+    `document.importWASM(uri [, className, swcURI])` also adds it to the document's library
+    path. See [WebAssembly to ActionScript](#webassembly-to-actionscript).
   - `fl.getSWFContents(uri)` returns `{version, width, height, frameRate, frameCount,
     actionScript, backgroundColor, scripts, items}`; each item is `{kind, folder, id, name,
     title, info}` (`kind` is `image`, `sound`, `stream`, `shape`, `morph`, `sprite`,

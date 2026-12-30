@@ -16,6 +16,7 @@ File ▸ Import ▸ Import to Stage...	Import files created in another applicati
 File ▸ Import ▸ Import to Library...	Import files created in another application to the document library
 File ▸ Import ▸ Open External Library...	Open a document as a floating Library window
 File ▸ Import ▸ Import Video...	Import video files
+File ▸ Import ▸ Import WebAssembly...	Import a WebAssembly module as an ActionScript 3.0 class
 File ▸ Export ▸ Export Image...	Save a drawing in a format for use in another application
 File ▸ Export ▸ Export Movie...	Save the document as a movie for use in another application
 File ▸ Publish Settings...	Modify publish settings

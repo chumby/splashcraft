@@ -1006,6 +1006,7 @@ impl App {
         self.convert_dialog(&ctx);
         self.video_dialog(&ctx);
         self.video_import_dialog(&ctx);
+        self.wasm_import_dialog(&ctx);
         self.layer_props_dialog(&ctx);
         self.paste_special_dialog(&ctx);
         self.paste_motion_special_dialog(&ctx);

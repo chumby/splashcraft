@@ -531,24 +531,11 @@ pub fn set_library_paths(x: &mut XmlDoc, external: bool, paths: &[String]) {
     let is_entry = |n: &Node| matches!(n, Node::Element(e) if e.name == "library-path-entry");
     lp.children
         .retain(|n| !is_entry(n) || is_external(n) != external);
-    let entry = |path: &str| {
-        let text = |name: &str, v: &str| {
-            let mut c = Element::new(name);
-            c.open_close = true;
-            c.children.push(Node::Text(v.to_owned()));
-            Node::Element(c)
-        };
-        let mut e = Element::new("library-path-entry");
-        e.children.push(text("swc-path", path));
-        e.children
-            .push(text("linkage", if external { "external" } else { "merge" }));
-        Node::Element(e)
-    };
     let new: Vec<Node> = paths
         .iter()
         .map(|p| p.trim())
         .filter(|p| !p.is_empty())
-        .map(entry)
+        .map(|p| library_path_entry(p, external))
         .collect();
     if external {
         lp.children.extend(new);
@@ -563,6 +550,38 @@ pub fn set_library_paths(x: &mut XmlDoc, external: bool, paths: &[String]) {
             lp.children.insert(at + k, n);
         }
     }
+}
+
+fn library_path_entry(path: &str, external: bool) -> Node {
+    let text = |name: &str, v: &str| {
+        let mut c = Element::new(name);
+        c.open_close = true;
+        c.children.push(Node::Text(v.to_owned()));
+        Node::Element(c)
+    };
+    let mut e = Element::new("library-path-entry");
+    e.children.push(text("swc-path", path));
+    e.children
+        .push(text("linkage", if external { "external" } else { "merge" }));
+    Node::Element(e)
+}
+
+/// Adds a SWC to the end of the library path, the entries there left as they are; not a second
+/// time.
+pub fn add_library_path(x: &mut XmlDoc, path: &str) {
+    if [false, true]
+        .iter()
+        .any(|&e| library_paths(x, e).iter().any(|p| p == path))
+    {
+        return;
+    }
+    let i = current(x);
+    let Some(p) = profile_mut(x, i) else { return };
+    let lp = child_mut(child_mut(p, SWF), "LibraryPath");
+    let last = (lp.children.iter())
+        .rposition(|n| matches!(n, Node::Element(e) if e.name == "library-path-entry"));
+    let at = last.map_or(lp.children.len(), |i| i + 1);
+    lp.children.insert(at, library_path_entry(path, false));
 }
 
 /// A library path entry's linkage (`<linkage>`).

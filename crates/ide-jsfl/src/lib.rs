@@ -244,10 +244,10 @@ impl Host for LocalFiles {
 /// ([`Host::publish_options`]).
 pub type PublishOptions = std::sync::Arc<dyn Fn() -> ide_publish::Options + Send + Sync>;
 
-/// [`LocalFiles`] with publishing's settings: the user's ActionScript 2.0 `Classes` and the
-/// like.
+/// [`LocalFiles`] with publishing's settings (the user's ActionScript 2.0 `Classes` and the
+/// like) and the running script's file (a `file:///` URI), if it came from one.
 #[cfg(not(target_arch = "wasm32"))]
-pub struct LocalFilesWith(pub PublishOptions);
+pub struct LocalFilesWith(pub PublishOptions, pub Option<String>);
 
 #[cfg(not(target_arch = "wasm32"))]
 impl std::fmt::Debug for LocalFilesWith {
@@ -260,6 +260,9 @@ impl std::fmt::Debug for LocalFilesWith {
 impl Host for LocalFilesWith {
     fn publish_options(&mut self) -> ide_publish::Options {
         (self.0)()
+    }
+    fn script_uri(&mut self) -> Option<String> {
+        self.1.clone()
     }
     fn read(&mut self, uri: &str) -> Option<Vec<u8>> {
         LocalFiles.read(uri)
@@ -1631,7 +1634,7 @@ impl Engine {
             broken: None,
         };
         let broken = engine.enter(|ctx| {
-            let natives: [(&str, usize, Native); 67] = [
+            let natives: [(&str, usize, Native); 68] = [
                 ("__saveTemplate", 4, host_save_template),
                 ("__behavior", 2, panels::host_behavior),
                 ("__toolOption", 2, panels::host_tool_option),
@@ -1703,6 +1706,7 @@ impl Engine {
                 ("__decompileSWF", 1, swf_code::host_decompile),
                 ("__swfContents", 1, swf_code::host_swf_contents),
                 ("__exportSWFContents", 3, swf_code::host_export_contents),
+                ("__convertWASM", 4, swf_code::host_convert_wasm),
             ];
             for (name, n, f) in natives {
                 if let Err(e) = ctx.register_global_callable(

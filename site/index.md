@@ -9,7 +9,8 @@ and 3.0, publishes SWF movies and plays them with its built-in player, on Linux,
 macOS.
 
 It runs JSFL scripts (the whole documented API), has disassemblers and macro assemblers for
-AVM1 and AVM2 bytecode, and decompiles scripts back into ActionScript.
+AVM1 and AVM2 bytecode, and decompiles scripts back into ActionScript. C, C++ and Rust code,
+compiled to WebAssembly, can be imported as ActionScript 3.0 classes.
 
 ![SplashCraft editing a clock movie: the stage, the timeline, the Scripts panel and the Properties panel](screenshot.png)
 

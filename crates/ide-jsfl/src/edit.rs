@@ -1287,6 +1287,8 @@ fn publish_settings_op(doc: &mut Document, op: &str, a: &Args) -> Result<Value, 
                 "sourcePath" => ps::set_paths(&mut x, "AS3PackagePaths", &list()),
                 "libraryPath" => ps::set_library_paths(&mut x, false, &list()),
                 "externalLibraryPath" => ps::set_library_paths(&mut x, true, &list()),
+                // document.importWASM's SWC.
+                "addLibraryPath" => ps::add_library_path(&mut x, &s),
                 p => return Err(format!("document.{p} can't be set")),
             }
             json!(true)

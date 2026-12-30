@@ -89,13 +89,17 @@ fn run_jsfl(args: &[std::path::PathBuf]) -> std::process::ExitCode {
             return std::process::ExitCode::FAILURE;
         }
     }
+    // `fl.scriptURI`, for files beside the script.
+    let abs = std::path::absolute(script_path).unwrap_or_else(|_| script_path.clone());
+    let script_uri = ide_jsfl::publishing::path_to_uri(&abs.to_string_lossy());
     // (Without them texts would be measured by guess and left out of exported movies.)
     let fonts = splashcraft::fonts_native::load(&splashcraft::fonts_native::font_dirs());
     let r = ide_jsfl::run_with_fonts(
         &script,
-        Box::new(ide_jsfl::LocalFilesWith(std::sync::Arc::new(
-            splashcraft::script_publish_options,
-        ))),
+        Box::new(ide_jsfl::LocalFilesWith(
+            std::sync::Arc::new(splashcraft::script_publish_options),
+            Some(script_uri),
+        )),
         Some(std::sync::Arc::new(fonts)),
     );
     print!("{}", r.output);

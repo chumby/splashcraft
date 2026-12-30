@@ -923,6 +923,7 @@ impl Publisher<'_> {
             }
         }
         library_paths.extend(global.library_paths.iter().map(|p| expand(p)));
+        let fs = self.changed_modules(fs, &library_paths);
         plug_order.extend(late);
         let mut request = as3c::Request {
             target,
@@ -1354,6 +1355,60 @@ fn builtin_files(root: &str) -> as3c::MemoryFs {
 
 /// The target a document's settings ask for: by its player's name, else by SWF version (players
 /// later than 11.9 get 11.9, AIR later than 3.9 gets 3.9). AIR for Android and iOS are AIR.
+impl Publisher<'_> {
+    /// The files with the SWCs of WebAssembly modules (`ide_wasm`) that have changed since they
+    /// were converted, converted again. The SWCs' own files stay as they are.
+    fn changed_modules(
+        &mut self,
+        fs: Arc<dyn as3c::SourceProvider>,
+        library_paths: &[String],
+    ) -> Arc<dyn as3c::SourceProvider> {
+        let mut new = as3c::MemoryFs::new();
+        let mut any = false;
+        for path in library_paths {
+            if path.starts_with(BUILTIN) {
+                continue;
+            }
+            // A SWC, or a folder of them.
+            let path = path.trim_end_matches('/');
+            let swcs = match fs.list_dir(path) {
+                Some(names) => (names.iter())
+                    .filter(|n| n.to_ascii_lowercase().ends_with(".swc"))
+                    .map(|n| format!("{path}/{n}"))
+                    .collect(),
+                None => vec![path.to_owned()],
+            };
+            for swc in swcs {
+                let Some(source) = fs.read(&swc).and_then(|b| ide_wasm::source_of(&b)) else {
+                    continue;
+                };
+                let folder = swc.replace('\\', "/");
+                let folder = folder.rsplit_once('/').map_or("", |(d, _)| d);
+                let module = ide_command::source_path::resolve(&source.path, folder);
+                let Some(again) = fs.read(&module).and_then(|wasm| source.again(&wasm)) else {
+                    continue;
+                };
+                match again {
+                    Ok(b) => {
+                        new.insert(&swc, b);
+                        any = true;
+                    }
+                    Err(e) => self.note(
+                        true,
+                        "",
+                        format!("{module} has changed, and can't be converted again: {e}"),
+                    ),
+                }
+            }
+        }
+        if any {
+            Arc::new(as3c::Layered::new(vec![Arc::new(new), fs]))
+        } else {
+            fs
+        }
+    }
+}
+
 fn target(external: &str, version: u8) -> as3c::Target {
     use as3c::Target as T;
     let named = match external {

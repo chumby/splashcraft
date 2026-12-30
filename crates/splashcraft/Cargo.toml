@@ -30,6 +30,7 @@ ide-flabin.workspace = true
 ide-player.workspace = true
 ide-lsp.workspace = true
 ide-asm.workspace = true
+ide-wasm.workspace = true
 manuals.workspace = true
 swf.workspace = true
 ide-render.workspace = true

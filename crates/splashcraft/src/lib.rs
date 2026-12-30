@@ -84,6 +84,7 @@ mod timeline;
 mod tool_settings;
 mod tools_custom;
 mod warnings;
+mod wasm_import;
 mod welcome;
 mod xmlui_ui;
 
@@ -191,7 +192,7 @@ fn outside_clip(ctx: &egui::Context, system: bool, ours: bool) -> Option<session
 /// The product name shown to users (PLAN, naming note).
 pub const PRODUCT: &str = "SplashCraft";
 
-/// The window title's product part: the name and version, e.g. "SplashCraft 0.2.1".
+/// The window title's product part: the name and version, e.g. "SplashCraft 0.3.0".
 pub const PRODUCT_TITLE: &str = concat!("SplashCraft ", env!("CARGO_PKG_VERSION"));
 
 /// A document a command carries (Library ▸ Paste's source), equal when it is the same one.
@@ -677,6 +678,8 @@ pub struct App {
     video_dialog: Option<String>,
     /// The Video Import wizard while it is open.
     video_import: Option<VideoImport>,
+    /// Import WebAssembly's dialog.
+    wasm_import: Option<wasm_import::WasmImport>,
     /// Layer Properties while it is open.
     layer_props: Option<LayerProps>,
     /// Paste Properties Special…: its six boxes (Position, Rotation, Scale, Skew, Color
@@ -1379,6 +1382,7 @@ impl App {
             convert_dialog: None,
             video_dialog: None,
             video_import: None,
+            wasm_import: None,
             layer_props: None,
             paste_special: None,
             paste_motion_special: None,

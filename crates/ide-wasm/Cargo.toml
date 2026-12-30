@@ -1,0 +1,22 @@
+[package]
+name = "ide-wasm"
+description = "SplashCraft's WebAssembly to AVM2 converter: a .wasm module (C, C++, Rust… through LLVM) as an ActionScript 3.0 class in a SWC. Pure Rust, wasm-safe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+as3c.workspace = true
+as3c-abc.workspace = true
+ide-xfl.workspace = true
+playerglobal.workspace = true
+wasmparser = { version = "0.264", default-features = false, features = ["std", "validate", "features"] }
+
+[dev-dependencies]
+swf.workspace = true
+wat = "1"
+ruffle_core = { path = "../../third_party/ruffle/core" }
+
+[lints]
+workspace = true

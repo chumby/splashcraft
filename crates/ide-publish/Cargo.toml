@@ -20,6 +20,7 @@ as2c.workspace = true
 as3c.workspace = true
 as3c-abc.workspace = true
 ide-asm.workspace = true
+ide-wasm.workspace = true
 playerglobal.workspace = true
 aslibs.workspace = true
 ide-cff.workspace = true

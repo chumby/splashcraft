@@ -144,6 +144,8 @@ pub(crate) enum Command {
     Import(bool),
     /// File ▸ Import ▸ Import Video: the wizard, its video picked on its first page.
     ImportVideo,
+    /// File ▸ Import ▸ Import WebAssembly….
+    ImportWasm,
     /// Modify ▸ Convert to Symbol (F8) and Symbol ▸ Swap Symbol: open their dialogs.
     ConvertToSymbol,
     SwapSymbol,
@@ -896,6 +898,21 @@ impl App {
             self.replace_sound = None;
             self.bitmap_fill_import = None;
             self.open_import_dialog(to_stage);
+            return;
+        }
+        if matches!(c, Command::ImportWasm) {
+            #[cfg(not(target_arch = "wasm32"))]
+            {
+                self.open = Some(OpenDialog {
+                    import: Some(false),
+                    wasm: true,
+                    ..OpenDialog::at(self.dialog_dir())
+                });
+            }
+            #[cfg(target_arch = "wasm32")]
+            {
+                self.status = wasm_import::NOT_IN_BROWSER.into();
+            }
             return;
         }
         if matches!(c, Command::ImportVideo) {
@@ -2724,6 +2741,7 @@ impl App {
             | Command::RunScript(_)
             | Command::Import(_)
             | Command::ImportVideo
+            | Command::ImportWasm
             | Command::Quit
             | Command::New
             | Command::Publish

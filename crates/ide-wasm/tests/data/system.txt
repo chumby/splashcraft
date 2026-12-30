@@ -1,0 +1,66 @@
+argument 1: 'one'
+argument 2: 'two words'
+argument 3: 'é'
+LANG=C, NONE=none
+   42|42   |00abc|-1234567890123456789|3.141592654|1.000000e-300|0x1.999999999999ap-4|café 日本|!
+1 + 2 = 3
+no numbers: three
+-40 + 7 = -33
+end of input: 1
+given: by the movie
+at 8890
+read ine 7
+read line 999
+out.txt: file, 8895 bytes, 1 links
+open("out.txt", O_CREAT | O_EXCL | O_WRONLY, 0666): -1 File exists
+open("nothing.txt", O_RDONLY): -1 No such file or directory
+open("in", O_WRONLY): -1 Is a directory
+open("in/given.txt/x", O_RDONLY): -1 Not a directory
+pwrite(fd, "xyz", 3, 10): 3 ok
+lseek(fd, 0, SEEK_CUR): 0 ok
+lseek(fd, -1, SEEK_SET): -1 Invalid argument
+ftruncate(fd, 12): 0 ok
+read(fd, buf, 20): 12 ok
+0 0 0 0 0 0 0 0 0 0 120 121 45 45 pread(fd, buf, 4, 9): 3 ok
+ftruncate(fd, 20): 0 ok
+fsync(fd): 0 ok
+lseek(fd, 0, SEEK_END): 20 ok
+close(fd): 0 ok
+close(fd): -1 Bad file descriptor
+write(fd, "x", 1): -1 Bad file descriptor
+futimens(fd, when): 0 ok
+times 1000000000 1234567890
+mkdir("a", 0777): 0 ok
+mkdir("a", 0777): -1 File exists
+mkdir("a/b", 0777): 0 ok
+mkdir("x/y", 0777): -1 No such file or directory
+rmdir("a"): -1 Directory not empty
+rename("out.txt", "a/b/moved.txt"): 0 ok
+rename("out.txt", "z"): -1 No such file or directory
+rename("a", "a/b/c"): -1 Invalid argument
+rename("sparse.bin", "a"): -1 Is a directory
+rename("a", "sparse.bin"): -1 Not a directory
+link("a/b/moved.txt", "a/linked"): 0 ok
+a/linked: file, 8895 bytes, 2 links
+unlink("a/b/moved.txt"): 0 ok
+a/linked: file, 8895 bytes, 1 links
+unlink("a/b/moved.txt"): -1 No such file or directory
+rmdir("a/linked"): -1 Not a directory
+rename("a/b", "a/c"): 0 ok
+a/c/../linked: file, 8895 bytes, 1 links
+./a//c/.: folder
+constructor: No such file or directory
+[.] a/ in/ sparse.bin (3, 1268027957)
+[a] c/ linked (2, 2694832453)
+[/in] given.txt (1, 1468111999)
+[nowhere] No such file or directory
+[many] (300, 1514303184)
+[many] (150, 1403274777)
+remove("a/c"): 0 Is a directory
+2009-02-13 23:31:30, now after: 1
+slept: 1
+random: 1
+sum 35000
+to the errors
+no end of line
+exit 7, kept: über, a,in,kept.txt,many,sparse.bin
